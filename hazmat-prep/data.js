@@ -62,7 +62,7 @@ const LESSONS = [
       {
         h: "What the H endorsement is",
         p: [
-          "An H endorsement is the hazardous materials endorsement added to a Missouri CDL. You need it to drive a vehicle carrying hazardous material that is designated under federal law and required to be placarded, or any quantity of a select agent or toxin.",
+          "An H endorsement is the hazardous materials endorsement added to a Missouri CDL. You need it before you drive any size vehicle used to transport hazardous material as defined in 49 CFR 383.5 — material that is designated under federal law and required to be placarded — or any quantity of a select agent or toxin.",
           "An X endorsement combines H with the N tank-vehicle endorsement. If you haul hazardous materials in cargo tanks, you may need X rather than H alone. H cannot be placed on a commercial learner permit (CLP)."
         ]
       },
@@ -146,7 +146,8 @@ const LESSONS = [
       {
         h: "The big picture",
         p: [
-          "The Hazardous Materials Regulations are in 49 CFR Parts 171 through 180. The federal knowledge-test subjects are drawn from 49 CFR Parts 171, 172, 173, 177, 178, and 397. The regulations exist to do three things: contain the material, communicate the risk, and assure safe drivers and equipment."
+          "The Hazardous Materials Regulations are in 49 CFR Parts 171 through 180. The federal knowledge-test subjects are drawn from 49 CFR Parts 171, 172, 173, 177, 178, and 397. The regulations exist to do three things: contain the material, communicate the risk, and assure safe drivers and equipment. They exist to protect you, the people around you, and the environment.",
+          "The containment rules are the packaging half: they tell shippers how to package a material safely and tell drivers how to load, transport, and unload it."
         ],
         bullets: [
           "Containment: package the material so it stays inside its packaging.",
@@ -174,9 +175,16 @@ const LESSONS = [
       {
         h: "Training and records",
         p: [
-          "Hazardous materials employers must train and test drivers at least once every three years. Training must cover the regulations, safe handling, emergency response, and security risks. The employer must keep a training record for each employee while the employee works with hazardous materials and for 90 days afterward."
+          "Hazardous materials employers must train and test drivers at least once every three years. Training must cover the regulations, safe handling, emergency response, and security risks. The employer must keep a training record for each employee while the employee works with hazardous materials and for 90 days afterward.",
+          "Special training is required before driving certain flammable gases, highway route controlled quantities of radioactive material, cargo tanks, or portable tanks."
         ],
         note: "Training is not the same as the state knowledge test. The employer's training program is a job requirement; the H endorsement is a separate licensing requirement."
+      },
+      {
+        h: "Enforcement stops",
+        p: [
+          "A law enforcement officer may stop and inspect a placarded vehicle. The officer may check the shipping papers, the placards, the hazardous materials endorsement, and your knowledge of hazardous materials."
+        ]
       },
       {
         h: "How long papers are kept",
@@ -261,6 +269,15 @@ const LESSONS = [
     summary: "The basic description, the emergency phone number, where the papers live, and the hazardous waste manifest.",
     sections: [
       {
+        h: "The Hazardous Materials Table",
+        p: [
+          "The basic description is not guessed. It comes from the Hazardous Materials Table in 49 CFR 172.101. Check three lists when you identify a material: the Hazardous Materials Table, the List of Hazardous Substances and Reportable Quantities in Appendix A, and the List of Marine Pollutants in Appendix B.",
+          "Column 1 carries symbols. A (G) means the shipping name is generic and must be accompanied by the technical name of the material. Column 3 gives the hazard class or division; the entry Forbidden means the material may not be transported. Column 4 holds the identification number. Column 7 uses the numbers 1 through 6 to flag a poison inhalation hazard, which brings special shipping paper, marking, and placard rules.",
+          "Proper shipping names are printed in Roman type. A name in italics is not a proper shipping name. Identification numbers with the NA prefix belong to proper names used only within the United States and to and from Canada."
+        ],
+        note: "If a shipping paper runs more than one page, number the pages and show the total on the first page — Page 1 of 4, for example."
+      },
+      {
         h: "The basic description",
         p: [
           "The basic description of a hazardous material appears in this order: identification number, proper shipping name, hazard class or division, and packing group, if any. The packing group is a Roman numeral and may be preceded by PG.",
@@ -323,7 +340,7 @@ const LESSONS = [
       {
         h: "The two placard tables",
         p: [
-          "Table 1 materials must be placarded whenever any amount is transported. Table 2 materials generally need placards only when the total amount is 1,001 pounds or more, including the packaging. Add the amounts from all shipping papers for all Table 2 products on board.",
+          "To decide which placards you need, know three things: the material's hazard class, the amount being shipped, and the total amount of all hazardous materials of all classes on the vehicle. Table 1 materials must be placarded whenever any amount is transported. Table 2 materials generally need placards only when the total amount is 1,001 pounds or more, including the packaging. Add the amounts from all shipping papers for all Table 2 products on board.",
           "Bulk packaging changes the analysis. A bulk package is a single container with a capacity greater than 119 gallons. A bulk package, and a vehicle carrying it, must be placarded even if it contains only residue."
         ],
         table: {
@@ -389,6 +406,12 @@ const LESSONS = [
         p: [
           "Many products become more hazardous when heated. Load hazardous materials away from heat sources. Do not smoke or allow smoking around Class 1 explosives, Class 2.1 flammable gases, Class 3 flammable liquids, Class 4 flammable solids, or Class 5 oxidizers.",
           "Cargo heater rules are strict for Class 1, Class 2.1, and Class 3. Unless you have read the related rules, do not load those products in a cargo space with a heater or automatic heater/air-conditioner unit."
+        ]
+      },
+      {
+        h: "Use a closed cargo space",
+        p: [
+          "You cannot have overhang or tailgate loads of Class 1 explosives, Class 4 flammable solids, or Class 5 oxidizers. Load them in a closed cargo space unless every package is fire and water resistant or covered with a fire and water resistant tarp."
         ]
       },
       {
@@ -505,6 +528,15 @@ const LESSONS = [
         }
       },
       {
+        h: "Attendance, safe havens, and delivery",
+        p: [
+          "Someone must always watch a parked vehicle loaded with Division 1.1, 1.2, or 1.3 explosives. You may let someone else watch it only if the vehicle is on the shipper's property, the carrier's property, or the consignee's property.",
+          "You may leave the vehicle unattended only in a safe haven — an approved place for parking unattended vehicles loaded with explosives. Local authorities usually designate safe havens.",
+          "Deliver shipments of explosives only to authorized persons, or leave them in locked rooms designed for explosives storage. Do not uncouple a trailer and leave it with hazardous materials on a public street.",
+          "Some locations require permits to transport certain explosives or bulk hazardous wastes, and states and counties may require special routes."
+        ]
+      },
+      {
         h: "Flares, routes, and tunnels",
         p: [
           "Never use burning signals such as flares or fuses around a tank used for Class 3 flammable liquids or Division 2.1 flammable gas, whether loaded or empty, or around a vehicle loaded with Division 1.1, 1.2, or 1.3 explosives. Use reflective triangles or red electric lights instead.",
@@ -558,6 +590,16 @@ const LESSONS = [
           "At a crash or incident, keep people away from the scene. Limit the spread of material only if you can do so safely. Communicate the danger of the hazardous material to responders. Call for help. Do not become another victim. The specific actions depend on the material and the emergency response information."
         ],
         note: "The test answer is usually the safe, conservative action: isolate, warn, call, and do not take unnecessary risks."
+      },
+      {
+        h: "Cargo fires, leaks, and specific materials",
+        p: [
+          "If the trailer doors are hot, do not open them. Heat can mean a cargo fire, and opening the doors lets in air that may make it flare up. Keep away and call for help.",
+          "Identify a leaking material from the shipping papers, labels, or the package location — never by smell. Toxic gases can destroy your sense of smell.",
+          "If hazardous materials are spilling from your vehicle, do not move it more than safety requires. You may move off the road and away from people if you can do it without danger.",
+          "If your vehicle carrying explosives is in a collision, remove all the explosives before separating the vehicles. Place them at least 200 feet from the vehicles and occupied buildings.",
+          "If compressed gas is involved in any accident, notify the shipper."
+        ]
       },
       {
         h: "When the National Response Center must be called",

@@ -1,6 +1,7 @@
 window.HAZMAT_DATA.QUESTIONS = [
   {
     topic: "process",
+    id: "q001",
     q: "What must you have before you drive any size vehicle used to transport hazardous material as defined in 49 CFR 383.5?",
     options: ["A CDL with a hazardous materials endorsement", "A commercial learner permit with an X endorsement", "A TWIC card on its own", "A state hazardous materials permit"],
     answer: 0,
@@ -8,7 +9,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-1)"
   },
   {
-    topic: "process",
+    topic: "rules",
+    id: "q002",
     q: "Who is required to provide hazardous materials training and testing for drivers?",
     options: ["The state highway patrol", "The shipper named on the shipping paper", "The employer or a designated representative", "The driver, at a school of their own choosing"],
     answer: 2,
@@ -16,7 +18,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "rules",
+    id: "q003",
     q: "How often must hazardous materials employees be trained and tested?",
     options: ["Once, when first hired", "At least once every three years", "Every year", "Every five years"],
     answer: 1,
@@ -24,7 +27,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "rules",
+    id: "q004",
     q: "How long must an employer keep a training record for an employee who works with hazardous materials?",
     options: ["One year from the hire date", "Two years from the training date", "Thirty days after the employee leaves", "As long as the employee works with hazardous materials, plus 90 days"],
     answer: 3,
@@ -32,7 +36,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "security",
+    id: "q005",
     q: "What security training must every hazardous materials driver receive?",
     options: ["How to recognize and respond to possible security threats", "Firearms handling and use of force", "How to run a background investigation", "Cyber security for onboard computers"],
     answer: 0,
@@ -40,7 +45,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "rules",
+    id: "q006",
     q: "Which drivers need special training beyond the general hazardous materials course?",
     options: ["Only drivers who cross state lines", "Only drivers under 25 years old", "Drivers carrying certain flammable gases, highway route controlled quantities of radioactive material, cargo tanks or portable tanks", "Only drivers hauling hazardous waste"],
     answer: 2,
@@ -48,7 +54,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "driving",
+    id: "q007",
     q: "What does the manual say about permits and special routes?",
     options: ["They are identical in every state", "Some places require permits for certain explosives or bulk hazardous waste, and states and counties may require special routes", "Permits are only needed for radioactive loads", "Route restrictions apply only to oversize loads"],
     answer: 1,
@@ -56,7 +63,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "rules",
+    id: "q008",
     q: "What are the containment rules for?",
     options: ["Deciding which placards to display", "Setting the emergency response telephone number", "Choosing a route around tunnels", "Telling shippers how to package safely and drivers how to load, transport and unload"],
     answer: 3,
@@ -64,7 +72,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.1.1 (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "rules",
+    id: "q009",
     q: "When law enforcement stops a placarded vehicle, what may the officer check?",
     options: ["Shipping papers, placards, the hazardous materials endorsement, and your knowledge of hazardous materials", "Only the driver license and registration", "Only the cargo tank retest date", "Only the bill of lading"],
     answer: 0,
@@ -72,7 +81,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.1.3 (p. 9-2)"
   },
   {
-    topic: "process",
+    topic: "rules",
+    id: "q010",
     q: "According to Section 9, what is the purpose of the hazardous materials regulations?",
     options: ["To raise revenue through fines", "To replace employer training programs", "To standardize placard colors nationwide", "To protect you, the people around you, and the environment"],
     answer: 3,
@@ -81,6 +91,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "rules",
+    id: "q011",
     q: "Which parts of Title 49 of the Code of Federal Regulations contain the Hazardous Materials Regulations?",
     options: ["Parts 100 to 185", "Parts 171 to 180", "Parts 350 to 399", "Parts 40 to 99"],
     answer: 1,
@@ -89,6 +100,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "rules",
+    id: "q012",
     q: "Who determines a shipment's identification number, proper shipping name, hazard class, packing group, packaging, labels and placards?",
     options: ["The carrier", "The driver", "The shipper", "The consignee"],
     answer: 2,
@@ -97,6 +109,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "rules",
+    id: "q013",
     q: "What must a carrier do before transporting a hazardous materials shipment?",
     options: ["Check that the shipper described, marked and labeled it correctly, and refuse improper shipments", "Repackage every shipment to its own standard", "Test the material in its own lab", "Apply its own placards regardless of the shipper"],
     answer: 0,
@@ -105,6 +118,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "rules",
+    id: "q014",
     q: "You are offered a package that is leaking. What must the driver do?",
     options: ["Load it last so it does not contaminate other cargo", "Tape the leak and note it on the shipping paper", "Load it and drive straight to the consignee", "Refuse the leaking package and the shipment"],
     answer: 3,
@@ -112,7 +126,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.2.3 (p. 9-2)"
   },
   {
-    topic: "rules",
+    topic: "papers",
+    id: "q015",
     q: "Which three lists does the manual say to check to identify a hazardous material?",
     options: ["The ERG, the placard table, and the carrier tariff", "The Hazardous Materials Table, the List of Hazardous Substances and Reportable Quantities, and the List of Marine Pollutants", "The bill of lading, the manifest, and the route plan", "The DOT register, the EPA list, and the state permit list"],
     answer: 1,
@@ -120,7 +135,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.3.3 (p. 9-4)"
   },
   {
-    topic: "rules",
+    topic: "papers",
+    id: "q016",
     q: "What does Column 3 of the Hazardous Materials Table show?",
     options: ["The packing group in Roman numerals", "The required labels", "The hazard class or division, or the word Forbidden", "The packaging exceptions"],
     answer: 2,
@@ -128,7 +144,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.3.3 (p. 9-5)"
   },
   {
-    topic: "rules",
+    topic: "papers",
+    id: "q017",
     q: "What does the symbol (G) in Column 1 of the Hazardous Materials Table mean?",
     options: ["A generic shipping name that must be accompanied by a technical name", "The material is good for domestic transport only", "The entry applies to air shipments only", "The material is a hazardous waste"],
     answer: 0,
@@ -136,7 +153,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.3.3 (p. 9-4)"
   },
   {
-    topic: "rules",
+    topic: "papers",
+    id: "q018",
     q: "What do the letters NA before an identification number indicate?",
     options: ["The material is non-hazardous", "The number was assigned by the EPA", "The shipment needs no placards", "The shipping name is used only within the United States and to and from Canada"],
     answer: 3,
@@ -144,7 +162,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.3.3 (p. 9-5)"
   },
   {
-    topic: "rules",
+    topic: "papers",
+    id: "q019",
     q: "In Column 7 of the Hazardous Materials Table, what do the numbers 1 through 6 mean?",
     options: ["The material needs six labels", "The material is a poison inhalation hazard with special paper, marking and placard rules", "The material may be carried in any quantity", "The material is forbidden by highway"],
     answer: 1,
@@ -152,7 +171,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.3.3 (p. 9-6)"
   },
   {
-    topic: "rules",
+    topic: "papers",
+    id: "q020",
     q: "Are proper shipping names ever printed in italics in the Hazardous Materials Table?",
     options: ["Yes, italics mark the international names", "Yes, if the entry is preceded by UN", "No, italicized names are not proper shipping names", "Only for domestic entries"],
     answer: 2,
@@ -161,6 +181,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q021",
     q: "How many hazard classes does the manual list?",
     options: ["Five", "Nine", "Twelve", "Fifteen"],
     answer: 1,
@@ -169,6 +190,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q022",
     q: "Which division of Class 1 is the mass explosion hazard?",
     options: ["1.1", "1.2", "1.3", "1.4"],
     answer: 0,
@@ -177,6 +199,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q023",
     q: "What is Division 2.3?",
     options: ["Non-flammable gas", "Flammable gas", "Oxidizing gas", "Poisonous or toxic gas"],
     answer: 3,
@@ -185,6 +208,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q024",
     q: "What is Division 4.3?",
     options: ["Flammable solid", "Spontaneously combustible", "Dangerous when wet", "Organic peroxide"],
     answer: 2,
@@ -193,6 +217,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q025",
     q: "What is Division 5.2?",
     options: ["Oxidizer", "Organic peroxide", "Infectious substance", "Corrosive"],
     answer: 1,
@@ -201,6 +226,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q026",
     q: "What is Division 6.2?",
     options: ["Infectious substance", "Poison", "Radioactive material", "Miscellaneous hazardous material"],
     answer: 0,
@@ -209,6 +235,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q027",
     q: "Which material is the example given for Class 7?",
     options: ["Battery fluid", "Ammonium nitrate", "Uranium", "White phosphorus"],
     answer: 2,
@@ -217,6 +244,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q028",
     q: "Which material is the example given for Class 8?",
     options: ["Propane", "Gasoline", "Sodium", "Battery fluid"],
     answer: 3,
@@ -225,6 +253,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q029",
     q: "What does ORM-D stand for?",
     options: ["Other Regulated Material - Division", "Other Regulated Material - Domestic", "Organic Reactive Material - Diluted", "Over-Road Miscellaneous - Dry"],
     answer: 1,
@@ -233,6 +262,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "classes",
+    id: "q030",
     q: "Gasoline is an example of which hazard class?",
     options: ["Class 2", "Class 4", "Class 6", "Class 3"],
     answer: 3,
@@ -241,6 +271,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q031",
     q: "What is the correct order for the basic description on a shipping paper?",
     options: ["Identification number, proper shipping name, hazard class or division, packing group", "Proper shipping name, quantity, identification number, packing group", "Hazard class, identification number, packing group, proper shipping name", "Packing group, hazard class, proper shipping name, identification number"],
     answer: 0,
@@ -249,6 +280,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q032",
     q: "Where must you keep the shipping papers while you are driving?",
     options: ["In the trailer with the cargo", "In your pocket", "In a pouch on the driver's door or in clear view within immediate reach while your seat belt is fastened", "Locked in the cab's glove box"],
     answer: 2,
@@ -257,6 +289,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q033",
     q: "A shipping paper has more than one page. What must the first page show?",
     options: ["The shipper's phone number", "The total number of pages, such as Page 1 of 4", "The driver's signature", "The route plan"],
     answer: 1,
@@ -265,6 +298,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q034",
     q: "What do the letters RQ on a shipping paper mean?",
     options: ["The load needs a route permit", "The material is radioactive", "The shipment is exempt from placarding", "A reportable quantity of a hazardous substance is present"],
     answer: 3,
@@ -273,6 +307,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q035",
     q: "Who is responsible for the emergency response telephone number on the shipping paper?",
     options: ["The shipper", "The driver", "The consignee", "The fire department"],
     answer: 0,
@@ -280,7 +315,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.3.5 (p. 9-7)"
   },
   {
-    topic: "papers",
+    topic: "rules",
+    id: "q036",
     q: "How long must a shipper keep a copy of a hazardous materials shipping paper that is not hazardous waste?",
     options: ["90 days", "1 year", "5 years", "2 years"],
     answer: 3,
@@ -288,7 +324,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.3.5 (p. 9-8)"
   },
   {
-    topic: "papers",
+    topic: "rules",
+    id: "q037",
     q: "How long must shipping papers for hazardous waste be kept?",
     options: ["6 months", "3 years", "2 years", "10 years"],
     answer: 1,
@@ -297,6 +334,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q038",
     q: "What word must appear before the proper shipping name of a hazardous waste?",
     options: ["RQ", "RESIDUE", "SCRAP", "WASTE"],
     answer: 3,
@@ -305,6 +343,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q039",
     q: "A shipping paper lists both hazardous and non-hazardous freight. How must the hazardous entries be shown?",
     options: ["Entered first and highlighted, or marked with an X in the HM column", "Entered last and double spaced", "On a separate page only", "In pencil so they can be corrected"],
     answer: 0,
@@ -313,6 +352,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "papers",
+    id: "q040",
     q: "Who must sign the Uniform Hazardous Waste Manifest by hand?",
     options: ["Only the shipper", "Only the disposal facility", "The shipper and each carrier that handles the shipment", "Only the last carrier"],
     answer: 2,
@@ -321,6 +361,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q041",
     q: "What is the minimum number of identical placards a placarded vehicle must display?",
     options: ["Two", "Four", "Three", "Six"],
     answer: 1,
@@ -329,6 +370,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q042",
     q: "How large must a placard be?",
     options: ["At least 12 inches square", "At least 6 inches on a side", "At least 18 inches square", "At least 250 mm (9.84 inches) square, on point"],
     answer: 3,
@@ -337,6 +379,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q043",
     q: "What three things do you need to know to decide which placards to use?",
     options: ["The material's hazard class, the amount being shipped, and the amount of all hazardous materials of all classes on the vehicle", "The route, the weather, and the time of day", "The shipper's name, the carrier's name, and the consignee", "The packing group, the package size, and the driver's experience"],
     answer: 0,
@@ -345,6 +388,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q044",
     q: "Table 1 materials must be placarded in what quantity?",
     options: ["1,001 pounds or more", "Only when carried in bulk", "Any amount", "2,205 pounds or more"],
     answer: 2,
@@ -353,6 +397,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q045",
     q: "Except for bulk packaging, when do Table 2 hazard classes need placards?",
     options: ["At any amount", "When the total amount is 1,001 pounds or more including the package", "When the total amount is 500 pounds or more", "Only when carried in a cargo tank"],
     answer: 1,
@@ -361,6 +406,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q046",
     q: "When may you use the DANGEROUS placard instead of separate Table 2 placards?",
     options: ["Any time two hazard classes are on board", "Only for bulk shipments", "Only when the load is under 1,001 pounds", "With 1,001 pounds or more of two or more Table 2 classes needing different placards, and no 2,205 pounds or more of any one class at one place"],
     answer: 3,
@@ -369,6 +415,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q047",
     q: "If the words INHALATION HAZARD appear on the shipping paper or package, what must you do?",
     options: ["Display POISON GAS or POISON INHALATION HAZARD placards in addition to the hazard class placard, even for small amounts", "Use only the hazard class placard", "Add a DANGEROUS placard only", "Nothing extra if the load is under 1,001 pounds"],
     answer: 0,
@@ -377,6 +424,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q048",
     q: "A bulk package has a capacity greater than 119 gallons. What does that mean for placarding?",
     options: ["Placards are optional if the tank is empty", "Only the tractor needs placards", "The bulk package and the vehicle must be placarded, even if it holds only residue", "Only a label is required"],
     answer: 2,
@@ -385,6 +433,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q049",
     q: "How are identification numbers displayed on cargo tanks and other bulk packaging?",
     options: ["Stenciled in red on the cab door", "In black 100 mm (3.9 inch) numbers on placards, orange panels, or a white diamond-shaped background", "In white letters on the rear bumper only", "They are written on the shipping paper only"],
     answer: 1,
@@ -393,6 +442,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "placards",
+    id: "q050",
     q: "Is the Class 9 placard required for domestic transportation?",
     options: ["Yes, at any amount", "Yes, above 1,001 pounds", "Only in bulk", "No, it is not required for domestic transportation"],
     answer: 3,
@@ -401,6 +451,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q051",
     q: "Before loading or unloading hazardous materials, what must you do?",
     options: ["Open all package vents", "Check the shipping paper at the end of the load", "Set the parking brake and make sure the vehicle will not move", "Leave the engine running to keep the cab warm"],
     answer: 2,
@@ -409,6 +460,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q052",
     q: "Around which hazard classes must you never smoke?",
     options: ["Classes 1, 2.1, 3, 4 and 5", "Only Class 3", "Only Classes 1 and 2", "All nine classes"],
     answer: 0,
@@ -417,6 +469,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q053",
     q: "Which three hazard classes should not be loaded into a cargo space with a heater or air conditioner unit unless you know the rules?",
     options: ["Classes 4, 5 and 6", "Classes 2.2, 4.1 and 8", "Classes 7, 8 and 9", "Classes 1, 2.1 and 3"],
     answer: 3,
@@ -425,14 +478,16 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q054",
     q: "Which classes cannot have overhang or tailgate loads and must be in a closed cargo space?",
     options: ["Classes 1, 4 and 5", "Classes 2, 3 and 8", "Classes 6, 7 and 9", "Classes 3, 5 and 6"],
-    answer: 1,
+    answer: 0,
     explain: "Class 1 explosives, Class 4 flammable solids and Class 5 oxidizers go in a closed cargo space unless every package is fire and water resistant or covered with a fire and water resistant tarp.",
     source: "Section 9 — 9.4.1 (p. 9-10)"
   },
   {
     topic: "loading",
+    id: "q055",
     q: "What kind of floor lining is required for Division 1.1, 1.2 or 1.3 explosives?",
     options: ["Stainless steel only", "Any painted plywood", "Non-metallic material or non-ferrous metal", "Aluminum tread plate"],
     answer: 2,
@@ -441,6 +496,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q056",
     q: "A package of explosives shows dampness or an oily stain. What do you do?",
     options: ["Do not take it; never transport damaged packages of explosives", "Load it in front so you can watch it", "Wipe it down and load it", "Load it if the shipper signs the paper"],
     answer: 0,
@@ -449,6 +505,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q057",
     q: "What is the rule for loading nitric acid?",
     options: ["Load it above other products to save space", "Load it beside corrosives only", "Load it on the tailgate", "Do not load nitric acid above any other product"],
     answer: 3,
@@ -457,6 +514,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q058",
     q: "When may cylinders of compressed gas be loaded horizontally?",
     options: ["Never", "Only if the tank is designed so the relief valve is in the vapor space", "Only in an open trailer", "Only when they are empty"],
     answer: 1,
@@ -465,6 +523,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q059",
     q: "What is the maximum total transport index of all Class 7 packages loaded in a single vehicle?",
     options: ["10", "25", "50", "100"],
     answer: 2,
@@ -473,6 +532,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "loading",
+    id: "q060",
     q: "May you load a package labeled POISON in the driver's cab or with food for people or animals?",
     options: ["No, never", "Yes, if the package is small", "Yes, if the cab is ventilated", "Only on short trips"],
     answer: 0,
@@ -481,6 +541,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q061",
     q: "What is a cargo tank?",
     options: ["Any tank carried on a flatbed", "Bulk packaging permanently attached to a vehicle, or loaded and unloaded without being removed from it", "A portable tank under 119 gallons", "The fuel tank on the tractor"],
     answer: 1,
@@ -489,6 +550,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q062",
     q: "How is a portable tank different from a cargo tank?",
     options: ["It is always smaller than 119 gallons", "It must be placarded on the cab only", "It cannot carry hazardous materials", "It is not permanently attached, and it is loaded or unloaded while off the vehicle"],
     answer: 3,
@@ -497,6 +559,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q063",
     q: "Which cargo tanks does the manual name as the most common?",
     options: ["MC306 for liquids and MC331 for gases", "MC300 for solids and MC340 for liquids", "DOT407 for liquids and DOT412 for gases", "MC312 only"],
     answer: 0,
@@ -505,6 +568,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q064",
     q: "The person watching a cargo tank being loaded or unloaded must stay within what distance?",
     options: ["100 feet", "50 feet", "25 feet", "10 feet"],
     answer: 2,
@@ -513,6 +577,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q065",
     q: "Special attendance rules apply to cargo tanks carrying which products?",
     options: ["Gasoline and diesel", "Propane and anhydrous ammonia", "Chlorine and nitric acid", "Asphalt and tar"],
     answer: 1,
@@ -521,6 +586,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q066",
     q: "Before moving a cargo tank, what must be done with the manholes and valves?",
     options: ["They may stay open if the tank is under half full", "Only the rear valve must be closed", "They may stay open for short moves", "All manholes and valves must be closed"],
     answer: 3,
@@ -529,6 +595,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q067",
     q: "When filling a cargo tank through an open filling hole, when do you ground the tank?",
     options: ["Ground before opening the filling hole and keep the ground on until after it is closed", "Ground after the product is flowing", "Ground only if the tank is aluminum", "Grounding is not required for diesel"],
     answer: 0,
@@ -537,6 +604,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q068",
     q: "What do you do with the engine while loading or unloading flammable liquids?",
     options: ["Leave it running to keep the pump warm", "Run it at high idle", "Turn it off, running it only if needed to operate a pump", "Turn it off only after the hose is disconnected"],
     answer: 2,
@@ -545,6 +613,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q069",
     q: "What is the rule for liquid discharge valves on a compressed gas tank?",
     options: ["They stay open for quick delivery", "They stay closed except when loading and unloading", "They are removed during transport", "They are opened whenever the engine runs"],
     answer: 1,
@@ -553,6 +622,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "bulk",
+    id: "q070",
     q: "When must loading and unloading connections be unhooked?",
     options: ["After the vehicle starts moving", "Only after the next delivery", "Whenever convenient", "Before coupling, uncoupling or moving a cargo tank"],
     answer: 3,
@@ -561,6 +631,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q071",
     q: "How close to the traveled part of the road may you park with Division 1.1, 1.2 or 1.3 explosives?",
     options: ["Within 50 feet", "Within 10 feet", "Not within 5 feet", "Anywhere if you stay in the cab"],
     answer: 2,
@@ -569,6 +640,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q072",
     q: "How close may you park to a bridge, tunnel, building, place where people gather, or an open fire with those explosives?",
     options: ["Not within 300 feet, except for short necessities such as fueling", "Not within 50 feet", "Not within 1,000 feet", "There is no distance rule"],
     answer: 0,
@@ -577,6 +649,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q073",
     q: "What does attending a parked placarded vehicle require?",
     options: ["Staying in the sleeper berth with the engine running", "Being within 500 feet with the vehicle in sight", "Checking on the vehicle every hour", "Being in the vehicle awake and not in the sleeper berth, or within 100 feet with a clear view"],
     answer: 3,
@@ -585,6 +658,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q074",
     q: "What is a safe haven?",
     options: ["A rest area with security cameras", "An approved place for parking unattended vehicles loaded with explosives", "Any fenced truck stop", "A state weigh station"],
     answer: 1,
@@ -593,6 +667,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q075",
     q: "Which warning devices must you use if you break down with hazardous materials?",
     options: ["Burning flares", "Fuses", "Reflective triangles or red electric lights", "Road flares for Class 3 only"],
     answer: 2,
@@ -601,6 +676,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q076",
     q: "How far must you stay from a placarded cargo tank carrying Class 3 liquids or Division 2.1 gas if you smoke?",
     options: ["At least 25 feet", "At least 10 feet", "At least 50 feet", "Smoking is allowed if you stand upwind"],
     answer: 0,
@@ -609,6 +685,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q077",
     q: "What fire extinguisher must the power unit of a placarded vehicle carry?",
     options: ["Any 2 B:C extinguisher", "A 5 B:C extinguisher", "A water can only", "One with a UL rating of 10 B:C or more"],
     answer: 3,
@@ -617,6 +694,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q078",
     q: "How far before the nearest rail must you stop at a railroad crossing when a stop is required?",
     options: ["5 to 10 feet", "15 to 50 feet", "60 to 100 feet", "Exactly 25 feet"],
     answer: 1,
@@ -625,6 +703,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q079",
     q: "When must you stop before a railroad crossing?",
     options: ["Only when carrying explosives", "Only when the crossing has no gates", "When placarded, carrying any amount of chlorine, or hauling cargo tanks loaded or empty", "Only when the tank is full"],
     answer: 2,
@@ -633,6 +712,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "driving",
+    id: "q080",
     q: "How often must you examine the tires on a placarded vehicle?",
     options: ["At the beginning of each trip and each time the vehicle is parked", "Once a day", "Only before a long trip", "Every 100 miles"],
     answer: 0,
@@ -641,6 +721,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q081",
     q: "What is the Emergency Response Guidebook indexed by?",
     options: ["Carrier name and DOT number", "Proper shipping name and identification number", "Placard color and shape", "Shipper address and phone"],
     answer: 1,
@@ -649,6 +730,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q082",
     q: "At the scene of a hazardous materials crash, what is your job?",
     options: ["Move the cargo to the shoulder", "Take photographs for the carrier", "Keep people away, limit the spread if you can do so safely, and give responders the papers and emergency information", "Wait in the cab for instructions"],
     answer: 2,
@@ -657,6 +739,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q083",
     q: "You feel the trailer doors and they are hot. What should you do?",
     options: ["Do not open them; there may be a cargo fire and air can make it flare up", "Open them quickly to let the heat out", "Spray water on the doors and open them", "Open one door and stand back"],
     answer: 0,
@@ -665,6 +748,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q084",
     q: "How should you identify a leaking material?",
     options: ["By its smell", "By tasting a sample", "By opening the package", "By using the shipping papers, labels or package location, never by smell"],
     answer: 3,
@@ -673,6 +757,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q085",
     q: "Hazardous materials are spilling from your vehicle. When may you move it?",
     options: ["Never, under any circumstances", "Only if you can move off the road and away from people without danger", "As soon as you see the leak", "Only to reach the nearest truck stop"],
     answer: 1,
@@ -681,6 +766,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q086",
     q: "Your vehicle carrying explosives is in a collision. Where do you place the explosives before separating the vehicles?",
     options: ["Inside the cab", "Under the trailer", "At least 200 feet from the vehicles and occupied buildings", "Just behind the wreckage"],
     answer: 2,
@@ -689,6 +775,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q087",
     q: "Compressed gas is involved in an accident. Who must be notified?",
     options: ["The shipper", "Only the insurance company", "No one if there is no leak", "The consignee only"],
     answer: 0,
@@ -697,6 +784,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q088",
     q: "What property damage estimate triggers a call to the National Response Center?",
     options: ["Any damage at all", "More than $1,000", "More than $10,000", "More than $50,000"],
     answer: 3,
@@ -705,6 +793,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q089",
     q: "What is the National Response Center number?",
     options: ["(800) 424-9300", "(800) 424-8802", "(800) 555-1212", "(888) 424-8802"],
     answer: 1,
@@ -713,6 +802,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "emergency",
+    id: "q090",
     q: "What is CHEMTREC?",
     options: ["A carrier dispatch service", "A federal inspection program", "A 24-hour line providing technical information about the physical properties of hazardous materials", "The hazardous waste manifest registry"],
     answer: 2,
@@ -721,6 +811,7 @@ window.HAZMAT_DATA.QUESTIONS = [
   },
   {
     topic: "security",
+    id: "q091",
     q: "What must security training for hazardous materials drivers cover?",
     options: ["How to recognize and respond to possible security threats", "How to negotiate with hijackers", "How to inspect a TWIC card", "How to disable a vehicle tracker"],
     answer: 0,
@@ -728,7 +819,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "security",
+    topic: "rules",
+    id: "q092",
     q: "Before driving which loads is special training required?",
     options: ["Any load over 1,001 pounds", "Only hazardous waste", "Certain flammable gas materials and highway route controlled quantities of radioactive material", "Only cargo tank loads of diesel"],
     answer: 2,
@@ -736,7 +828,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q093",
     q: "Someone else may watch your parked vehicle loaded with Division 1.1, 1.2 or 1.3 explosives only if it is where?",
     options: ["At any truck stop", "On the shipper's, carrier's or consignee's property", "Within 100 feet of a police station", "In any safe haven"],
     answer: 1,
@@ -744,7 +837,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.6.1 (p. 9-14)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q094",
     q: "Where may you leave a vehicle loaded with explosives unattended?",
     options: ["At a rest area", "On the shoulder with the flashers on", "In a fenced lot of your choice", "Only in a safe haven approved for unattended explosive loads"],
     answer: 3,
@@ -752,7 +846,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.6.1 (p. 9-14)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q095",
     q: "How must shipments of explosives be delivered?",
     options: ["Only to authorized persons, or left in locked rooms designed for explosives storage", "To anyone who signs the manifest", "To the nearest police station", "Left on the dock if no one is there"],
     answer: 0,
@@ -760,7 +855,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.6.5 (p. 9-14)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q096",
     q: "May you uncouple a trailer loaded with hazardous materials and leave it on a public street?",
     options: ["Yes, if the landing gear is down", "Yes, for less than an hour", "No", "Yes, if the trailer is placarded"],
     answer: 2,
@@ -768,7 +864,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.6.2 (p. 9-14)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q097",
     q: "Which loads require a written route plan that the driver keeps in the vehicle?",
     options: ["All placarded loads", "Division 1.1, 1.2 and 1.3 explosives", "Radioactive loads only", "Any bulk tank load"],
     answer: 1,
@@ -776,7 +873,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.6.5 (p. 9-14)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q098",
     q: "For a placarded radioactive shipment, what must the carrier do?",
     options: ["Let the driver choose any route", "Use the shortest route regardless of population", "Avoid telling the driver what is on board", "Choose the safest route, tell the driver about the material, and show the route plan"],
     answer: 3,
@@ -784,7 +882,8 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — 9.6.5 (p. 9-14)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q099",
     q: "Permits may be required to transport which of the following?",
     options: ["Certain explosives or bulk hazardous wastes", "Any load over 500 pounds", "Only corrosive liquids", "Only loads crossing a state line"],
     answer: 0,
@@ -792,11 +891,192 @@ window.HAZMAT_DATA.QUESTIONS = [
     source: "Section 9 — introduction (p. 9-2)"
   },
   {
-    topic: "security",
+    topic: "driving",
+    id: "q100",
     q: "You must park a vehicle loaded with Division 1.1 explosives. When may you park on private property?",
     options: ["Never", "Only with a police escort", "Only if the owner is aware of the danger", "Anytime, if you stay with the vehicle"],
     answer: 2,
     explain: "Do not park on private property unless the owner is aware of the danger.",
     source: "Section 9 — 9.6.1 (p. 9-13)"
+  },
+  {
+    topic: "process",
+    id: "q101",
+    q: "The X endorsement combines the H endorsement with which other endorsement?",
+    options: ["N — tank vehicle", "P — passenger", "S — school bus", "T — double/triple trailers"],
+    answer: 0,
+    explain: "X combines H with N, the tank-vehicle endorsement. If you haul hazardous materials in cargo tanks, ask the license office whether you need X instead of H alone.",
+    source: "Missouri DOR — HAZMAT endorsement requirements"
+  },
+  {
+    topic: "process",
+    id: "q102",
+    q: "Can the H endorsement be placed on a Missouri commercial learner permit?",
+    options: ["Yes, after the knowledge test", "No — H is a CDL endorsement only", "Yes, if TSA has already approved you", "Only for intrastate driving"],
+    answer: 1,
+    explain: "H cannot be placed on a commercial learner permit. You need the CDL first; H is added to the CDL.",
+    source: "Missouri DOR — HAZMAT endorsement requirements"
+  },
+  {
+    topic: "process",
+    id: "q103",
+    q: "What is the minimum age for a Missouri H endorsement applicant?",
+    options: ["18", "19", "21", "25"],
+    answer: 2,
+    explain: "Missouri requires H applicants to be at least 21 and to be a U.S. citizen or lawful permanent resident.",
+    source: "Missouri DOR — HAZMAT endorsement requirements"
+  },
+  {
+    topic: "process",
+    id: "q104",
+    q: "What must be reported before Missouri will let you sit the H knowledge test for the first time?",
+    options: ["Your TSA approval", "A medical examiner's certificate", "Your employer's training records", "Your ELDT hazardous materials theory completion from a TPR-listed provider"],
+    answer: 3,
+    explain: "ELDT is the gate before the knowledge test. Missouri examiners deny the H test if they cannot confirm the theory training electronically.",
+    source: "FMCSA — Entry-Level Driver Training"
+  },
+  {
+    topic: "process",
+    id: "q105",
+    q: "When must TSA security threat assessment approval be on file?",
+    options: ["Before Missouri issues the H endorsement", "Before you start ELDT", "Before you take the H knowledge test", "Only when you renew"],
+    answer: 0,
+    explain: "TSA approval gates issuance, not testing. You can study and test while the assessment is pending; the approval must be on file before H is issued.",
+    source: "49 CFR 383.141 — TSA approval required"
+  },
+  {
+    topic: "process",
+    id: "q106",
+    q: "How many questions are on the Missouri H knowledge test, and how many must you answer correctly?",
+    options: ["20 questions; 16 correct", "30 questions; 24 correct", "25 questions; 20 correct", "40 questions; 32 correct"],
+    answer: 1,
+    explain: "Missouri sets the H test at 30 questions with a passing score of at least 80%, which is 24 correct.",
+    source: "12 CSR 10-24.300 — CDL written examinations"
+  },
+  {
+    topic: "process",
+    id: "q107",
+    q: "May you use an interpreter on a Missouri commercial license written exam?",
+    options: ["Yes, if you bring your own", "Yes, for the HAZMAT test only", "No — commercial license exams are English only", "Only with a doctor's note"],
+    answer: 2,
+    explain: "Commercial license exams are administered in English only; an interpreter is not allowed.",
+    source: "Missouri CDL Manual — Section 9 (p. 9-1)"
+  },
+  {
+    topic: "process",
+    id: "q108",
+    q: "What does Missouri require when you renew a CDL with the H endorsement?",
+    options: ["Nothing beyond the normal renewal", "Only a new fingerprint card", "A new road test with a loaded vehicle", "You must pass the H written test again"],
+    answer: 3,
+    explain: "Missouri requires you to pass the H written test again each time you renew the endorsement or add endorsements.",
+    source: "Missouri DOR — HAZMAT endorsement FAQs"
+  },
+  {
+    topic: "process",
+    id: "q109",
+    q: "How often must you complete a new TSA security threat assessment to keep the H endorsement?",
+    options: ["At least every five years", "Every year", "Every three years", "Only once"],
+    answer: 0,
+    explain: "You must complete a new assessment at least every five years, and a CDL with H cannot be issued beyond the date of the current assessment.",
+    source: "TSA — HAZMAT endorsement"
+  },
+  {
+    topic: "process",
+    id: "q110",
+    q: "What is the standard TSA hazardous materials threat assessment fee as of November 2026?",
+    options: ["$41.00", "$88.25", "$58.50", "$125.00"],
+    answer: 1,
+    explain: "The standard fee is $88.25. A reduced $41 fee may apply if you already hold a valid TWIC and your state supports comparability.",
+    source: "TSA — HAZMAT endorsement"
+  },
+  {
+    topic: "security",
+    id: "q111",
+    q: "What should you verify at pickup and delivery?",
+    options: ["The driver's hours of service", "The receiver's insurance", "Identities and paperwork", "The route plan only"],
+    answer: 2,
+    explain: "Know what you are carrying and who is supposed to receive it. Verify identities and paperwork at both ends.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q112",
+    q: "What should you never discuss with strangers or on social media?",
+    options: ["The weather along your route", "Your employer's safety record", "The price of fuel", "The load, route, or schedule"],
+    answer: 3,
+    explain: "Do not discuss the load, route, or schedule with strangers or on social media. That information is what a target needs.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q113",
+    q: "Where should shipping papers and delivery information be kept?",
+    options: ["Taped to the dashboard", "Out of public view", "In the trailer with the cargo", "With the receiver's guard"],
+    answer: 1,
+    explain: "Keep shipping papers and delivery information out of public view.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q114",
+    q: "What should you do with the vehicle when you leave it unattended?",
+    options: ["Leave the engine running for the heater", "Lock and secure it", "Leave the doors open for ventilation", "Remove the placards"],
+    answer: 1,
+    explain: "Lock the vehicle and secure it whenever it is unattended.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q115",
+    q: "What should you check before you move the vehicle?",
+    options: ["The radio and CB", "The delivery appointment time", "The seals and signs of tampering", "The fuel tax sticker"],
+    answer: 2,
+    explain: "Check seals and look for signs of tampering before you move.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q116",
+    q: "When you can choose, where should you park a loaded vehicle?",
+    options: ["On the shoulder of the nearest highway", "In a residential driveway", "Anywhere for less than an hour", "In a well-lit, controlled area"],
+    answer: 3,
+    explain: "Park in well-lit, controlled areas when possible.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q117",
+    q: "What should you report?",
+    options: ["Suspicious questions, tampered seals, and unusual interest in the cargo", "Only completed thefts", "Only incidents involving injuries", "Nothing; security is the carrier's job"],
+    answer: 0,
+    explain: "Report suspicious questions, attempts to change your route, unauthorized persons near the vehicle, tampered seals, and unusual interest in the cargo.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q118",
+    q: "If there is an immediate threat, who should you call?",
+    options: ["Your dispatcher only", "Local law enforcement", "The shipper", "The National Response Center"],
+    answer: 1,
+    explain: "Follow your employer's security procedure, and call local law enforcement if there is an immediate threat.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q119",
+    q: "If someone confronts you about the load, what should you do?",
+    options: ["Defend the load", "Argue until they leave", "Do not escalate: protect yourself, note details, and report when it is safe", "Drive away at high speed"],
+    answer: 2,
+    explain: "If confronted, do not escalate. Protect yourself, note details, and report as soon as it is safe.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
+  },
+  {
+    topic: "security",
+    id: "q120",
+    q: "Security training is part of which requirement?",
+    options: ["The state knowledge test", "The annual vehicle inspection", "The TSA enrollment", "The employer's three-year training cycle"],
+    answer: 3,
+    explain: "Security training is required for all HAZMAT drivers and is part of the employer's three-year training cycle, separate from handling and emergency response training.",
+    source: "Missouri CDL Manual — Section 9.8 (security)"
   }
 ];

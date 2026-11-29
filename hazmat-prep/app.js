@@ -225,7 +225,7 @@
         showView("dashboard");
       }
     } else if (action === "retake-quiz") {
-      startQuiz(false);
+      startQuiz(false, lastResult && lastResult.mode === "topic" ? lastResult.topicId : null);
     } else if (action === "back-dashboard") {
       showView("dashboard");
     } else if (action === "exam-answer") {
@@ -328,12 +328,13 @@
       stopSpeech();
     }
 
-    const navKey = view === "lesson" ? "study" : view === "quiz-result" ? "quiz" : view === "exam-result" ? "exam" : view;
+    const navKey = view === "lesson" ? "study" : view === "exam-result" ? "exam" : (view === "quiz" || view === "quiz-result" || view === "practice") ? "practice" : view;
     document.querySelectorAll("[data-nav]").forEach(function (button) {
       button.classList.toggle("is-active", button.dataset.nav === navKey);
     });
 
     if (view === "dashboard") app.innerHTML = renderDashboard();
+    else if (view === "practice") app.innerHTML = renderPractice();
     else if (view === "study") app.innerHTML = renderStudy();
     else if (view === "lesson") app.innerHTML = renderLesson();
     else if (view === "quiz") app.innerHTML = renderQuiz();
@@ -377,7 +378,7 @@
           '</div>' +
           '<div class="hero-actions">' +
             '<button class="button primary" type="button" data-action="' + (next.action === "open-lesson" ? "open-lesson" : next.action) + '"' + (next.id ? ' data-id="' + esc(next.id) + '"' : "") + '>' + esc(next.label) + '</button>' +
-            '<button class="button" type="button" data-action="start-quiz">Practice quiz</button>' +
+            '<button class="button" type="button" data-action="nav" data-view="practice">Practice a section</button>' +
           '</div>' +
         '</div>' +
         '<div class="hero-side">' +
@@ -509,6 +510,36 @@
     return Math.max(0, Math.min(100, Math.round(lessonScore + quizScore + examScore)));
   }
 
+  function questionsForTopic(topicId) {
+    return QUESTIONS.filter(function (q) { return q.topic === topicId; });
+  }
+
+  function renderPractice() {
+    return (
+      '<section class="section" style="margin-top:0">' +
+        '<div class="eyebrow">Practice</div>' +
+        '<h1 style="font-size:clamp(34px,5vw,56px)">Drill the section you just read.</h1>' +
+        '<p class="lede">A section drill draws only from that lesson — nothing from a section you have not studied yet. The mixed drill pulls from all ten sections and is for review after the lessons.</p>' +
+      '</section>' +
+      '<section class="section">' +
+        '<div class="section-head"><div><h2>Section drills</h2></div><p>' + QUESTIONS.length + ' questions across ' + LESSONS.length + ' sections</p></div>' +
+        '<div class="lesson-list">' +
+          LESSONS.map(function (lesson, index) {
+            const pool = questionsForTopic(lesson.topic);
+            const size = Math.min(10, pool.length);
+            const topic = TOPICS[lesson.topic] || { name: lesson.topic };
+            return '<button class="lesson-card" type="button" data-action="topic-quiz" data-topic="' + esc(lesson.topic) + '"' + (pool.length ? "" : " disabled") + '>' +
+              '<span class="lesson-number">' + String(index + 1).padStart(2, "0") + '</span>' +
+              '<span class="lesson-copy"><h3>' + esc(lesson.title) + '</h3><p>' + esc(topic.name) + ' · ' + pool.length + ' question' + (pool.length === 1 ? "" : "s") + ' in this section</p></span>' +
+              '<span class="lesson-tail">' + (pool.length ? size + (size === pool.length ? " Qs" : " of " + pool.length) : "No questions") + '</span>' +
+            '</button>';
+          }).join("") +
+        '</div>' +
+      '</section>' +
+      '<section class="section"><div class="card"><div class="card-head"><div><div class="eyebrow">Everything at once</div><h3>Mixed practice</h3></div><span class="chip">' + QUIZ_LENGTH + ' questions</span></div><p class="muted" style="font-size:14px">' + QUIZ_LENGTH + ' random questions from all ten sections, with an explanation after each answer. Use this after you have read the lessons.</p><button class="button primary" type="button" data-action="start-quiz">Start mixed practice</button></div></section>'
+    );
+  }
+
   function renderStudy() {
     const completed = progress.completedLessons.length;
     const pct = Math.round((completed / LESSONS.length) * 100);
@@ -518,7 +549,7 @@
       '<section class="section" style="margin-top:0">' +
         '<div class="eyebrow">Study plan</div>' +
         '<h1 style="font-size:clamp(34px,5vw,56px)">Build the map before the drill.</h1>' +
-        '<p class="lede">Ten short lessons, in the order the test thinks. Finish them once, then use the practice quiz and missed-question review to sharpen the details.</p>' +
+        '<p class="lede">Ten short lessons, in the order the test thinks. Each section has its own drill, and a section drill only asks what that lesson taught.</p>' +
         '<div class="grid cols-3" style="margin-top:24px">' +
           '<div class="card"><div class="progress-meta"><span>Lessons complete</span><strong>' + completed + ' / ' + LESSONS.length + '</strong></div>' + progressBar(pct) + '</div>' +
           '<div class="card"><div class="progress-meta"><span>Study readiness</span><strong>' + getReadiness() + '%</strong></div>' + progressBar(getReadiness()) + '</div>' +
@@ -527,7 +558,7 @@
       '</section>' +
 
       '<section class="section">' +
-        '<div class="section-head"><div><h2>The ten lessons</h2></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="button small" type="button" data-action="start-quiz">Practice all topics</button></div></div>' +
+        '<div class="section-head"><div><h2>The ten lessons</h2></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="button small" type="button" data-action="nav" data-view="practice">Practice a section</button></div></div>' +
         '<div class="lesson-list">' +
           LESSONS.map(function (lesson, index) {
             const done = progress.completedLessons.indexOf(lesson.id) !== -1;
@@ -597,7 +628,7 @@
           (lesson.table ? renderDataTable(lesson.table) : "") +
           '<div class="lesson-actions">' +
             '<button class="button ' + (isDone ? "" : "primary") + '" type="button" data-action="mark-complete" data-id="' + esc(lesson.id) + '">' + (isDone ? "Mark incomplete" : "Mark complete") + '</button>' +
-            '<button class="button" type="button" data-action="topic-quiz" data-topic="' + esc(lesson.topic) + '">Practice this topic</button>' +
+            '<button class="button" type="button" data-action="topic-quiz" data-topic="' + esc(lesson.topic) + '">Practice this section (' + Math.min(10, questionsForTopic(lesson.topic).length) + ' questions)</button>' +
             '<button class="button ghost" type="button" data-action="next-lesson" data-id="' + esc(lesson.id) + '">' + (index === LESSONS.length - 1 ? "Back to study plan" : "Next lesson") + '</button>' +
           '</div>' +
         '</article>' +
@@ -652,9 +683,13 @@
       pool = pool.filter(function (q) { return q.topic === topicId; });
     }
 
+    const poolSize = pool.length;
     const count = topicId ? Math.min(10, pool.length) : Math.min(QUIZ_LENGTH, pool.length);
     const questions = shuffle(pool).slice(0, count);
-    if (!questions.length) return;
+    if (!questions.length) {
+      showToast(topicId ? "This section has no questions yet." : "There are no questions in the bank yet.");
+      return;
+    }
 
     quiz = {
       questions: questions,
@@ -664,7 +699,8 @@
       finished: false,
       mode: missedOnly ? "missed" : topicId ? "topic" : "practice",
       topicId: topicId || null,
-      label: missedOnly ? "Missed question review" : topicId ? (TOPICS[topicId] ? TOPICS[topicId].name : "Topic drill") : "Practice quiz"
+      poolSize: poolSize,
+      label: missedOnly ? "Missed question review" : topicId ? (TOPICS[topicId] ? TOPICS[topicId].name : "Section drill") : "Mixed practice"
     };
     view = "quiz";
     render();
@@ -722,7 +758,9 @@
       percent: percent,
       passed: percent >= PASS_PERCENT,
       label: quiz.label,
-      mode: quiz.mode
+      mode: quiz.mode,
+      topicId: quiz.topicId || null,
+      poolSize: quiz.poolSize || total
     };
     view = "quiz-result";
     render();
@@ -738,7 +776,7 @@
 
     return (
       '<div class="quiz-shell">' +
-        '<div class="quiz-topline"><div><div class="eyebrow">' + esc(quiz.label) + '</div><h1>' + (quiz.mode === "missed" ? "Review the misses." : quiz.mode === "topic" ? "Drill the topic." : "Practice with feedback.") + '</h1></div><button class="button small ghost" type="button" data-action="exit-quiz">Exit</button></div>' +
+        '<div class="quiz-topline"><div><div class="eyebrow">' + esc(quiz.label) + (quiz.mode === "topic" ? " · section drill" : quiz.mode === "missed" ? " · your misses" : " · all sections") + '</div><h1>' + (quiz.mode === "missed" ? "Review the misses." : quiz.mode === "topic" ? "Drill this section." : "Practice with feedback.") + '</h1>' + (quiz.mode === "topic" ? '<p class="small muted" style="margin:6px 0 0">Drawn only from this section’s ' + quiz.poolSize + ' question' + (quiz.poolSize === 1 ? "" : "s") + '. Nothing from a section you have not studied.</p>' : "") + '</div><button class="button small ghost" type="button" data-action="exit-quiz">Exit</button></div>' +
         '<div class="quiz-meta"><span class="chip is-yellow">Question ' + (quiz.index + 1) + ' of ' + quiz.questions.length + '</span><span class="chip">' + esc(topic.name) + '</span><span class="chip">' + progressPercent + '%</span></div>' +
         '<div class="progress-track" style="margin-bottom:18px"><div class="progress-fill" style="width:' + progressPercent + '%"></div></div>' +
         '<div class="quiz-card">' +
@@ -798,7 +836,7 @@
           '<h1>' + (result.passed ? "Above the line." : "Close the gaps.") + '</h1>' +
           '<p class="muted">You answered ' + result.score + ' of ' + result.total + ' correctly. The practice benchmark is 80%. The official Missouri test is 30 questions, and 24 correct is passing.</p>' +
           '<div class="result-actions">' +
-            '<button class="button primary" type="button" data-action="retake-quiz">Practice again</button>' +
+            '<button class="button primary" type="button" data-action="retake-quiz">' + (result.mode === "topic" ? "Drill this section again" : "Practice again") + '</button>' +
             (missed ? '<button class="button" type="button" data-action="start-missed">Review ' + missed + ' missed</button>' : "") +
             '<button class="button ghost" type="button" data-action="back-dashboard">Dashboard</button>' +
           '</div>' +

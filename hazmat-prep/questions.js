@@ -996,7 +996,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["The driver's hours of service", "The receiver's insurance", "Identities and paperwork", "The route plan only"],
     answer: 2,
     explain: "Know what you are carrying and who is supposed to receive it. Verify identities and paperwork at both ends.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1005,7 +1005,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["The weather along your route", "Your employer's safety record", "The price of fuel", "The load, route, or schedule"],
     answer: 3,
     explain: "Do not discuss the load, route, or schedule with strangers or on social media. That information is what a target needs.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1014,7 +1014,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["Taped to the dashboard", "Out of public view", "In the trailer with the cargo", "With the receiver's guard"],
     answer: 1,
     explain: "Keep shipping papers and delivery information out of public view.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1023,7 +1023,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["Leave the engine running for the heater", "Lock and secure it", "Leave the doors open for ventilation", "Remove the placards"],
     answer: 1,
     explain: "Lock the vehicle and secure it whenever it is unattended.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1032,7 +1032,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["The radio and CB", "The delivery appointment time", "The seals and signs of tampering", "The fuel tax sticker"],
     answer: 2,
     explain: "Check seals and look for signs of tampering before you move.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1041,7 +1041,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["On the shoulder of the nearest highway", "In a residential driveway", "Anywhere for less than an hour", "In a well-lit, controlled area"],
     answer: 3,
     explain: "Park in well-lit, controlled areas when possible.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1050,7 +1050,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["Suspicious questions, tampered seals, and unusual interest in the cargo", "Only completed thefts", "Only incidents involving injuries", "Nothing; security is the carrier's job"],
     answer: 0,
     explain: "Report suspicious questions, attempts to change your route, unauthorized persons near the vehicle, tampered seals, and unusual interest in the cargo.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1059,7 +1059,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["Your dispatcher only", "Local law enforcement", "The shipper", "The National Response Center"],
     answer: 1,
     explain: "Follow your employer's security procedure, and call local law enforcement if there is an immediate threat.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1068,7 +1068,7 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["Defend the load", "Argue until they leave", "Do not escalate: protect yourself, note details, and report when it is safe", "Drive away at high speed"],
     answer: 2,
     explain: "If confronted, do not escalate. Protect yourself, note details, and report as soon as it is safe.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(a)(4) — security awareness training"
   },
   {
     topic: "security",
@@ -1077,6 +1077,6 @@ window.HAZMAT_DATA.QUESTIONS = [
     options: ["The state knowledge test", "The annual vehicle inspection", "The TSA enrollment", "The employer's three-year training cycle"],
     answer: 3,
     explain: "Security training is required for all HAZMAT drivers and is part of the employer's three-year training cycle, separate from handling and emergency response training.",
-    source: "Missouri CDL Manual — Section 9.8 (security)"
+    source: "49 CFR 172.704(c)(2) — recurrent training"
   }
 ];

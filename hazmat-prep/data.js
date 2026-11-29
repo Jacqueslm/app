@@ -655,7 +655,8 @@ const LESSONS = [
       {
         h: "Security training is required",
         p: [
-          "All drivers involved in hazardous materials transportation must be trained in security risks. The training must cover how to recognize and respond to possible security threats. This is separate from the handling and emergency response training, and it is part of the employer's three-year training cycle."
+          "All drivers involved in hazardous materials transportation must be trained in security risks. The training must cover how to recognize and respond to possible security threats. This is separate from the handling and emergency response training, and it is part of the employer's three-year training cycle under 49 CFR 172.704.",
+          "Section 9 of the Missouri manual has no separate security chapter — 9.8 is the hazardous materials glossary. The manual's only security rule is the training requirement on page 9-2. The practices below are the methods that security awareness training is meant to cover, and the federal regulation behind that training is 49 CFR 172.704(a)(4)."
         ]
       },
       {
@@ -674,6 +675,7 @@ const LESSONS = [
     ],
     keyFacts: [
       "Security training is required for all HAZMAT drivers.",
+      "Section 9 has no security chapter; 9.8 is the glossary.",
       "Verify identity and paperwork.",
       "Do not discuss loads or routes with strangers.",
       "Lock and secure the vehicle.",
@@ -682,7 +684,7 @@ const LESSONS = [
     ],
     sources: [
       { label: "Missouri CDL Manual — Section 9", url: "https://dor.mo.gov/forms/CDL%20Manual.pdf" },
-      { label: "49 CFR 172 Subpart H — Training", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H" }
+      { label: "49 CFR 172.704 — security awareness training", url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H" }
     ]
   }
 ];

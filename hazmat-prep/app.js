@@ -19,12 +19,13 @@
   } = DATA;
 
   const QUESTIONS = DATA.QUESTIONS.map(function (q, index) {
-    return Object.assign({}, q, { id: "q" + (index + 1) });
+    return Object.assign({}, q, { id: q.id || "q" + (index + 1) });
   });
 
   const STORAGE_KEY = "hazmat-h-progress-v1";
   const LETTERS = ["A", "B", "C", "D"];
   const PASS_PERCENT = 80;
+  const SECTION_DRILL_LENGTH = 10;
 
   const DEFAULT_PROGRESS = {
     completedLessons: [],
@@ -369,7 +370,7 @@
         '<div>' +
           '<div class="eyebrow">Missouri H endorsement · Federal rules</div>' +
           '<h1>Know the load.<br>Pass the test.</h1>' +
-          '<p class="lede">A focused study room for the Missouri HAZMAT knowledge test. Learn the rules, drill 100 original questions, and sit a 30-question final that mirrors the state format: 24 correct to pass.</p>' +
+          '<p class="lede">A focused study room for the Missouri HAZMAT knowledge test. Learn the rules, drill ' + QUESTIONS.length + ' original questions, and sit a 30-question final that mirrors the state format: 24 correct to pass.</p>' +
           '<div class="hero-meta">' +
             '<span class="chip is-yellow"><strong>30</strong> questions</span>' +
             '<span class="chip"><strong>24</strong> to pass</span>' +
@@ -467,7 +468,7 @@
     if (progress.quizBest < PASS_PERCENT) {
       return {
         title: "Raise your practice score",
-        body: "You have completed the lessons. A 20-question practice quiz gives immediate explanations and saves missed questions for review.",
+        body: "You have completed the lessons. A " + QUIZ_LENGTH + "-question practice quiz gives immediate explanations and saves missed questions for review.",
         label: "Start practice quiz",
         action: "start-quiz",
         variant: "primary"
@@ -519,14 +520,14 @@
       '<section class="section" style="margin-top:0">' +
         '<div class="eyebrow">Practice</div>' +
         '<h1 style="font-size:clamp(34px,5vw,56px)">Drill the section you just read.</h1>' +
-        '<p class="lede">A section drill draws only from that lesson — nothing from a section you have not studied yet. The mixed drill pulls from all ten sections and is for review after the lessons.</p>' +
+        '<p class="lede">A section drill draws only from that lesson — nothing from a section you have not studied yet. The mixed drill pulls from all ' + LESSONS.length + ' sections and is for review after the lessons.</p>' +
       '</section>' +
       '<section class="section">' +
         '<div class="section-head"><div><h2>Section drills</h2></div><p>' + QUESTIONS.length + ' questions across ' + LESSONS.length + ' sections</p></div>' +
         '<div class="lesson-list">' +
           LESSONS.map(function (lesson, index) {
             const pool = questionsForTopic(lesson.topic);
-            const size = Math.min(10, pool.length);
+            const size = Math.min(SECTION_DRILL_LENGTH, pool.length);
             const topic = TOPICS[lesson.topic] || { name: lesson.topic };
             return '<button class="lesson-card" type="button" data-action="topic-quiz" data-topic="' + esc(lesson.topic) + '"' + (pool.length ? "" : " disabled") + '>' +
               '<span class="lesson-number">' + String(index + 1).padStart(2, "0") + '</span>' +
@@ -536,7 +537,7 @@
           }).join("") +
         '</div>' +
       '</section>' +
-      '<section class="section"><div class="card"><div class="card-head"><div><div class="eyebrow">Everything at once</div><h3>Mixed practice</h3></div><span class="chip">' + QUIZ_LENGTH + ' questions</span></div><p class="muted" style="font-size:14px">' + QUIZ_LENGTH + ' random questions from all ten sections, with an explanation after each answer. Use this after you have read the lessons.</p><button class="button primary" type="button" data-action="start-quiz">Start mixed practice</button></div></section>'
+      '<section class="section"><div class="card"><div class="card-head"><div><div class="eyebrow">Everything at once</div><h3>Mixed practice</h3></div><span class="chip">' + QUIZ_LENGTH + ' questions</span></div><p class="muted" style="font-size:14px">' + QUIZ_LENGTH + ' random questions from all ' + LESSONS.length + ' sections, with an explanation after each answer. Use this after you have read the lessons.</p><button class="button primary" type="button" data-action="start-quiz">Start mixed practice</button></div></section>'
     );
   }
 
@@ -549,7 +550,7 @@
       '<section class="section" style="margin-top:0">' +
         '<div class="eyebrow">Study plan</div>' +
         '<h1 style="font-size:clamp(34px,5vw,56px)">Build the map before the drill.</h1>' +
-        '<p class="lede">Ten short lessons, in the order the test thinks. Each section has its own drill, and a section drill only asks what that lesson taught.</p>' +
+        '<p class="lede">' + LESSONS.length + ' short lessons, in the order the test thinks. Each section has its own drill, and a section drill only asks what that lesson taught.</p>' +
         '<div class="grid cols-3" style="margin-top:24px">' +
           '<div class="card"><div class="progress-meta"><span>Lessons complete</span><strong>' + completed + ' / ' + LESSONS.length + '</strong></div>' + progressBar(pct) + '</div>' +
           '<div class="card"><div class="progress-meta"><span>Study readiness</span><strong>' + getReadiness() + '%</strong></div>' + progressBar(getReadiness()) + '</div>' +
@@ -558,7 +559,7 @@
       '</section>' +
 
       '<section class="section">' +
-        '<div class="section-head"><div><h2>The ten lessons</h2></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="button small" type="button" data-action="nav" data-view="practice">Practice a section</button></div></div>' +
+        '<div class="section-head"><div><h2>The ' + LESSONS.length + ' lessons</h2></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="button small" type="button" data-action="nav" data-view="practice">Practice a section</button></div></div>' +
         '<div class="lesson-list">' +
           LESSONS.map(function (lesson, index) {
             const done = progress.completedLessons.indexOf(lesson.id) !== -1;
@@ -628,7 +629,7 @@
           (lesson.table ? renderDataTable(lesson.table) : "") +
           '<div class="lesson-actions">' +
             '<button class="button ' + (isDone ? "" : "primary") + '" type="button" data-action="mark-complete" data-id="' + esc(lesson.id) + '">' + (isDone ? "Mark incomplete" : "Mark complete") + '</button>' +
-            '<button class="button" type="button" data-action="topic-quiz" data-topic="' + esc(lesson.topic) + '">Practice this section (' + Math.min(10, questionsForTopic(lesson.topic).length) + ' questions)</button>' +
+            '<button class="button" type="button" data-action="topic-quiz" data-topic="' + esc(lesson.topic) + '">Practice this section (' + Math.min(SECTION_DRILL_LENGTH, questionsForTopic(lesson.topic).length) + ' questions)</button>' +
             '<button class="button ghost" type="button" data-action="next-lesson" data-id="' + esc(lesson.id) + '">' + (index === LESSONS.length - 1 ? "Back to study plan" : "Next lesson") + '</button>' +
           '</div>' +
         '</article>' +
@@ -684,7 +685,7 @@
     }
 
     const poolSize = pool.length;
-    const count = topicId ? Math.min(10, pool.length) : Math.min(QUIZ_LENGTH, pool.length);
+    const count = topicId ? Math.min(SECTION_DRILL_LENGTH, pool.length) : Math.min(QUIZ_LENGTH, pool.length);
     const questions = shuffle(pool).slice(0, count);
     if (!questions.length) {
       showToast(topicId ? "This section has no questions yet." : "There are no questions in the bank yet.");

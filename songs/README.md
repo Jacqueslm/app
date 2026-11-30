@@ -45,6 +45,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Informed-Consent-Suno-Prompt.txt` | Informed Consent — HBCU marching-band hearing rap, extended cut with a vaccine-injury compensation round and a maternal-mortality verse, 94 BPM, G minor |
 | `Just-Me-and-You-Suno-Prompt.txt` | Just Me and You — slow hip-hop love song, husband-and-wife push-and-pull, 72 BPM, D minor |
 | `Homicide-on-a-Plate-Suno-Prompt.txt` | Homicide on a Plate — industrial boom-bap/horrorcore protest rap, food-industry indictment, 96 BPM, E-flat minor |
+| `Revolt-Of-The-Guards-Suno-Prompt.txt` | Revolt of the Guards — hardcore hip-hop duet on the Howard Zinn deep dive, raspy male growl and commanding female lead trading bars, "bottom up" crowd chant, 86 BPM, C-sharp minor |
 | `Mass-Overdose-Suno-Prompt.txt` | Mass Overdose — cinematic conscious hip-hop, awakening chant, 80 BPM, F-sharp minor |
 | `Misery-Suno-Prompt.txt` | Misery — R&B soul trap with Afrobeats elements, addiction loop, 100 BPM, G minor |
 | `Walking-Dead-Suno-Prompt.txt` | Walking Dead — multi-region hardcore rap, mental-exorcism spoken word, 140 BPM, D minor |
@@ -54,7 +55,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Free-Your-Mind-Suno-Prompt.txt` | Free Your Mind — slow late-'60s soul-funk, direct named-belief seduction, 69 BPM, A-flat minor |
 | `Rise-Black-Women-Suno-Prompt.txt` | Rise Black Women — militant all-female soul march, universal sisterhood, concealed-history truth-telling, 98 BPM, F minor |
 | `Our-Vows-Suno-Prompt.txt` | Our Vows — R&B soul trap piano ballet wedding duet for Jessica and Kourtney, two love letters, soulful male/female harmony, 68 BPM, E-flat major |
-| `Revolt-Of-The-Guards-Suno-Prompt.txt` | Revolt of the Guards — Down South hardcore hip-hop duet, Zinn's *A People's History* from the basement ledgers up, raspy male growl and commanding female alto, 79 BPM, E-flat minor |
+| `Revolt-Of-The-Guards-Down-South-Suno-Prompt.txt` | Revolt of the Guards (Down South) — Down South hardcore hip-hop duet, Zinn's *A People's History* from the basement ledgers up, raspy male growl and commanding female alto, 79 BPM, E-flat minor; pairs with the 86 BPM boom-bap version |
 
 ## The register — read this before writing anything new
 
@@ -84,6 +85,7 @@ already spent.
 | Informed Consent | HBCU marching-band protest rap, hearing-room debate, male and female rappers vs. a WHO representative; extended cut adds a compensation round and a maternal-mortality verse | 94, G minor | saved |
 | Just Me and You | Slow hip-hop love song, husband-and-wife push-and-pull, whispered taunts and ad-libs | 72, D minor | saved |
 | Homicide on a Plate | Industrial boom-bap/horrorcore protest rap, direct food-industry indictment | 96, E-flat minor | saved |
+| Revolt of the Guards | Hardcore bottom-up history duet: raspy male growl against a deep commanding female lead, traded bars, crowd "bottom up" chant, spoken bridge and outro | 86, C-sharp minor | saved |
 | Mass Overdose | Cinematic conscious hip-hop, mass-poisoning indictment and awakening chant | 80, F-sharp minor | saved |
 | Misery | R&B soul trap with Afrobeats elements, addiction loop, layered harmonies and screechy bridge rap | 100, G minor | saved |
 | Walking Dead | Multi-region hardcore rap (East Coast, West Coast, Down South, Up North, UK drill, Brazilian baile funk), mental-exorcism spoken word | 140, D minor | saved |
@@ -92,7 +94,7 @@ already spent.
 | Rise Black Women | Militant all-female soul march, universal sisterhood, concealed-history truth-telling, call-and-response choir | 98, F minor | saved |
 | Our Vows | R&B soul trap piano ballet wedding duet, two love letters, soulful male/female harmony | 68, E-flat major | saved |
 | You Are Not a Sewer | Spoken-word soul-rap | 88, D minor | saved |
-| Revolt of the Guards | Down South hardcore hip-hop duet, bottom-up history as indictment, raspy male growl against a commanding female alto, call-and-response hook | 79, E-flat minor | saved |
+| Revolt of the Guards (Down South) | Down South hardcore hip-hop duet, bottom-up history as indictment, raspy male growl against a commanding female alto, call-and-response hook | 79, E-flat minor | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

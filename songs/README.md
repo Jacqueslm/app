@@ -56,6 +56,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Rise-Black-Women-Suno-Prompt.txt` | Rise Black Women — militant all-female soul march, universal sisterhood, concealed-history truth-telling, 98 BPM, F minor |
 | `Our-Vows-Suno-Prompt.txt` | Our Vows — R&B soul trap piano ballet wedding duet for Jessica and Kourtney, two love letters, soulful male/female harmony, 68 BPM, E-flat major |
 | `Revolt-Of-The-Guards-Down-South-Suno-Prompt.txt` | Revolt of the Guards (Down South) — Down South hardcore hip-hop duet, Zinn's *A People's History* from the basement ledgers up, raspy male growl and commanding female alto, 79 BPM, E-flat minor; pairs with the 86 BPM boom-bap version |
+| `The-Whole-Ledger-Suno-Prompt.txt` | The Whole Ledger — cinematic soul-protest hip-hop, the ledger read out year by year from 1492 to now, male/female traded verses, crowd-shout "I know the truth" chorus, 87 BPM, D minor |
 
 ## The register — read this before writing anything new
 
@@ -95,6 +96,7 @@ already spent.
 | Our Vows | R&B soul trap piano ballet wedding duet, two love letters, soulful male/female harmony | 68, E-flat major | saved |
 | You Are Not a Sewer | Spoken-word soul-rap | 88, D minor | saved |
 | Revolt of the Guards (Down South) | Down South hardcore hip-hop duet, bottom-up history as indictment, raspy male growl against a commanding female alto, call-and-response hook | 79, E-flat minor | saved |
+| The Whole Ledger | Cinematic soul-protest hip-hop, the whole ledger year by year, male/female traded verses, crowd-shout "I know the truth" chorus | 87, D minor | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

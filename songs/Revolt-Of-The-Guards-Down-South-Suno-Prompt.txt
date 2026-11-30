@@ -16,7 +16,7 @@ SHORT STYLE (Style box if the long one is rejected - 266)
 Down South hardcore hip-hop, 79 BPM, E-flat minor. Heavy half-time 808s, sub-bass, dark piano, organ, low brass, male choir hum. Raspy male growl and commanding female alto, call-and-response hook, sparse front-of-beat verses. Dirty, dry, no autotune. Original song.
 
 ------------------------------------------------------------------------
-LYRICS (paste into the Lyrics box - 4949)
+LYRICS (paste into the Lyrics box - 4947)
 ------------------------------------------------------------------------
 [Intro — spoken, male then female, 808 and organ only]
 MALE: They show you the lobby. Marble. "Behold the genius."
@@ -121,7 +121,7 @@ Same fucking building, same fucking mud
 
 [Outro — spoken, drums drop out]
 FEMALE: They can't rule without you.
-FEMALE: They can't fight without you.
+MALE: They can't fight without you.
 MALE: So who you guarding?
 BOTH: Go in the basement. Read the ledger. Then decide.
 FEMALE: Stop obeying.

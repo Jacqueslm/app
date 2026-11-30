@@ -54,6 +54,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Free-Your-Mind-Suno-Prompt.txt` | Free Your Mind — slow late-'60s soul-funk, direct named-belief seduction, 69 BPM, A-flat minor |
 | `Rise-Black-Women-Suno-Prompt.txt` | Rise Black Women — militant all-female soul march, universal sisterhood, concealed-history truth-telling, 98 BPM, F minor |
 | `Our-Vows-Suno-Prompt.txt` | Our Vows — R&B soul trap piano ballet wedding duet for Jessica and Kourtney, two love letters, soulful male/female harmony, 68 BPM, E-flat major |
+| `Revolt-Of-The-Guards-Suno-Prompt.txt` | Revolt of the Guards — Down South hardcore hip-hop duet, Zinn's *A People's History* from the basement ledgers up, raspy male growl and commanding female alto, 79 BPM, E-flat minor |
 
 ## The register — read this before writing anything new
 
@@ -91,6 +92,7 @@ already spent.
 | Rise Black Women | Militant all-female soul march, universal sisterhood, concealed-history truth-telling, call-and-response choir | 98, F minor | saved |
 | Our Vows | R&B soul trap piano ballet wedding duet, two love letters, soulful male/female harmony | 68, E-flat major | saved |
 | You Are Not a Sewer | Spoken-word soul-rap | 88, D minor | saved |
+| Revolt of the Guards | Down South hardcore hip-hop duet, bottom-up history as indictment, raspy male growl against a commanding female alto, call-and-response hook | 79, E-flat minor | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

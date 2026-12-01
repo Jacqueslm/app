@@ -62,6 +62,8 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Revolt-Of-The-Guards-Down-South-Suno-Prompt.txt` | Revolt of the Guards (Down South) — Down South hardcore hip-hop duet, Zinn's *A People's History* from the basement ledgers up, raspy male growl and commanding female alto, 79 BPM, E-flat minor; pairs with the 86 BPM boom-bap version |
 | `I-Aint-Buying-It-Suno-Prompt.txt` | I Ain't Buying It — very fast club hip-hop hook with the whole ledger (all five verses and the "I know the truth" chorus) chanted underneath as parenthetical background, 168 BPM, G major |
 | `Dad-Suno-Prompt.txt` | Dad — hardcore sentimental hip-hop for James Lee Malone: a son at four years old, a gunshot, a mother lost without her husband, a sister who was four months old, and the promise to be the man his father never got to raise; chorus four times, 90 BPM, A-flat minor |
+| `Paid-In-Applauds-Suno-Prompt.txt` | Paid in Applause — cinematic trap-horror confession: an artist itemizes the deal, the brother he buried, the van, the locked door, the money and the silence, 8 verses of 16 bars and 8 choruses, 87 BPM, B-flat minor |
+| `Revelation-Of-The-Mind-Suno-Prompt.txt` | Revelation of the Mind — raw boom-bap battle rap: the written verse and chorus kept word for word, chorus twice, 95 BPM, E minor |
 
 ## The register — read this before writing anything new
 
@@ -103,6 +105,8 @@ already spent.
 | Revolt of the Guards (Down South) | Down South hardcore hip-hop duet, bottom-up history as indictment, raspy male growl against a commanding female alto, call-and-response hook | 79, E-flat minor | saved |
 | I Ain't Buying It | Very fast club hip-hop hook over the whole bottom-up ledger chanted as background ad-libs, crowd-chant title hook | 168, G major | saved |
 | Dad | Hardcore sentimental hip-hop, a son's letter to his father killed when he was four, spoken-sung verses, raw sung chorus, soul-trap R&B harmonies, soft female answer on the last chorus | 90, A-flat minor | saved |
+| Paid in Applause | Cinematic trap-horror confession, low half-rapped male lead, whispered doubles, one cold female answer, eight 16-bar verses and eight choruses | 87, B-flat minor | saved |
+| Revelation of the Mind | Raw boom-bap battle rap, sneering conversational male lead, punch-ins, jeering crowd ad-libs | 95, E minor | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

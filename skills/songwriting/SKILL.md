@@ -1,5 +1,9 @@
 # Songwriting Skill
 
+> **The repo's locked delivery format is `songs/PROMPT-RULES.md`. Read it and
+> follow it exactly — audio prompt and lyrics stay two separate prompts, in the
+> same conversation, in the same sheet shape every time. Do not change it.**
+
 Use this skill whenever the user asks to write a song, lyrics, or a prompt for a music-generation tool.
 
 ## What to deliver

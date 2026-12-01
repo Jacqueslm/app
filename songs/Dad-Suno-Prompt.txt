@@ -1,0 +1,142 @@
+SUNO PROMPT — ORIGINAL HARDCORE SENTIMENTAL HIP-HOP "DAD"
+For James Lee Malone, from his son. A memory, a lesson, and a promise.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (paste into the Style box - 713 characters)
+------------------------------------------------------------------------
+Hardcore sentimental hip-hop at 90 BPM in A-flat minor, straight 4/4 with a heavy half-time pocket and a slight behind-the-beat drag. Booming kick, crisp snare, rolling triplet hi-hats, deep 808, dusty upright piano chords, warm Rhodes, muted guitar, low strings and a distant wordless choir pad. Male lead, gravelly and close, nearly spoken in the verses, opening into a raw sung chorus; soul-trap R&B harmonies stack under the hook, with a soft female answer on the final chorus. Sparse verses, drums dropping out for the bridge, 808 and piano carrying the outro. Warm analog mix, tape hiss, dry vocal front and center. Grieving, proud, tender, unbroken. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 349 characters)
+------------------------------------------------------------------------
+Hardcore sentimental hip-hop, 90 BPM, A-flat minor. Booming kick, crisp snare, triplet hats, deep 808, dusty piano, Rhodes, muted guitar, low strings, distant choir pad. Gravelly male lead, spoken-sung verses, raw sung chorus, soul-trap R&B harmonies, soft female answer at the end. Sparse, warm analog, tape hiss. Grieving, proud, tender. Original.
+
+------------------------------------------------------------------------
+LYRICS (paste into the Lyrics box - 3926 characters)
+------------------------------------------------------------------------
+[Intro — spoken low, over soft piano]
+Four years old.
+That's all the time we got.
+Everything after that, I had to guess.
+
+[Verse 1]
+I was four when the phone rang and the whole room went still,
+when the grown folks started talking and nobody said how.
+I didn't know what a gunshot was, not yet,
+I just knew my daddy wasn't coming home now.
+They said a bullet took your face before it took your life,
+said you never saw it coming, said it wasn't a fair fight.
+I didn't understand the words, I just understood the quiet,
+a house with your boots by the door and no one inside them.
+I keep one picture, creased down the middle,
+you holding me up like I was the whole world.
+I look at it now and I finally see
+you were teaching me how to stand before you had to leave.
+
+[Pre-Chorus]
+And I've been trying to build a man
+out of a memory and a name,
+out of stories other people tell
+and the parts I had to make.
+
+[Chorus]
+Daddy, Mr. James Lee Malone,
+I miss you.
+Your wife, my mother, missed you.
+Your other son missed you.
+And even though she don't remember,
+your daughter missed you.
+Daddy, Mr. James Lee Malone,
+I miss you.
+
+[Verse 2]
+I wish you were here to teach me how to be a man,
+how to shake a hand and mean it, how to hold my ground,
+how to shave, how to drive, how to fix what's broken,
+how to say I'm sorry without it costing my crown.
+I wish you were here to stand between me and the predators,
+the ones who smile while they measure what they can take,
+the ones who found a boy with no man in the house
+and treated him like a door that didn't lock.
+I had to learn the difference between a hand and a hook,
+between a mentor and a man who wants something back.
+I had to learn it the hard way, on my own,
+with no one to check the story or cover my back.
+Life was okay when you were here.
+I didn't know it then. I know it now, clear.
+
+[Chorus]
+Daddy, Mr. James Lee Malone,
+I miss you.
+Your wife, my mother, missed you.
+Your other son missed you.
+And even though she don't remember,
+your daughter missed you.
+Daddy, Mr. James Lee Malone,
+I miss you.
+
+[Verse 3]
+Mama was lost without you, she didn't know what to do,
+she didn't know how to survive with three kids to feed.
+She was a wife with a hole in the middle of her life,
+trying to be two people when she could barely be one.
+She never said it out loud, but I saw it at night,
+the light on in the kitchen, the same chair, the same silence.
+My sister was four months old when you left,
+so she don't remember your voice, don't remember your hands.
+And my brother and me, we had to fend for ourselves,
+had to grow up in a hurry, had to learn what nobody taught.
+It wasn't your fault. I know it wasn't your fault.
+But it still wasn't fair. I'm old enough to say it now.
+It was hard. It was sad. It was pitiful. It was painful.
+And I'm still the boy in the picture, holding on.
+
+[Chorus]
+Daddy, Mr. James Lee Malone,
+I miss you.
+Your wife, my mother, missed you.
+Your other son missed you.
+And even though she don't remember,
+your daughter missed you.
+Daddy, Mr. James Lee Malone,
+I miss you.
+
+[Bridge]
+I don't need to know the man who did it.
+I need to know the man you were.
+I need the lessons you never got to give me.
+I need the sound of your voice one more time.
+So I'm gonna be the man you would've raised,
+the one who protects, who guides, who stays,
+who shows up for his sister, his brother, his mother,
+who breaks the pattern instead of passing it over.
+I'm gonna carry your name the way you carried it,
+clean, and heavy, and mine.
+
+[Final Chorus]
+Daddy, Mr. James Lee Malone,
+I miss you.
+Your wife, my mother, missed you.
+Your other son missed you.
+And even though she don't remember,
+your daughter missed you.
+Daddy, Mr. James Lee Malone,
+I miss you.
+
+[Outro — spoken, piano only]
+I miss you, Daddy.
+Your wife missed you.
+Your other son missed you.
+And even though she don't remember,
+your daughter missed you.
+Mr. James Lee Malone.
+I hope you know.
+I hope you know.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (paste into the Exclude styles box - 151 characters)
+------------------------------------------------------------------------
+autotune, drill, EDM, pop polish, country, comedy, parody, fast rapping, guitar solos, bright synths, stadium drums, any named artist or song imitation
+
+------------------------------------------------------------------------

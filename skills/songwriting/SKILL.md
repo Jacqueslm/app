@@ -43,9 +43,12 @@ Suno has a character budget, and a sheet that ignores it cannot be pasted in. Th
 - **When the direction will not fit, cut in this order:** decorative adjectives, production trivia, instrumental lists that repeat, then arrangement notes already implied by the section tags. Never cut the hook, the story, or the lines carrying the idea.
 - **Delivery counts too:** keep the chat copy and the `.txt` sheet identical and within the limits, so whichever he pastes is the legal version.
 
-## No religion
+## No religion, unless the song is against it
 
-He wants spiritual songs with no religion in them. Inner awareness, stillness, honesty, light, growth — all fine. Named faith is not.
+He wants spiritual songs with no religion in them, except when the song's point
+is that a faith is a lie or that it dictates, misleads and damages. Inner
+awareness, stillness, honesty, light, growth — all fine. Named faith is not,
+unless it is the thing being indicted.
 
 Never use, in lyrics, spoken lines, titles, or the style prompt's wording:
 
@@ -55,7 +58,9 @@ Never use, in lyrics, spoken lines, titles, or the style prompt's wording:
 
 Say the same things in plain, human words instead: quiet, still, awake, honest, whole, clear, grown, aware, at peace, in my own chest, the light in here. A line that needs a religious word has not finished being written.
 
-**No genre-name exception.** `gospel`, `church`, `gospel choir`, `gospel-soul` stay out of the style box too, and out of titles and tags. Describe the sound instead — organ, Hammond, choir, warm analog, uplifted, triumphant. An organ-and-choir soul ballad asks for the same thing a gospel-soul ballad does without putting a faith in the prompt.
+**The one exception: a song against religion.** When the song's argument is that a faith is a lie, a racket or a control system — or that it dictates, misleads and damages — those words are allowed in the lyrics, the spoken lines, the title and the section tags, wherever the argument needs them. The exception is one-way: religion named to uplift, endorse, preach or sell itself is still banned, and a religious word standing in for a feeling is still banned. Songs already written stay exactly as they are; nothing old is rewritten to fit this.
+
+**No genre-name exception in the style box.** `gospel`, `church`, `gospel choir`, `gospel-soul` stay out of the style box too, and out of titles and tags that are not indicting it. The style box is sound only, so describe the sound instead — organ, Hammond, choir, warm analog, uplifted, triumphant. An organ-and-choir soul ballad asks for the same thing a gospel-soul ballad does without putting a faith in the prompt.
 
 **Spirit and spiritual are fine as mood, not as deity.** Spiritual/spirit describing a person's own inner life or a song's feeling is allowed — `spiritual`, `a spiritual record`, `in his own spirit`. Banned only as a divine person or a practice: the Spirit, Holy Spirit, spirit-filled, spirit of God. `soul` in the musical sense is always fine; `saved`, `salvation`, `redeemed` in the religious sense are not.
 

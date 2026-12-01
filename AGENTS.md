@@ -15,8 +15,11 @@ The short version, so no chat has to guess:
   each heading.
 - Limits: style 1000 (aim 700-900), short style 200-350, lyrics 5000 (aim
   2500-4000).
-- No religion words, in lyrics or in the style wording. `soul` as a genre is
-  fine.
+- No religion words, in lyrics or in the style wording — **except when the song
+  is against religion**: naming a faith as a lie, a racket or a control system,
+  or how it dictates, misleads and damages, is allowed in lyrics, titles and
+  tags. Uplifting or endorsing it stays banned, and the style box still names no
+  religion. Songs already written stay as they are. `soul` as a genre is fine.
 - Every song gets its sheet the same session and a row in **both** tables of
   `songs/README.md`.
 - Only the song the user asked for is written or edited. Do not restyle older

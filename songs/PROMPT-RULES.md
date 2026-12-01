@@ -93,7 +93,7 @@ chat-only — and it is registered in **both** tables of `songs/README.md`: the
 writing anything new, read the register and take a lane, tempo and key no
 existing row already holds.
 
-## 5. No religion
+## 5. No religion, unless the song is against it
 
 Never in lyrics, spoken lines, titles, tags or the style wording: God, Lord,
 Jesus, Christ, Father, Holy, Spirit (as a deity), Ghost, angels, saints, divine,
@@ -107,8 +107,29 @@ Say the same things in plain human words: quiet, still, awake, honest, whole,
 clear, grown, aware, at peace, in my own chest, the light in here.
 
 `spirit` / `spiritual` is fine as mood, never as a deity. `soul` in the musical
-sense is always fine. Every sheet is checked against this list, and the check is
-reported.
+sense is always fine.
+
+**Exception — religion may be named to speak against it.** When the song is
+making the case, the words are allowed: calling a faith a lie, a racket or a
+control system, and naming how it dictates, misleads and damages — the pulpit,
+the collection plate, the fear, the promise that never pays, what it leaves
+behind. That goes in the lyrics, the spoken lines, the title and the section
+tags, wherever it carries the argument.
+
+It does not go in the style box. The audio prompt is sound only and carries no
+story text for any subject, so the sound is described as sound and the faith is
+not named there.
+
+The exception is one-way. Religion named to uplift, endorse, preach or sell
+itself is still banned, and a religious word standing in for a feeling is still
+banned. Plain human words remain the default everywhere the song is not
+indicting religion.
+
+Songs already written stay exactly as they are. This exception rewrites no
+existing sheet — nothing old is cut, softened or "fixed" unless the user asks
+for that song by name.
+
+Every sheet is checked against this list, and the check is reported.
 
 ## 6. Do not change what was not asked
 

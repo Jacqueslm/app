@@ -1,0 +1,114 @@
+SUNO PROMPT — ORIGINAL WARM SOUL-RAP "DA DOPE MAN"
+The same corner and the same voice as the street record, flipped: the dope man
+who comes to the hood with nothing to sell and everything to give — knowledge,
+school, clinic, food, keys, lights, interest-free loans with a year of
+forgiveness — no drugs, no pimping, no debt, no color line, just order and unity.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 786 characters)
+------------------------------------------------------------------------
+Warm mid-tempo soul-rap at 85 BPM in E major, live band in a small room, mixed dry and close with a round low end. One warm four-chord loop that never leaves — E, B, C#m, A — on a Rhodes with the tremolo barely moving, an upright bass walking under it, clean chicken-scratch guitar on the offbeats, a lazy kick and brushed snare, tambourine and hand claps on the two and four, a Hammond pad swelling in the last chorus. Male lead a warm street baritone, half-rapped, conversational and unhurried, clear diction, every line landing like advice from somebody who stayed; a double-tracked whisper under the hook. The chorus is a block crowd chant, eight or nine voices, loose and human, never sung. Wide, warm, communal, unpolished. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 346 characters)
+------------------------------------------------------------------------
+Warm mid-tempo soul-rap, 85 BPM, E major. Live band: Rhodes looping E–B–C#m–A, walking upright bass, clean offbeat guitar, lazy kick, brushed snare, tambourine, hand claps, Hammond swell. Male street baritone, half-rapped and conversational, double-tracked whisper, loose crowd chant chorus, never sung. Warm, communal, unpolished. Original song.
+
+------------------------------------------------------------------------
+LYRICS (Lyrics box - 3107 characters)
+------------------------------------------------------------------------
+[Intro — spoken low, bass and snaps only]
+Bag on my shoulder, block in my chest.
+No product. No powder. No pills.
+Just paper. Just keys. Just food.
+They see the bag and they call me the Dope Man.
+Let 'em.
+
+[Chorus]
+They call me the Dope Man, Dope Man
+Just giving it all away, man
+Freeing my people, man
+
+[Verse 1]
+I pull up on the corner where they used to serve death,
+same curb, same corner, different air in my chest,
+same young boys leaning on the same gray gate —
+except now they got a number and a name and a date.
+I ain't got nothing in the bag but a lease and a deed,
+a folder with a school form and a clinic receipt,
+a card that says the lights stay on, the water stay clear,
+and a line at the bottom: no interest here.
+Take your time. I ain't got nowhere to be but here.
+I'll help you if I can, and I can, so kill the fear.
+They said the block don't change. It changed when we fed it.
+First plate free forever — and the storefront said it.
+
+[Chorus]
+They call me the Dope Man, Dope Man
+Just giving it all away, man
+Freeing my people, man
+
+[Verse 2]
+No one special. No king. No name on the door.
+Order and unity. That's the whole war.
+You want a house? Pick a key off the board.
+Luxury, no rent, no credit, no cord.
+A loan with no interest, a year before you pay,
+and if the year don't fix it, we push the thing away.
+Debt don't exist on this block — that's the rule.
+You ain't a number, you ain't a balance, you ain't a tool.
+School free. Doctor free. Groceries stacked to the roof.
+You want work? Take the truck, take the route, take the proof.
+I ain't the plug. I'm the pipe and the water and the well.
+The only thing I'm pushing is a door out of the cell.
+
+[Chorus]
+They call me the Dope Man, Dope Man
+Just giving it all away, man
+Freeing my people, man
+
+[Bridge — spoken, band drops to bass, snaps and one organ note]
+Let me tell you about your history,
+'cause a man who knows what he built don't beg for a place in it.
+They took the land, the ledger, the name, the patent,
+then sold you a cure for a sickness they manufactured.
+That's the old block. This the new block.
+
+[Verse 3]
+No drugs on this block, and I mean all of 'em —
+not the powder, not the pipe, not the pill with a logo on,
+especially not the ones with a doctor's permission,
+the ones that keep a whole neighborhood missing.
+No pimping. No selling a woman a corner.
+Your mama, your sister, your wife, your girlfriend — I warn ya,
+every woman on this block walk like the rent is paid,
+'cause it is, and the debt they put on her is dead.
+Color don't matter. Status don't matter. Past don't matter.
+Sexism out, poverty out, every chain gets shattered.
+Pick up the pieces of the puzzle, keep it moving,
+one block at a time — and the whole thing is proving.
+
+[Chorus]
+They call me the Dope Man, Dope Man
+Just giving it all away, man
+Freeing my people, man
+
+[Final Chorus — doubled, whole block, organ in]
+They call me the Dope Man, Dope Man
+Just giving it all away, man
+Freeing my people, man
+
+[Outro — spoken low, band out]
+No product. No powder. No pills.
+Just paper. Just keys. Just food.
+They call me the Dope Man.
+Let 'em.
+Free.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 185 characters)
+------------------------------------------------------------------------
+singing, sung vocals, auto-tune, trap hi-hat rolls, drill, EDM drop, pop polish, R&B gloss, loud belting, comedy, parody, crowd noise, stadium reverb, any named artist or song imitation
+
+------------------------------------------------------------------------

@@ -55,6 +55,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Walking-Dead-Suno-Prompt.txt` | Walking Dead — multi-region hardcore rap, mental-exorcism spoken word, 140 BPM, D minor |
 | `Winner-in-Life-Suno-Prompt.txt` | Winner in Life — triumphant trading anthem with 7x "I am winner" chants and ad-libs, fast verses and half-time chorus, 88 BPM, B minor |
 | `God-Queen-Suno-Prompt.txt` | God Queen — seductive, synthesizer-free, all-female Black-woman rebirth anthem, spoken-word verses, four-cycle female chant chorus, 91 BPM, C-sharp minor |
+| `God-Queen-HipHop-Suno-Prompt.txt` | God Queen (hip-hop) — whispered, tongue-twisting male/female duet: the Queen drops the lowdown on the lies society runs on, female rapper on the verses and the male rapping the chorus, no singing, 97 BPM, A-flat major |
 | `Im-Here-To-Make-You-Remember-Suno-Prompt.txt` | I'm Here to Make You Remember — Southern country-soul memory ballad, 84 BPM, E minor |
 | `Free-Your-Mind-Suno-Prompt.txt` | Free Your Mind — slow late-'60s soul-funk, direct named-belief seduction, 69 BPM, A-flat minor |
 | `Rise-Black-Women-Suno-Prompt.txt` | Rise Black Women — militant all-female soul march, universal sisterhood, concealed-history truth-telling, 98 BPM, F minor |
@@ -66,7 +67,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Revelation-Of-The-Mind-Suno-Prompt.txt` | Revelation of the Mind — raw boom-bap battle rap: the written verse and chorus kept word for word, chorus twice, 95 BPM, E minor |
 | `Unite-Suno-Prompt.txt` | Unite — fast late-'90s-style club-rap unity anthem: the ooh runs and the shouted chant kept as the vocal bed, four verses on the same block and the same bill, 93 BPM, F-sharp major |
 | `Slow-Grind-99-Suno-Prompt.txt` | Slow Grind '99 — slow-burn trap slow jam for freaky slow dancing with '90s appeal: breathy male tenor over a half-time 808, whispered ad-libs, a soft female answer and a half-rapped bridge, 71 BPM, G-sharp minor |
-| `What-I-Came-To-Prove-Suno-Prompt.txt` | What I Came to Prove — fast argument-duet hip-hop love song: a concerned man and a woman who sells her time sprint through traded bars about her worth and his nerve, call-and-response chorus with no sung hook, 120 BPM, F major |
+| `What-I-Came-To-Prove-Suno-Prompt.txt` | What I Came to Prove — fast Jersey-club party rap with drill 808s: whole hood in the building, a man and a woman trading chant-hook bars over the kick with a hands-up break and no sung melody, 141 BPM, F major |
 
 ## The register — read this before writing anything new
 
@@ -102,6 +103,7 @@ already spent.
 | Walking Dead | Multi-region hardcore rap (East Coast, West Coast, Down South, Up North, UK drill, Brazilian baile funk), mental-exorcism spoken word | 140, D minor | saved |
 | Winner in Life | Triumphant trading anthem, heartbroken-to-victorious, fast tongue-twister verses, half-time chorus, 7x "I am winner" chant and ad-libs | 88, B minor | saved |
 | God Queen | Seductive, synthesizer-free, all-female Black-woman rebirth anthem, spoken-word verses, four-cycle "wake the fuck up" chant chorus, female choir | 91, C-sharp minor | saved |
+| God Queen (hip-hop) | Whispered tongue-twist hip-hop duet: the God Queen drops the lowdown on society's lies to people told not to ask, female rapper leads the verses, male raps the chorus, no sung vocals | 97, A-flat major | saved |
 | Rise Black Women | Militant all-female soul march, universal sisterhood, concealed-history truth-telling, call-and-response choir | 98, F minor | saved |
 | Our Vows | R&B soul trap piano ballet wedding duet, two love letters, soulful male/female harmony | 68, E-flat major | saved |
 | You Are Not a Sewer | Spoken-word soul-rap | 88, D minor | saved |
@@ -112,7 +114,7 @@ already spent.
 | Revelation of the Mind | Raw boom-bap battle rap, sneering conversational male lead, punch-ins, jeering crowd ad-libs | 95, E minor | saved |
 | Unite | Fast late-'90s-style club-rap unity anthem, sparse synth stabs, shouted chant hook with the chant running under every section | 93, F-sharp major | saved |
 | Slow Grind '99 | Slow-burn trap slow jam, freaky slow dancing with '90s appeal, breathy male tenor, whispered ad-libs, soft female answer, half-rapped bridge | 71, G-sharp minor | saved |
-| What I Came to Prove | Fast argument-duet hip-hop love song: concerned male against a defensive female who sells her time, traded bars at a sprint, call-and-response chorus, no sung hook | 120, F major | saved |
+| What I Came to Prove | Fast Jersey-club party rap with drill 808s: whole-hood chant hook, male and female trading party bars, crowd call-and-response, hands-up dance break | 141, F major | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

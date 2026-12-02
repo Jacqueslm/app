@@ -1,0 +1,119 @@
+SUNO PROMPT — ORIGINAL WHISPERED HIP-HOP DUET "GOD QUEEN" (HIP-HOP VERSION)
+The God Queen drops the lowdown on the lies society runs on — the textbook, the
+loan, the screen, the collection plate, the war — while the crowd answers back
+in a whisper. Female rapper on the verses, male rapping the chorus; both
+whispered and tongue-twisting, no singing anywhere.
+The hip-hop cut; pairs with the 91 BPM all-female spoken-word sheet of the same song.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 838 characters)
+------------------------------------------------------------------------
+Whispered hip-hop duet at 97 BPM in A-flat major, close, dusty and conspiratorial. Muffled boom-bap kick, tight dry snare, a deep 808 sliding slow underneath, brushed hats ticking double-time, upright bass plucking a two-note walk, one muted Rhodes chord, a low piano note, vinyl crackle and tape hiss; drums sparse, every pocket left open. Both voices close-mic'd and dry, whispered at the ear, breath and consonants pushing the level: the female low and even, teeth in it, sprinting clipped tongue-twisting runs; the male darker, muttering the hook like a secret passed in a hallway, both of them twisting syllables at double speed on the chorus. No sung notes, no melody, no harmony, no choir, no auto-tune. Vocal front, drums close, cold and regal, like a verdict read quietly. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 346 characters)
+------------------------------------------------------------------------
+Whispered hip-hop duet, 97 BPM, A-flat major. Boom-bap kick, tight snare, slow deep 808, double-time hats, upright bass, muted Rhodes, low piano, vinyl crackle. Both voices close-mic'd, whispered, breath audible, tongue-twisting double-time runs; female low and even, male darker. No singing, no melody, no auto-tune. Sparse, cold. Original song.
+
+------------------------------------------------------------------------
+LYRICS (Lyrics box - 3502 characters)
+------------------------------------------------------------------------
+[Intro — female, whispered, no drums]
+They told you don't ask.
+They told you don't look.
+They told you that's just how it is, and you nodded.
+Look at me.
+I'm the God Queen.
+And I'm dropping it low.
+
+[Chorus — male lead, female doubling, both whispered, tongue-twisting]
+She ain't dropping, she ain't dropping, she ain't dropping, she ain't dropping
+She ain't dropping, she ain't dropping — she dropping it low
+Go, go, go, go, go, go, go
+So stupid, nose grows, everybody knows
+She low, she low, she dropping it low
+She dropping it low, low, low, low
+Every time, every time, that's what you got to
+That's what you got to, that's what you got to
+God Queen, she be
+She don't hesitate
+
+[Verse 1 — female, whispered, fast]
+They told you the land was empty, told you nobody was here,
+told you the ships brought freedom and the books just disappeared.
+The textbook got a stitch in it, a seam down the spine,
+half the page missing and they call the rest a line.
+They stamp it a fact and you never once checked,
+so the lie runs the school and the school runs your head.
+They told you work harder, pull your boots up, shine your shoe,
+then hid the rent in the fine print — that's the trick they run on you.
+Nose grows. Nose grows. Every time they talk.
+A liar in a suit, and the suit just walks.
+
+[Chorus — male lead, female doubling, both whispered, tongue-twisting]
+She ain't dropping, she ain't dropping, she ain't dropping, she ain't dropping
+She ain't dropping, she ain't dropping — she dropping it low
+Go, go, go, go, go, go, go
+So stupid, nose grows, everybody knows
+She low, she low, she dropping it low
+She dropping it low, low, low, low
+Every time, every time, that's what you got to
+That's what you got to, that's what you got to
+God Queen, she be
+She don't hesitate
+
+[Verse 2 — female, sharper]
+Sunday morning, channel seven, same script, different screen,
+give what you can't afford and wait for what you ain't seen.
+The plate go round like a wheel with no car,
+promise in the sky, receipt in the jar.
+They told you ask a question and you're bitter, you're loud,
+angry in the mouth, too much for the crowd.
+But a lie don't get mad when you read it out loud.
+A lie gets a lawyer. A lie gets a crowd.
+
+[Bridge — traded, whispered]
+(Male) Not me, not me, not me.
+(Female) Yes, you. Yes, you. Yes, you.
+(Male) I ain't never believed it.
+(Female) Then why do you repeat it?
+(Male) Know what I'm saying?
+(Female) Y'all understand.
+(Both) Every time, every time, that's what you got to.
+
+[Verse 3 — female, building]
+They told you the medicine's free and the food is a choice,
+the pill is a cure and the plate is a voice.
+The war was a rescue, the loan was a gift,
+the cage was protection, the ladder was a lift.
+Every country got a story that it tells on itself,
+blame at the bottom, keep the gold on the shelf.
+I ain't here to be nice. I ain't here to be calm.
+I'm here with the lowdown, low in my palm.
+
+[Final Chorus — both, faster, whispered, tongue-twist]
+She ain't dropping, she ain't dropping, she ain't dropping, she ain't dropping
+She ain't dropping, she ain't dropping — she dropping it low
+Go, go, go, go, go, go, go
+So stupid, nose grows, everybody knows
+She low, she low, she dropping it low
+She dropping it low, low, low, low
+Every time, every time, that's what you got to
+That's what you got to, that's what you got to
+God Queen, she be
+She don't hesitate
+
+[Outro — female, whispered, drums out]
+You can keep the story.
+I'll keep the receipt.
+Low. Low.
+The lowdown is low.
+God Queen, she be.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 180 characters)
+------------------------------------------------------------------------
+singing, sung vocals, melodic hooks, harmonies, choir, auto-tune, pop polish, R&B, EDM, drill, mumble, comedy, parody, loud belting, crowd noise, any named artist or song imitation
+
+------------------------------------------------------------------------

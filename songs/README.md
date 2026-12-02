@@ -65,6 +65,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Paid-In-Applauds-Suno-Prompt.txt` | Paid in Applause — cinematic trap-horror confession: an artist itemizes the deal, the brother he buried, the van, the locked door, the money and the silence, 8 verses of 16 bars and 8 choruses, 87 BPM, B-flat minor |
 | `Revelation-Of-The-Mind-Suno-Prompt.txt` | Revelation of the Mind — raw boom-bap battle rap: the written verse and chorus kept word for word, chorus twice, 95 BPM, E minor |
 | `Unite-Suno-Prompt.txt` | Unite — fast late-'90s-style club-rap unity anthem: the ooh runs and the shouted chant kept as the vocal bed, four verses on the same block and the same bill, 93 BPM, F-sharp major |
+| `Slow-Grind-99-Suno-Prompt.txt` | Slow Grind '99 — slow-burn trap slow jam for freaky slow dancing with '90s appeal: breathy male tenor over a half-time 808, whispered ad-libs, a soft female answer and a half-rapped bridge, 71 BPM, G-sharp minor |
 
 ## The register — read this before writing anything new
 
@@ -109,6 +110,7 @@ already spent.
 | Paid in Applause | Cinematic trap-horror confession, low half-rapped male lead, whispered doubles, one cold female answer, eight 16-bar verses and eight choruses | 87, B-flat minor | saved |
 | Revelation of the Mind | Raw boom-bap battle rap, sneering conversational male lead, punch-ins, jeering crowd ad-libs | 95, E minor | saved |
 | Unite | Fast late-'90s-style club-rap unity anthem, sparse synth stabs, shouted chant hook with the chant running under every section | 93, F-sharp major | saved |
+| Slow Grind '99 | Slow-burn trap slow jam, freaky slow dancing with '90s appeal, breathy male tenor, whispered ad-libs, soft female answer, half-rapped bridge | 71, G-sharp minor | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

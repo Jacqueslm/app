@@ -1,0 +1,170 @@
+SUNO PROMPT — ORIGINAL SLOW TRAP SLOW-JAM "SLOW GRIND '99"
+A dim, red-lit slow dance that drags the tempo back to the late nineties.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (paste into the Style box - 744 characters)
+------------------------------------------------------------------------
+Slow-burn trap slow jam at 71 BPM in G-sharp minor, half-time so the 808 sits heavy under fast rolling hats. Deep gliding 808, sparse kick, soft snares, triplet hi-hats low in the mix, finger snaps, brushed claps, warm Rhodes on minor-nine chords, muted clean guitar, airy analog pads, cassette hiss and vinyl crackle, one filtered vocal chop. Close-mic male tenor, breathy and behind the beat, natural runs and stacked harmonies on the hook; a soft female voice answers in the gaps; whispered ad-libs all through. Dim, humid, red-lit, bodies close, no rush, the groove dragging while the hats keep moving. Cassette-tape warmth, wide stereo, vocal forward, 808 controlled, low end round. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 324 characters)
+------------------------------------------------------------------------
+Slow-burn trap slow jam, 71 BPM, G-sharp minor, half-time 808 under rolling hats. Gliding 808, sparse kick, soft snares, snaps, warm Rhodes minor-nines, muted guitar, analog pads, cassette hiss. Breathy male tenor with runs and stacked harmonies, soft female answers, whispered ad-libs. Dim, red-lit, no rush. Original song.
+
+------------------------------------------------------------------------
+LYRICS (paste into the Lyrics box - 3863 characters)
+------------------------------------------------------------------------
+[Intro — 808 slide, cassette hiss, whispers]
+(Slow it down)
+Yeah...
+(Slow it down)
+Lights low.
+(Hands on)
+Ninety-nine in the deck.
+(Let it run)
+
+[Verse 1 — breathy male lead]
+DJ cut the tempo, dropped it down to a crawl,
+now the whole room's a bedroom with the lights turned low.
+Red on the wall, ice sweating in a cup,
+she backs it up slow and the whole floor slows up.
+Vanilla and smoke in her hair when she turns,
+hand on my shoulder like she already learned.
+I don't say a word, I just set the pace,
+one hand on her waist, one hand in the space.
+(Yeah)
+That's the move.
+(That's the move)
+
+[Pre-Chorus — harmonies build]
+She said, "Don't rush it."
+(Don't rush)
+"Let the record take its time."
+(Take its time)
+Two-step turned into a slow grind,
+(Slow grind)
+and the bassline's doing all the talking now.
+
+[Chorus — lead, stacked harmonies]
+Slow grind, ninety-nine, lights down low
+(Slow grind)
+Back it up, take it down, don't let go
+(Don't let go)
+Freaky on the floor like the nineties never left
+(Never left)
+Slow grind, slow grind, till there's nothing left
+(Nothing left)
+Slow grind, ninety-nine, hold that pace
+(Hold it)
+Whole room moving like a slow-motion wave
+(Slow motion)
+Don't need a clock, don't need a light
+(No light)
+Just a beat and a body and a long, slow night
+(Long night)
+
+[Verse 2 — male lead]
+Her friend's holding her drink, mine's holding the wall,
+the DJ played two slow ones, now he's got us all.
+No phone in my hand, just a hand on her hip,
+the way that she moves got the whole damn room quiet.
+Sweat on the glass, bass in the floor,
+she laugh in my ear like she want one more.
+Cardigan off, shoes by the door,
+nobody leaving till they close the whole floor.
+(Yeah)
+One more.
+(One more)
+
+[Pre-Chorus — harmonies build]
+She said, "Don't rush it."
+(Don't rush)
+"Let the record take its time."
+(Take its time)
+Two-step turned into a slow grind,
+(Slow grind)
+and the bassline's doing all the talking now.
+
+[Chorus — lead, stacked harmonies]
+Slow grind, ninety-nine, lights down low
+(Slow grind)
+Back it up, take it down, don't let go
+(Don't let go)
+Freaky on the floor like the nineties never left
+(Never left)
+Slow grind, slow grind, till there's nothing left
+(Nothing left)
+Slow grind, ninety-nine, hold that pace
+(Hold it)
+Whole room moving like a slow-motion wave
+(Slow motion)
+Don't need a clock, don't need a light
+(No light)
+Just a beat and a body and a long, slow night
+(Long night)
+
+[Bridge — half-rapped, snaps and 808 only]
+Turn around, slow.
+(Turn around)
+Hands down, low.
+(Hands down)
+Back to the front, don't break the line,
+(Don't break it)
+we got all night and we ain't watching time.
+(No time)
+She said, "Keep it freaky, keep it clean,"
+(Keep it clean)
+"keep it moving like a slow machine."
+(Slow)
+Red light, bassline, one long grind,
+(One long grind)
+if this is a throwback, take me back to ninety-nine.
+(Ninety-nine)
+
+[Verse 3 — male lead, softer]
+Now the room's a slow river and we're all in the flow,
+couples in the corner moving two miles an hour or so.
+Somebody's laughing, somebody's gone,
+somebody's slow dancing to the end of the song.
+I ain't in a hurry, she ain't in a rush,
+the whole night's a candle and we're keeping it lit.
+(Yeah)
+Keep it lit.
+(Burning slow)
+
+[Final Chorus — full, all harmonies]
+Slow grind, ninety-nine, lights down low
+(Slow grind)
+Back it up, take it down, don't let go
+(Don't let go)
+Freaky on the floor like the nineties never left
+(Never left)
+Slow grind, slow grind, till there's nothing left
+(Nothing left)
+Slow grind, ninety-nine, hold that pace
+(Hold it)
+Whole room moving like a slow-motion wave
+(Slow motion)
+Don't need a clock, don't need a light
+(No light)
+Just a beat and a body and a long, slow night
+(Long night)
+
+[Outro — 808 fading, cassette hiss, whispers]
+(Don't rush)
+(Slow grind)
+Ninety-nine...
+(Slow grind)
+Lights low.
+(Hands on)
+Don't let go.
+(Don't let go)
+(Slow...)
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (paste into the Exclude styles box - 158 characters)
+------------------------------------------------------------------------
+drill, hard aggressive trap, EDM drops, festival synths, pop polish, country, rock, comedy, parody, explicit sexual detail, any named artist or song imitation
+
+------------------------------------------------------------------------

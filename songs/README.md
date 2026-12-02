@@ -68,6 +68,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Unite-Suno-Prompt.txt` | Unite — fast late-'90s-style club-rap unity anthem: the ooh runs and the shouted chant kept as the vocal bed, four verses on the same block and the same bill, 93 BPM, F-sharp major |
 | `Slow-Grind-99-Suno-Prompt.txt` | Slow Grind '99 — slow-burn trap slow jam for freaky slow dancing with '90s appeal: breathy male tenor over a half-time 808, whispered ad-libs, a soft female answer and a half-rapped bridge, 71 BPM, G-sharp minor |
 | `What-I-Came-To-Prove-Suno-Prompt.txt` | What I Came to Prove — fast Jersey-club party rap with drill 808s: whole hood in the building, a man and a woman trading chant-hook bars over the kick with a hands-up break and no sung melody, 141 BPM, F major |
+| `Dig-Suno-Prompt.txt` | Dig — slow hypnotic self-discovery rap: focus, discipline and the trauma dug through instead of around, the "diggy diggy" chant kept as the hook, 64 BPM, G-flat major |
 
 ## The register — read this before writing anything new
 
@@ -115,6 +116,7 @@ already spent.
 | Unite | Fast late-'90s-style club-rap unity anthem, sparse synth stabs, shouted chant hook with the chant running under every section | 93, F-sharp major | saved |
 | Slow Grind '99 | Slow-burn trap slow jam, freaky slow dancing with '90s appeal, breathy male tenor, whispered ad-libs, soft female answer, half-rapped bridge | 71, G-sharp minor | saved |
 | What I Came to Prove | Fast Jersey-club party rap with drill 808s: whole-hood chant hook, male and female trading party bars, crowd call-and-response, hands-up dance break | 141, F major | saved |
+| Dig | Slow hypnotic conscious rap: a man digs through focus, discipline and the trauma he stopped running from, felt piano and cello over one four-chord loop, chant hook | 64, G-flat major | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

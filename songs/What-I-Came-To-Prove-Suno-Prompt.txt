@@ -1,0 +1,155 @@
+SUNO PROMPT — ORIGINAL FAST ARGUMENT-DUET HIP-HOP "WHAT I CAME TO PROVE"
+A concerned man and a woman who sells her time, trading bars at a sprint until it turns into a love song.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 823 characters)
+------------------------------------------------------------------------
+Fast boom-bap argument duet at 120 BPM in F major: kick punching every beat, snare cracking on the two and four, sixteenth-note hats, handclaps, tambourine on the backbeat, a walking muted bass line, one chopped piano stab looping, a bright horn riff, no half-time drop and no slow section anywhere. Male raspy baritone, blunt and conversational, sprinting the bars; female alto, sharp, fast, cutting in and overlapping, never sweet; they trade lines and finish each other's bars, ad-libs answering across the stereo. Call-and-response chorus with no sung hook, spoken asides left in. Street corner, car window down, close-mic, vocal forward, drums hard, bass warm, little reverb. Cocky, confrontational, tender underneath. No auto-tune, no R&B gloss, no pop polish. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 331 characters)
+------------------------------------------------------------------------
+Fast boom-bap argument duet, 120 BPM, F major. Kick on every beat, cracking snare, sixteenth hats, walking muted bass, chopped piano stab, horn riff, no half-time drop. Raspy male baritone and sharp female alto sprinting traded bars, call-and-response chorus, no sung hook. Cocky, confrontational, tender underneath. Original song.
+
+------------------------------------------------------------------------
+LYRICS (Lyrics box - 4579 characters)
+------------------------------------------------------------------------
+[Intro — both, spoken, straight in]
+(Male) Hey, cutie cutie with the big booty.
+Why you out here selling your body?
+(Female) Hey, nigga nigga, mind your damn business.
+You the one that can't afford to pay.
+(Male) I can afford it. I just ain't buying.
+(Female) Then stop watching.
+(Both) Okay. Alright.
+
+[Chorus — traded, call-and-response, full speed]
+(Male) Hey cutie cutie with the big booty
+Why you out here selling your body?
+(Female) Hey nigga nigga, mind your damn business
+You the one that can't afford to pay
+(Male) Okay, alright
+(Female) Okay, alright
+(Male) Wake up, get your shit right
+(Female) Get your shit together
+(Male) You ain't living right
+(Female) I'm cold
+(Male) You tight
+(Both) But everybody trying to be out of sight
+(Male) I'm going off
+(Female) I'm going on
+(Male) But I'm a—
+(Both) But a nigga go home
+(Female) I keep me going
+(Male) I keep it flowing
+(Both) I'm like a lion, man
+
+[Verse 1 — male, blunt, sprinting]
+I see you on that corner in the cold-ass light,
+heels in your hand at the end of the night.
+You call it a hustle, I call it a cage,
+you call it a price, I call it a wage.
+Phone full of men who don't know your name,
+and a mirror in the morning that don't look the same.
+You worth more than a room and a rate,
+more than a text at 2 a.m. saying "how much, babe."
+(Female) Don't.
+(Male) I'm telling you the truth.
+(Female) You don't know my life.
+(Male) I know what it's costing you.
+
+[Verse 2 — female, defensive, sharper, pushing the beat]
+Don't come around here with your cape and your speech,
+talking 'bout my body like it's something you can teach.
+You mad 'cause you can't afford me, say it with your chest,
+you want the whole show but you ain't got the rest.
+I ain't selling my body, I'm selling my time,
+and the difference is a contract and a line.
+You say I'm worth more — worth more to who?
+To you, sitting there, with nothing to do?
+You want to rescue me so bad, go rescue your rent,
+I pay mine on the first, and I don't need your consent.
+
+[Pre-Chorus — traded, in each other's faces, no let-up]
+(Male) You're too smart for this.
+(Female) You're too broke to say it.
+(Male) I ain't broke, I'm honest.
+(Female) Honest don't pay the deposit.
+(Male) I ain't trying to own you.
+(Female) You're trying to fix me.
+(Both) Same thing, different word — and I ain't with it.
+
+[Verse 3 — male, pleading through the pride, driving]
+We be rolling up through the streets in the same old ride,
+me trying to help and trying not to talk from the side.
+Trying to teach, trying to reach, trying to keep you away from the sea,
+'cause they playing you, dismissing you, and you don't see what they do to you.
+All in your face with a smile and a fee,
+and you call it love 'cause he bought you a drink.
+But this is what I came to prove, to prove, to prove:
+a body ain't a business, and a price ain't a move.
+
+[Verse 4 — female, cold, then honest, still moving]
+Say it again, louder, for the ones in the back,
+you the one that's pressed, I'm the one getting paid.
+I got my own keys, I got my own car,
+I got a phone that lights up when he want me.
+You got a speech and a whole lot of nerve,
+coming 'round here like you paying my bills.
+If you love me, love me, don't fix me,
+if you can't do neither, then mind your business.
+(Female, softer) But you keep coming back.
+(Male) 'Cause I mean it.
+(Female) Then say it without the speech.
+(Male) Come home tonight and I'll say it with my chest.
+
+[Bridge — both, half-rapped, drums drop to kick and hat]
+(Male) I'm cold.
+(Female) You tight.
+(Male) I'm right.
+(Female) You might.
+(Male) I'm going off.
+(Female) I'm going on.
+(Both) And we still here arguing all night long.
+(Male) You keep me going.
+(Female) You keep it flowing.
+(Both) We like a lion and a lioness and we both knowing.
+
+[Final Chorus — both, full, ad-libs, everything at once]
+(Male) Hey cutie cutie with the big booty
+Why you out here selling your body?
+(Female) Hey nigga nigga, mind your damn business
+You the one that can't afford to pay
+(Male) Okay, alright
+(Female) Okay, alright
+(Male) Wake up, get your shit right
+(Female) Get your shit together
+(Male) You ain't living right
+(Female) I'm cold
+(Male) You tight
+(Both) But everybody trying to be out of sight
+(Male) I'm going off
+(Female) I'm going on
+(Male) But I'm a—
+(Both) But a nigga go home
+(Female) I keep me going
+(Male) I keep it flowing
+(Both) I'm like a lion, man
+
+[Outro — drums out, bass and piano, spoken]
+(Male) To prove.
+(Female) To prove.
+(Both) To, to prove.
+(Male) You worth more.
+(Female) You can't afford me.
+(Male) I know.
+(Female) Then stop.
+(Both) Okay. Alright.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 149 characters)
+------------------------------------------------------------------------
+trap ballads, drill, R&B gloss, auto-tune, EDM, pop polish, country, rock, comedy, parody, explicit sexual detail, any named artist or song imitation
+
+------------------------------------------------------------------------

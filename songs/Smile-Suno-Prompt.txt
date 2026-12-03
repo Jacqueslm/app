@@ -1,0 +1,94 @@
+SUNO PROMPT — ORIGINAL SLOW SOUL-TRAP "SMILE"
+A mask-off record about the people who smile in your face and steal behind it,
+and the people who post self-love and tear themselves apart behind a closed door;
+the "move your mask" hook and the outro are kept exactly as given.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 702 characters)
+------------------------------------------------------------------------
+Slow soul-trap at 66 BPM in C major, sliding into A minor and back, sweet on top and rotten underneath, mixed warm and close. A music-box celesta carries a nursery-simple melody over muted clean guitar, a soft sub-808 thumping behind the beat, a dry kick, a rimshot, finger snaps, a low string pad swelling under the chorus, tape hiss and a room that sounds empty. Male lead soft and polite in the verses, almost smiling, then full and open in the chorus; a whispered double answers every parenthetical, close to the mic, the voice behind the voice. The chorus is sung by the lead with a small crowd answering. Sweet, eerie, patient, unsettling. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 324 characters)
+------------------------------------------------------------------------
+Slow soul-trap, 66 BPM, C major sliding to A minor. Music-box celesta, muted clean guitar, soft sub-808, dry kick, rimshot, snaps, low string pad, tape hiss. Male lead soft and polite then full in the chorus, whispered double answering every parenthetical, small crowd answer. Sweet on top, rotten underneath. Original song.
+
+------------------------------------------------------------------------
+LYRICS (Lyrics box - 2512 characters)
+------------------------------------------------------------------------
+[Intro — music box alone, spoken soft and polite]
+Smile for me.
+Say it to my face.
+Say it with the teeth.
+Okay.
+
+[Chorus]
+Oh, oh, move your mask (reveal the true you)
+Oh, oh, move your mask (evil is you)
+Oh, oh, move your mask (you fooling everybody)
+Oh, oh, move your mask (you going to hurt somebody)
+
+[Verse 1]
+You came to my table with a plate and a grin.
+Called me brother in the light, called me something else again.
+Sat down in my chair. Ate the food off my plate.
+Asked me all about my business, then you carried it away.
+You been in my house — don't act like you ain't.
+You been in my wife's ear with a story that you paint.
+You been in my pocket with a hand I never see,
+then asked me how I'm doing like you care about me.
+You play on my intelligence — talk sweet, talk slow,
+like I don't hear the laugh every time that I go.
+You a racist with a smile and a "no offense, man."
+Jealous of a crumb in another man's hand.
+Envy in your teeth. Venom in your "hey."
+And you do it, and you do it, and you smile the whole way.
+
+[Chorus]
+Oh, oh, move your mask (reveal the true you)
+Oh, oh, move your mask (evil is you)
+Oh, oh, move your mask (you fooling everybody)
+Oh, oh, move your mask (you going to hurt somebody)
+
+[Verse 2]
+Out in the street you a picture, a post, a pose.
+Everybody get the teeth. Nobody get the lows.
+Nobody see the bathroom. Nobody see the tile.
+Nobody see the sleeve you keep pulling down a while.
+Behind the closed door, you the one who tears you down,
+calling yourself ugly in a voice you don't own,
+wishing you was made different — the nose, the skin, the bone,
+wishing you could fold up and never be known.
+So you pour out the pills and you count 'em in a line,
+and you write a little note that you never send in time.
+To the public you a king. To yourself you a fraud.
+Same smile. Same teeth. Same lie. Same applause.
+
+[Chorus]
+Oh, oh, move your mask (reveal the true you)
+Oh, oh, move your mask (evil is you)
+Oh, oh, move your mask (you fooling everybody)
+Oh, oh, move your mask (you going to hurt somebody)
+
+[Final Chorus — doubled, crowd answering, music box out]
+Oh, oh, move your mask (reveal the true you)
+Oh, oh, move your mask (evil is you)
+Oh, oh, move your mask (you fooling everybody)
+Oh, oh, move your mask (you going to hurt somebody)
+
+[Outro — spoken, music box and one string, crowd in the room]
+Why, why, oh my, my, my —
+take your mask off, please.
+Would all the fake people please stand up...
+(stand up)
+(say it to my face)
+(you going to hurt somebody)
+Stand up.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 154 characters)
+------------------------------------------------------------------------
+happy pop, bright EDM, auto-tune, drill, Jersey club, comedy, parody, choir, loud belting, metal, country, crowd noise, any named artist or song imitation
+
+------------------------------------------------------------------------

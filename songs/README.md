@@ -71,6 +71,8 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Dig-Suno-Prompt.txt` | Dig — slow hypnotic self-discovery rap: focus, discipline and the trauma dug through instead of around, the "diggy diggy" chant kept as the hook, 64 BPM, G-flat major |
 | `Da-Dope-Man-Suno-Prompt.txt` | Da Dope Man — warm mid-tempo soul-rap block-party economics: the same corner and the same voice flipped from product to free school, clinic, groceries, keys, lights and interest-free loans with a year of forgiveness, no drugs, no pimping, no debt, no color line, crowd chant hook, 85 BPM, E major |
 | `Smile-Suno-Prompt.txt` | Smile — slow soul-trap unmasking: the people who smile in your face and steal, cheat and lie behind your back, and the ones who post self-love and tear themselves down behind a closed door, the "move your mask" hook kept as given, 66 BPM, C major |
+| `Glide-Suno-Prompt.txt` | Glide — 1990s R&B club bounce meets experimental trap-soul, fusing hip-hop, Brazilian baile funk, UK drill, New York drill, Jersey club and Chicago house: eight 4-bar verses between the chant hook, 130 BPM, B major |
+| `Fuckn-The-Police-Suno-Prompt.txt` | Fuckn the Police — New York drill protest record: the hallway at nine, the stop in the mirror, the report that says something else, the court date in the morning, shouted chant hook, 143 BPM, F-sharp minor |
 
 ## The register — read this before writing anything new
 
@@ -121,6 +123,8 @@ already spent.
 | Dig | Slow hypnotic conscious rap: a man digs through focus, discipline and the trauma he stopped running from, felt piano and cello over one four-chord loop, chant hook | 64, G-flat major | saved |
 | Da Dope Man | Warm communal soul-rap, block-party economics: the corner flipped from product to free school, clinic, food, housing, utilities and interest-free loans with a year of forgiveness; anti-drug, anti-pimping, anti-debt, crowd chant hook | 85, E major | saved |
 | Smile | Slow soul-trap mask-off indictment: sweet fake friends who steal, cheat and smile through it, and the public self-love that hides self-harm behind a closed door; music-box celesta, whispered double under every parenthetical, crowd answer on the outro | 66, C major | saved |
+| Glide | 1990s R&B club bounce x experimental trap-soul dance record fusing hip-hop, Brazilian baile funk, UK drill, New York drill, Jersey club and Chicago house; eight 4-bar verses around one chant hook | 130, B major | saved |
+| Fuckn the Police | New York drill protest record: the hallway at nine, the stop in the mirror, the report that says something else, the court date in the morning; shouted chant hook, no sung melody | 143, F-sharp minor | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |

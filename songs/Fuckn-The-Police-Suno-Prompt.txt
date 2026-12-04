@@ -1,0 +1,112 @@
+SUNO PROMPT — ORIGINAL NEW YORK DRILL "FUCKN THE POLICE"
+A New York drill record about being policed on your own block: the hallway at
+nine years old, the stop in the mirror, the report that says something else, and
+the court date in the morning.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 708 characters)
+------------------------------------------------------------------------
+New York drill at 143 BPM in F-sharp minor, cold and close: a dark minor piano loop chopped and filtered, sliding 808s that bend under every bar, sparse triplet hi-hats, a hard snapping snare, one low brass stab and a vinyl-crackle bed. Male lead with a Brooklyn cadence, low and conversational in the verses, pushing into a shouted chant on the hook, doubled and stacked with street ad-libs across the stereo; no sung melody, no auto-tune. Verses leave space for the drums, then the hook lands with the full 808 and a crowd answering. Dry, punchy, vocal-forward mix with the low end loud enough to feel in the chest. Angry, defiant, exhausted, proud. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 292 characters)
+------------------------------------------------------------------------
+New York drill, 143 BPM, F-sharp minor. Dark filtered piano loop, sliding 808s, sparse triplet hats, hard snare, one brass stab, vinyl crackle. Brooklyn male lead, conversational verses into a shouted chant hook, stacked street ad-libs, no sung melody. Cold, dry, bass-forward. Original song.
+
+------------------------------------------------------------------------
+LYRICS (Lyrics box - 3000 characters)
+------------------------------------------------------------------------
+[Intro - piano loop, distant sirens, one 808 slide]
+Yeah... New York...
+Uh... look
+
+[Hook]
+Fuck the police, fuck the badge
+Ain't no love in the blue, we ain't gotta pretend
+Fuck the police, fuck the ride
+I ain't stopping for nothing in the dead of the night
+Fuck the police, tell 'em again
+They protect the whole block when the block is a pen
+Fuck the police, fuck the D's
+We don't call, we don't fold, we don't beg on our knees
+(ad-libs: grr, uh, facts)
+
+[Verse 1]
+Nine years old, hands on the wall in the hall
+Pockets inside out, ain't a thing in my palm
+Where the work? I said where the warrant at, dawg?
+Mama screaming in the doorway, neighbors all watching
+Same cop, same badge, same smirk, same laugh
+Five years later, same stop, same block, same task
+I ain't never had a gun, I had a phone and a bag
+But the story in the report ain't the story I had
+
+[Hook]
+Fuck the police, fuck the badge
+Ain't no love in the blue, we ain't gotta pretend
+Fuck the police, fuck the ride
+I ain't stopping for nothing in the dead of the night
+Fuck the police, tell 'em again
+They protect the whole block when the block is a pen
+Fuck the police, fuck the D's
+We don't call, we don't fold, we don't beg on our knees
+
+[Verse 2]
+Sirens in the night, that's the sound of the city
+Blue lights in the mirror, now they wanna get with me
+Step out the whip, hands where I can see
+I ain't reaching for nothing, y'all just wanna feel big
+You protect and you serve? Serve who? Not me
+Not the corner, not the block, not the kids on the street
+Y'all kick in the door for a rumor and a tip
+Then the camera turn off and the story get flipped
+
+[Hook]
+Fuck the police, fuck the badge
+Ain't no love in the blue, we ain't gotta pretend
+Fuck the police, fuck the ride
+I ain't stopping for nothing in the dead of the night
+Fuck the police, tell 'em again
+They protect the whole block when the block is a pen
+Fuck the police, fuck the D's
+We don't call, we don't fold, we don't beg on our knees
+
+[Verse 3]
+Court date, 8 AM, tie on, standing straight
+Lawyer telling me don't speak, I'm just trying not to break
+They want a plea on the paper, want my name on a line
+Want me mad, want me loud, want me doing the time
+I ain't perfect, I ain't innocent, but I ain't what you say
+I'm a kid from the block that you never let play
+So when the verdict come down and the cuffs come out
+Tell the judge that the city been guilty all day
+
+[Bridge - drums pull back, piano only]
+Ain't no justice, just us
+Ain't no trust in the blue
+Ain't no justice, just us
+So we move how we move
+(uh, facts)
+
+[Final Hook - full 808s, double ad-libs]
+Fuck the police, fuck the badge
+Ain't no love in the blue, we ain't gotta pretend
+Fuck the police, fuck the ride
+I ain't stopping for nothing in the dead of the night
+Fuck the police, tell 'em again
+They protect the whole block when the block is a pen
+Fuck the police, fuck the D's
+We don't call, we don't fold, we don't beg on our knees
+
+[Outro - loop cuts, one ad-lib]
+Fuck the police...
+Yeah... New York...
+Grr.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 150 characters)
+------------------------------------------------------------------------
+R&B, soul, pop, boom-bap, trap ballad, reggae, country, rock, metal, comedy, parody, auto-tune melody, sung chorus, any named artist or song imitation
+
+------------------------------------------------------------------------

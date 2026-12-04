@@ -86,7 +86,7 @@
 // shell keeps being offered a programme the page no longer has.
 //
 // 18 Oct 2026: the shell carries two parts at once ("two parts open at once") -
-// two panes holding /key, /herbs, /music, /trainer or /certify beside each
+// two panes holding /key, /herbs or /music beside each
 // other. The name moves to 3.6 with it, for the reason above: an installed phone
 // that keeps its old shell has no panes on it at all. Note what this does NOT
 // change - the panes load the same gated routes a tap on a door loads, and the
@@ -104,8 +104,8 @@
 // keep a shell with a door that no longer opens.
 //
 // 27 Oct 2026: every page that reads itself aloud now holds the screen awake
-// while it reads - the Certification first, then "Fix all" for the rest, the
-// shell's own reading included. The shell changed, so the name moves to 3.9 for
+// while it reads, "Fix all" bringing the rest in, the shell's own reading
+// included. The shell changed, so the name moves to 3.9 for
 // the reason every bump above gives: an installed phone that never rebuilds
 // would keep a home screen whose reading still cuts off when the screen blacks
 // out.

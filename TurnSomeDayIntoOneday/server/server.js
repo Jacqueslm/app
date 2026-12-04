@@ -362,7 +362,7 @@ app.get('/music.html', pageLimiter, (req, res) => {
 // the app on 27 Oct 2026 ("Remove the book of spells"), so the body is what is
 // left here.
 //
-// Same door as The Certification above, for the same reason: body.html is a real
+// Same door as the pages above, for the same reason: body.html is a real
 // file, so express.static below would hand it out by name if only the clean URL
 // were gated. Signed in AND on the list, or you go to /app without learning the
 // page is there. Above express.static, or static answers first and these routes

@@ -263,11 +263,10 @@ app.get('/', (req, res) => {
 // The app is what the shell holds (4 Oct 2026). Jacques: "i dont want the app
 // nomore just parts i added the zodiac the fight and the herbs", then "strip it
 // nomore recovery app". So /app serves hub.html - a small shell holding the
-// Zodiacs, the Herbs, the Player and, since 11 Oct 2026, the Trainer again -
-// and no longer the recovery app. One of the doors it once held is gone for
-// good: The Fight went on 10 Oct 2026, "delete the fight from everywhere". The
-// Trainer went the same day, "Ddelete the trainer", and came back the next as a
-// smaller page of its own (see the /trainer routes below).
+// Zodiacs, the Herbs, the Player and the Body - and no longer the recovery app.
+// Doors it once held are gone for good: The Fight went on 10 Oct 2026, "delete
+// the fight from everywhere", and The Trainer and The Certification went on
+// 3 Dec 2026, "Remove the trainer and certificates from my app".
 //
 // The recovery app itself is gone, file and all: its page, its server routes for
 // that page, and the eighteen test files that read it were deleted in the pass
@@ -354,51 +353,6 @@ app.get('/music.html', pageLimiter, (req, res) => {
   if (!isValidSession(req)) return res.redirect('/app');
   if (!isFriendlyRequest(req)) return res.redirect('/app');
   res.sendFile(path.join(__dirname, '..', 'music.html'));
-});
-
-// The Trainer - back on the app on 11 Oct 2026. Jacques: "then create the
-// trainer we will be slowly so start off with just basic input information
-// that's it." It had a pair of routes here from 9 Oct 2026 and they went the
-// next day with the page; these are that pair again, behind a smaller page.
-//
-// Same door as The Music above, for the same reason: trainer.html is a real
-// file, so express.static below would hand it out by name if only the clean URL
-// were gated. Signed in AND on the list, or you go to /app without learning the
-// page is there.
-app.get('/trainer', pageLimiter, (req, res) => {
-  if (!isValidSession(req)) return res.redirect('/app');
-  if (!isFriendlyRequest(req)) return res.redirect('/app');
-  res.sendFile(path.join(__dirname, '..', 'trainer.html'));
-});
-app.get('/trainer.html', pageLimiter, (req, res) => {
-  if (!isValidSession(req)) return res.redirect('/app');
-  if (!isFriendlyRequest(req)) return res.redirect('/app');
-  res.sendFile(path.join(__dirname, '..', 'trainer.html'));
-});
-
-// The Certification - added 12 Oct 2026. Jacques: two ninety-day trainings, a
-// quiz after every lesson, a test after day thirty and after day sixty, and an
-// ultimate examination that writes a certificate for each track. The two tracks
-// are the herbalist and the trainer. The trainer's practical spine is the by-10,
-// which is a rule rather than a programme - two to five sets, every set to as
-// many good repetitions as the person has and never more than twenty, ten
-// seconds between moves, with a weight light enough to pump reps out with -
-// applied to P90X's rotation, which is what the Trainer
-// page holds.
-//
-// Same door as The Trainer above, for the same reason: certify.html is a real
-// file, so express.static below would hand it out by name if only the clean URL
-// were gated. Signed in AND on the list, or you go to /app without learning the
-// page is there.
-app.get('/certify', pageLimiter, (req, res) => {
-  if (!isValidSession(req)) return res.redirect('/app');
-  if (!isFriendlyRequest(req)) return res.redirect('/app');
-  res.sendFile(path.join(__dirname, '..', 'certify.html'));
-});
-app.get('/certify.html', pageLimiter, (req, res) => {
-  if (!isValidSession(req)) return res.redirect('/app');
-  if (!isFriendlyRequest(req)) return res.redirect('/app');
-  res.sendFile(path.join(__dirname, '..', 'certify.html'));
 });
 
 // The Body - added 21 Oct 2026. Jacques: "add a part on my app about the organs

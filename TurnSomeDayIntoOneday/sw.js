@@ -109,7 +109,13 @@
 // the reason every bump above gives: an installed phone that never rebuilds
 // would keep a home screen whose reading still cuts off when the screen blacks
 // out.
-const CACHE_NAME = 'tsid-shell-v3.9';
+//
+// 3 Dec 2026: The Trainer and The Certification came off the app - "Remove the
+// trainer and certificates from my app". Their two skip lines went with their
+// pages, and the shell lost two doors, so the name moves to 4.0 for the reason
+// every bump above gives: an installed phone that never rebuilds would keep a
+// shell with two doors that no longer open.
+const CACHE_NAME = 'tsid-shell-v4.0';
 const SHELL_FILES = [
   '/',
   '/app',
@@ -226,18 +232,6 @@ self.addEventListener('fetch', (event) => {
   // offline fallback would hand it out unguarded. Both addresses again - the
   // clean URL and the file name reach the same gated route.
   if (['/music', '/music.html'].includes(url.pathname)) return;
-
-  // The Trainer is back on the app as of 11 Oct 2026, so its line is back with
-  // it, for the reason it had one from 9 Oct: a cached copy would outlive the
-  // check that let it in, and the offline fallback would hand it out unguarded.
-  // Both addresses again, the clean URL and the file name.
-  if (['/trainer', '/trainer.html'].includes(url.pathname)) return;
-
-  // The Certification joined on 12 Oct 2026, for the reason every private page
-  // above is in this list: a cached copy would outlive the check that let it in,
-  // and the offline fallback would hand it out unguarded. Both addresses again,
-  // the clean URL and the file name.
-  if (['/certify', '/certify.html'].includes(url.pathname)) return;
 
   // The Body joined on 21 Oct 2026, alongside The Book of Spells - which came
   // back off the app on 27 Oct 2026, so only the body is left in this line. The

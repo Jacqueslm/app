@@ -43,8 +43,6 @@ const VOICELESS = {
 const OWN_VOICE = {
   'key.html': ['data-act="speak"', 'data-act="stop"'],
   'herbs.html': ['data-say', 'data-saystop'],
-  'certify.html': ['sayBtn', 'screenSayStop'],
-  'trainer.html': ['id="sayBtn"', 'id="sayStop"'],
 };
 
 // The pages that got the shared reader.

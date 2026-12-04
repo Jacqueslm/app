@@ -72,21 +72,11 @@ test('the other shipped HTML pages parse too', () => {
   // music.html joined on 5 Oct 2026. Its whole page is one inline script - the
   // player, the WAV cutter and the canvas cover maker - so a SyntaxError in it
   // leaves a page that looks loaded and does nothing.
-  // trainer.html was on this list from 9 Oct 2026 until 10 Oct 2026, when the
-  // trainer came off the app altogether - "Ddelete the trainer" - and the file
-  // went with it. It came back on 11 Oct 2026 as a smaller page of the same name
-  // - "start off with just basic input information that's it" - so it is back on
-  // the list: it keeps what you type on the phone, and a SyntaxError in the
-  // script that does the keeping leaves a form that looks fine and saves nothing.
-  // certify.html joined on 12 Oct 2026. Its whole page is one inline script - the
-  // two ninety-day tracks, the quizzes, the tests and the certificate - so a
-  // SyntaxError in it leaves a page that looks loaded and does nothing, which is
-  // exactly the failure this list was written for.
   // body.html joined on 21 Oct 2026. It is mostly markup, but its scripts are
   // its own, and a SyntaxError in one would leave a page that looks fine and does
   // nothing - the same failure this list exists for. spells.html arrived with it
   // the same day and came off the app on 27 Oct 2026, so it is not listed.
-  const pages = ['key.html', 'herbs.html', 'letter.html', 'admin-stats.html', 'landing.html', 'tax.html', 'music.html', 'trainer.html', 'certify.html', 'body.html'];
+  const pages = ['key.html', 'herbs.html', 'letter.html', 'admin-stats.html', 'landing.html', 'tax.html', 'music.html', 'body.html'];
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tsid-syntax-pages-'));
   try {
     for (const page of pages) {

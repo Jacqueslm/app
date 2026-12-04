@@ -105,20 +105,6 @@ const OPEN_PAGES = [
   // the route that judges it. Both addresses, because music.html is a real file
   // as well as a clean URL, and static would otherwise serve the name unguarded.
   '/music', '/music.html',
-  // The Trainer (9 Oct 2026; back on the app 11 Oct 2026). It came off on
-  // 10 Oct - "Ddelete the trainer" - and returned the next day as a smaller
-  // page: Jacques, "create the trainer we will be slowly so start off with just
-  // basic input information that's it". Private like the rest, so it is listed
-  // here only so the request can reach the route that judges it, and both
-  // addresses are named, because trainer.html is a real file as well as a clean
-  // URL and static would otherwise serve the file name unguarded.
-  '/trainer', '/trainer.html',
-  // The Certification (12 Oct 2026): the two ninety-day trainings and the two
-  // certificates. Private like the rest, so it is listed here only so the
-  // request can reach the route that judges it. Both addresses, because
-  // certify.html is a real file as well as a clean URL, and static would
-  // otherwise serve the file name unguarded.
-  '/certify', '/certify.html',
   // The Body (21 Oct 2026): the organs and what damage costs. Private like the
   // rest, so it is listed here only so the request can reach its route. Both
   // addresses, because body.html is a real FILE as well as a clean URL and

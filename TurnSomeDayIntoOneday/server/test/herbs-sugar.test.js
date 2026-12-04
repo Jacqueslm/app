@@ -160,15 +160,9 @@ test('the sugar shelf: its correlation lines still name things that exist', () =
   assert.match(text, /Mucus scale/);
   assert.match(text, /21 days/);
   assert.match(text, /Dr\. Sebi/);
-  assert.match(text, /Certification/);
+  assert.doesNotMatch(text, /Certification/, 'the deleted certification is not named in the sugar map');
 
   const html = fs.readFileSync(path.join(ROOT, 'herbs.html'), 'utf8');
   assert.match(html, /Sugar, and the lecture that names it/, 'the Dr. Sebi tab points at it');
   assert.match(html, /data-t="m21">21 days/, 'the 21 days tab is still there');
-});
-
-test('the sugar shelf: the Certification points back at it from its own sugar days', () => {
-  const certify = fs.readFileSync(path.join(ROOT, 'certify.html'), 'utf8');
-  assert.match(certify, /lecture summary of Dr\. Afrika's <i>Diabetes: Sugar Demon<\/i>/);
-  assert.match(certify, /The library's lecture shelf for <i>Diabetes: Sugar Demon<\/i>/);
 });

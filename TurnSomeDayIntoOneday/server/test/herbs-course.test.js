@@ -364,13 +364,6 @@ test('the herb library: answers given to a quiz since rewritten are dropped, nev
   assert.strictEqual(s.dayRec(90).a.length, 30, 'the test kept its thirty questions, so its record stands');
   assert.strictEqual(s.dayScore(90).done, true, 'and it is still read as a finished test');
 
-  // The summary the Certification reads is rewritten in the same breath, or the
-  // other half of the app would go on reporting ninety days done over a course
-  // that has just gone back to the beginning.
-  const bridge = JSON.parse(p.store.tsid_herb_progress_v1);
-  assert.strictEqual(bridge.done, 0, 'the library tells the Certification the truth about the reset');
-  assert.strictEqual(bridge.total, 89);
-
   // A fresh answer is stamped with the quiz it was given to, and survives the
   // next open - the page is not a wrecking ball, it is one question long: does
   // this answer belong to the quiz that is here now.
@@ -551,14 +544,10 @@ test('the herb library: the new days are the books\u2019 material, not invented'
   }
 });
 
-// 13 Oct 2026, at Jacques's word "link them and deepen them": the library and the
-// Certification were two islands. The course now opens the ninety-day
-// Certification, and a link from the Certification lands on the exact tab and
-// day it names - #d12 on the course, #d28 on the lines that outrank it.
-test('the herb library links out to the Certification and reads a deep link', () => {
-  const html = fs.readFileSync(path.join(ROOT, 'herbs.html'), 'utf8');
-  assert.match(html, /href="\/certify#herbalist"/, 'the course links to the ninety-day Certification');
-
+// 13 Oct 2026, at Jacques's word "link them and deepen them": a link from
+// another page lands on the exact tab and day it names - #d12 on the course,
+// #d28 on the lines that outrank it.
+test('the herb library reads a deep link into the course', () => {
   const p = loadPage('herbs.html');
   // A completion link from a course-lesson opens the tab and the day it names.
   p.sandbox.window.location = { hash: '#d12', search: '' };
@@ -567,7 +556,7 @@ test('the herb library links out to the Certification and reads a deep link', ()
   assert.strictEqual(p.sandbox.openId, 'd12', 'and the day it names');
 
   // The plant cards and the shelves are reachable the same way, and the lines
-  // themselves are a day now, so the Certification's door lands on day 28.
+  // themselves are a day now, so that address lands on day 28.
   p.sandbox.window.location = { hash: '#d28', search: '' };
   p.sandbox.applyDeepLink();
   assert.strictEqual(p.sandbox.tab, 'course', 'the lines are a day of the course');
@@ -627,61 +616,4 @@ test('the herb library: a plant has its own address, and a lesson can land on it
   s.applyDeepLink();
   assert.strictEqual(s.tab, 'az');
   assert.strictEqual(s.openId, null, 'nothing is opened for a name that is not here');
-});
-
-test('the herb library: every plant the Certification links to resolves to a card here', () => {
-  // This is the cross-page half of "link to plant cards": the Certification's own
-  // GO_DEEPER names the plants, and every one of those names has to open a card
-  // on this page. A mistyped or renamed plant would otherwise send a student to
-  // the shelf and not the plant.
-  const cert = fs.readFileSync(path.join(ROOT, 'certify.html'), 'utf8');
-  const m = cert.match(/var GO_DEEPER = (\{[\s\S]*?\n\});/);
-  assert.ok(m, 'the Certification keeps its deeper layers in GO_DEEPER');
-  const deeper = new Function('return ' + m[1])();
-  const p = loadPage('herbs.html');
-  const s = p.sandbox;
-  let links = 0;
-  for (const tid of Object.keys(deeper)) {
-    for (const d of Object.keys(deeper[tid])) {
-      for (const name of (deeper[tid][d].cards || [])) {
-        links++;
-        assert.ok(s.findPlant(name), `the Certification links "${name}" but the library has no such card`);
-      }
-    }
-  }
-  assert.ok(links >= 30, `the Certification links its plants (${links} found)`);
-});
-
-test('the herb library: the course shows the Certification progress beside its own', () => {
-  const p = loadPage('herbs.html', {
-    tsid_certify_v1: JSON.stringify({ name: '', tracks: { herbalist: {
-      days: { 1: { passed: true }, 2: { passed: true }, 3: { passed: true } }, tests: {}, exam: null,
-    } } }),
-  });
-  const s = p.sandbox;
-  const c = s.certProgress();
-  assert.strictEqual(c.done, 3, 'three passed days are read from the Certification store');
-  assert.strictEqual(c.total, 90);
-  assert.match(s.certBridgeText(), /3 of 90 days done/);
-
-  s.tab = 'course';
-  s.render();
-  const view = p.els.get('view').innerHTML;
-  assert.match(view, /Cross progress &middot; the Certification/, 'the bridge is on the course view');
-  assert.match(view, /3 of 90 days done/, 'and reports the Certification\u2019s own numbers');
-
-  // An untouched Certification reads as not started, never as an error.
-  const q = loadPage('herbs.html');
-  assert.match(q.sandbox.certBridgeText(), /has not been started yet/);
-});
-
-test('the herb library: saving a day writes the progress the Certification reads', () => {
-  const p = loadPage('herbs.html');
-  const s = p.sandbox;
-  const day = s.COURSE.filter((d) => d.d === 2)[0];
-  day.q.forEach((q, i) => s.answer(2, i, q.k));
-  const written = JSON.parse(s.localStorage.getItem('tsid_herb_progress_v1'));
-  assert.strictEqual(written.done, 1, 'the day is counted');
-  assert.strictEqual(written.total, 89, 'against the eighty-nine teaching days');
-  assert.strictEqual(written.passed, false, 'and the test is not claimed until it is passed');
 });

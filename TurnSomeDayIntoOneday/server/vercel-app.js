@@ -88,18 +88,6 @@ const PAGES = {
   '/tax.html': 'tax.html',
   '/music': 'music.html',
   '/music.html': 'music.html',
-  // The Trainer's two addresses were here from 9 Oct 2026, came off on 10 Oct
-  // with the page itself - "Ddelete the trainer" - and came back on 11 Oct 2026
-  // with a smaller page behind them: "start off with just basic input
-  // information that's it".
-  '/trainer': 'trainer.html',
-  '/trainer.html': 'trainer.html',
-  // The Certification joined on 12 Oct 2026: the two ninety-day trainings and
-  // the two certificates. Both addresses again, for the reason every entry in
-  // this table has two - the clean URL and the file name both reach the file,
-  // and a gate on one of them is a gate with a window open beside it.
-  '/certify': 'certify.html',
-  '/certify.html': 'certify.html',
   // The Body joined on 21 Oct 2026, at "add a part on my app about the organs ...
   // then ... write me a book of spells in the app both using its on page". Both
   // addresses, for the reason every entry in this table has two: the clean URL

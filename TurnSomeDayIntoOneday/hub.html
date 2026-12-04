@@ -188,7 +188,7 @@
     <span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="21" r="13.5" stroke="currentColor" stroke-width="1.8"/><circle cx="20" cy="7.5" r="2.9" fill="currentColor"/></svg></span>
     <div class="names">
       <h1>The Truth</h1>
-      <p class="who" id="whoTag">Six doors. That is the whole app.</p>
+      <p class="who" id="whoTag">Four doors. That is the whole app.</p>
     </div>
     <button class="quiet" id="signOut" hidden>Sign out</button>
   </header>
@@ -265,56 +265,6 @@
       <span class="txt">
         <h2 class="name">The Player</h2>
         <p class="note">Your songs, ringtones, and cover art.</p>
-      </span>
-      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
-    </a>
-
-    <!-- The Trainer's door came back on 11 Oct 2026, the day after it came off
-         - Jacques: "create the trainer we will be slowly so start off with just
-         basic input information that's it". The note under it says what the
-         page is actually for right now, which is asking and keeping; the plan
-         arrives when it arrives.
-
-         The note changed on 13 Oct 2026 with the page itself: Jacques, "its for
-         my clients ... rewrite it for my people I'll put they information in".
-         It said "Your information first", which read as though the trainee were
-         the one typing; the page is filled in by the coach, for one of the
-         people he trains, so the card says that now.
-
-         And again on 14 Oct 2026, because the note said "The plan comes next"
-         and the plan has arrived: the by-10 programme is on the page itself now
-         - Jacques: "on the trainer add the by 10 program". A door that still
-         says the plan is coming would send him looking for it somewhere else.
-
-         And once more on 17 Oct 2026 - Jacques: "p90x workout". The P90X
-         rotation the by-10 is based on is on the page too, so the note names it:
-         somebody looking for the P90X workout has no way of knowing it is behind
-         a door that only mentions the by-10.
-
-         The same day, the by-10 came off the Trainer entirely - "Remove the
-         workout you made up in the trainer only p90x is relativity". The note
-         still offered it, so it now names P90X alone. -->
-    <a class="card t" href="/trainer">
-      <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9v6M20 9v6M7.5 7v10M16.5 7v10M7.5 12h9"/></svg></span>
-      <span class="txt">
-        <h2 class="name">The Trainer</h2>
-        <p class="note">For the people you train. The P90X rotation, and their information.</p>
-      </span>
-      <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
-    </a>
-
-    <!-- The Certification joined the shell on 12 Oct 2026: two ninety-day
-         trainings - the herbalist and the trainer - each with a quiz after every
-         lesson, a test after day thirty and after day sixty, and an ultimate
-         examination that writes a certificate. Because a door was added, the
-         shell's own count changed with it and the version and cache name moved
-         to 2.8 together, or an installed phone keeps being served a shell with
-         four doors and never sees this one. -->
-    <a class="card c" href="/certify">
-      <span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="5.5"/><path d="M8.6 14.4 6 21l6-2.6L18 21l-2.6-6.6"/></svg></span>
-      <span class="txt">
-        <h2 class="name">The Certification</h2>
-        <p class="note">Two trainings, ninety days each, and a certificate.</p>
       </span>
       <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
     </a>
@@ -419,7 +369,12 @@
   // is a changed shell, so the name moves to 3.9 for the reason every bump above
   // gives: an installed phone that never rebuilds would keep a home screen whose
   // reading still cuts off the moment its screen blacks out.
-  const APP_VERSION='3.9';
+  // 3 Dec 2026: The Trainer and The Certification came off the app -
+  // "Remove the trainer and certificates from my app". Two doors went with
+  // their pages, so the two copies of "six doors" say four now, and the name
+  // moves to 4.0 for the reason every bump above gives: an installed phone that
+  // never rebuilds would keep a shell offering two doors that no longer open.
+  const APP_VERSION='4.0';
 
   var locked = document.getElementById('locked');
   var open   = document.getElementById('open');
@@ -440,7 +395,7 @@
     // private page left open. The choice of parts is kept, so signing back in
     // lands on the same two. (Absent where there are no panes at all.)
     try { if (window.SPLIT) window.SPLIT.unload(); } catch (e) { /* no panes here */ }
-    whoTag.textContent = 'Six doors. That is the whole app.';
+    whoTag.textContent = 'Four doors. That is the whole app.';
     try { emailEl.focus({ preventScroll: true }); } catch (e) { emailEl.focus(); }
   }
 
@@ -607,15 +562,13 @@
 
   // The parts, in the order the doors put them in, and the only place this screen
   // gets its list from: the selects are filled from here. hub-split.test.js fails
-  // if this table and the doors' own links ever stop agreeing, because a sixth
+  // if this table and the doors' own links ever stop agreeing, because a fifth
   // door that never reaches the panes is exactly the drift a second list brings.
   var PARTS = [
     { key: 'key',     name: 'The Zodiacs',       href: '/key' },
     { key: 'herbs',   name: 'The Herbs',         href: '/herbs' },
     { key: 'body',    name: 'The Body',          href: '/body' },
-    { key: 'music',   name: 'The Player',        href: '/music' },
-    { key: 'trainer', name: 'The Trainer',       href: '/trainer' },
-    { key: 'certify', name: 'The Certification', href: '/certify' }
+    { key: 'music',   name: 'The Player',        href: '/music' }
   ];
   var KEEP = 'tsid-split';
   var DEFAULT_PARTS = ['key', 'herbs'];

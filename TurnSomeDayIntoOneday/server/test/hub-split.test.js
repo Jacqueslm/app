@@ -131,10 +131,11 @@ const chosen = (p) => Array.from(p.sandbox.SPLIT.chosen());
 test('the panes are filled from a table that matches the doors, exactly', () => {
   // Seven from 21 Oct 2026, when The Body and The Book of Spells joined; six
   // since 27 Oct 2026, when The Book of Spells came off the app ("Remove the book
-  // of spells"). The number is pinned on purpose: a door added or taken away
-  // without the panes learning about it is exactly the drift this file exists to
-  // catch.
-  assert.equal(DOORS.length, 6, 'the shell has six doors');
+  // of spells"); four since 3 Dec 2026, when The Trainer and The Certification
+  // came off with their pages. The number is pinned on purpose: a door added or
+  // taken away without the panes learning about it is exactly the drift this
+  // file exists to catch.
+  assert.equal(DOORS.length, 4, 'the shell has four doors');
   assert.deepStrictEqual(PARTS.map((p) => p.href), DOORS,
     'every door must be offered in the panes, in the order the doors are in');
   assert.deepStrictEqual(PARTS.map((p) => p.name), DOOR_NAMES,
@@ -167,7 +168,7 @@ test('nothing loads until he asks for it, and asking loads both parts at once', 
   const p = load();
   assert.equal(p.els.split.hidden, true, 'the panes start closed');
   for (const pick of ['pick0', 'pick1']) {
-    assert.match(p.els[pick].innerHTML, /<option value="certify">The Certification<\/option>/,
+    assert.match(p.els[pick].innerHTML, /<option value="body">The Body<\/option>/,
       'each pane is offered every part');
   }
   assert.equal(src(p.els, 0), null, 'opening the app loads no part at all');
@@ -203,7 +204,7 @@ test('picking the part that is already in the other pane swaps them', () => {
 test('tall gives one pane the screen and leaves the other one where it was', () => {
   const p = load();
   p.sandbox.SPLIT.open();
-  p.els.pick1.value = 'trainer';
+  p.els.pick1.value = 'body';
   p.els.pick1.fire('change');
 
   p.els.tall1.fire('click');
@@ -213,7 +214,7 @@ test('tall gives one pane the screen and leaves the other one where it was', () 
   // Both frames are still loaded: a pane behind its bar keeps its place rather
   // than being reloaded when it comes back.
   assert.equal(src(p.els, 0), '/key');
-  assert.equal(src(p.els, 1), '/trainer');
+  assert.equal(src(p.els, 1), '/body');
 
   p.els.tall1.fire('click');
   assert.equal(p.els.panes.getAttribute('data-tall'), null, 'and back to an even split');
@@ -224,26 +225,26 @@ test('the choice is kept, so the app opens on the two parts he was using', () =>
   const storage = spot();
   const first = load(storage);
   first.sandbox.SPLIT.open();
-  first.els.pick1.value = 'certify';
+  first.els.pick1.value = 'body';
   first.els.pick1.fire('change');
 
   // Closing the panes does not empty them: asking for them again puts him back
   // where he was rather than making the phone fetch the pages a second time.
   first.sandbox.SPLIT.close();
-  assert.deepStrictEqual([src(first.els, 0), src(first.els, 1)], ['/key', '/certify'],
+  assert.deepStrictEqual([src(first.els, 0), src(first.els, 1)], ['/key', '/body'],
     'both parts are still loaded behind the doors');
   first.sandbox.SPLIT.open();
-  assert.deepStrictEqual([src(first.els, 0), src(first.els, 1)], ['/key', '/certify'],
+  assert.deepStrictEqual([src(first.els, 0), src(first.els, 1)], ['/key', '/body'],
     'and are not loaded twice');
 
   const kept = JSON.parse(storage.getItem('tsid-split'));
-  assert.deepStrictEqual(kept, { on: true, parts: ['key', 'certify'] },
+  assert.deepStrictEqual(kept, { on: true, parts: ['key', 'body'] },
     'what is kept is the two parts, and whether the panes were up');
 
   // The app, opened again on the same phone, lands on both of them.
   const second = load(storage);
   assert.equal(second.els.split.hidden, false, 'it opens on the panes, where he left it');
-  assert.deepStrictEqual([src(second.els, 0), src(second.els, 1)], ['/key', '/certify'],
+  assert.deepStrictEqual([src(second.els, 0), src(second.els, 1)], ['/key', '/body'],
     'on the same two parts');
 
   // Left on the doors instead, the same two are still the choice, and nothing at
@@ -251,7 +252,7 @@ test('the choice is kept, so the app opens on the two parts he was using', () =>
   second.sandbox.SPLIT.close();
   const third = load(storage);
   assert.equal(third.els.split.hidden, true, 'closed, because that is how it was left');
-  assert.match(third.els.splitWho.textContent, /Last time: The Zodiacs and The Certification\./,
+  assert.match(third.els.splitWho.textContent, /Last time: The Zodiacs and The Body\./,
     'the doors say what the button will bring back');
   assert.equal(src(third.els, 0), null, 'and nothing loads behind his back');
   assert.equal(src(third.els, 1), null);

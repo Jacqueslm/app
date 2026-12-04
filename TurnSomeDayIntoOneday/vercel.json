@@ -4,7 +4,7 @@
   "outputDirectory": "webroot",
   "functions": {
     "api/index.js": {
-      "includeFiles": "{hub,key,herbs,tax,music,trainer,certify,body}.html"
+      "includeFiles": "{hub,key,herbs,tax,music,body}.html"
     }
   },
   "rewrites": [
@@ -18,10 +18,6 @@
     { "source": "/tax.html", "destination": "/api/index.js" },
     { "source": "/music", "destination": "/api/index.js" },
     { "source": "/music.html", "destination": "/api/index.js" },
-    { "source": "/trainer", "destination": "/api/index.js" },
-    { "source": "/trainer.html", "destination": "/api/index.js" },
-    { "source": "/certify", "destination": "/api/index.js" },
-    { "source": "/certify.html", "destination": "/api/index.js" },
     { "source": "/body", "destination": "/api/index.js" },
     { "source": "/body.html", "destination": "/api/index.js" },
     { "source": "/api/(.*)", "destination": "/api/index.js" }

@@ -1,0 +1,127 @@
+SUNO PROMPT — ORIGINAL PIANO-LED BOOM-BAP DUET "THE ROOM UPSTAIRS"
+The public holiday is the decoy: the parade, the sale and the ribbon are for the crowd, while the real ceremony — the guest list, the long table, the oath — is held upstairs for the few.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 741 characters)
+------------------------------------------------------------------------
+Piano-led boom-bap at 83 BPM in F minor, cut dry and close with the pedal noise and the bench creak left in. A lone upright piano carries the whole record — broken chords in the left hand, a two-note phrase in the right, no strings, no synth, no guitar, no backing voices. A kick and a tight snare hold a lazy backbeat, a closed hat keeps the sixteenths, and a sub-bass note drops on the fourth beat of every bar and nowhere else, so the low end lands like a door closing. Male tenor takes verse one, close and conversational; female alto takes verse two, cooler and sharper; they trade lines and stack on verse three. Vinyl crackle, room hum, no reverb tail. Tense, elegant, patient. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 339 characters)
+------------------------------------------------------------------------
+Piano-led boom-bap, 83 BPM, F minor. Lone upright piano, kick, tight snare, closed hat, sub-bass dropping on beat four of every bar and nowhere else. Male tenor verse one, female alto verse two, traded and stacked duet on verse three. Dry, close, vinyl crackle, no strings, synths or backing voices. Tense, elegant, patient. Original song.
+
+------------------------------------------------------------------------
+LYRICS (Lyrics box - 3948 characters)
+------------------------------------------------------------------------
+[Intro — piano alone, spoken]
+They give you the day off.
+They keep the room upstairs.
+Count the candles on the cake —
+then count the chairs at the table you never see.
+
+[Chorus]
+Upstairs, upstairs, the door with no name,
+one long table and the same few names,
+a toast you don't hear, an oath you don't sign,
+down here the parade, up there the line.
+Upstairs, upstairs, the blinds pulled tight,
+the real ceremony is held at night,
+you get the ribbon, the flag and the flame,
+they get the room and the room stays the same.
+
+[Verse 1 — Male]
+February: a paper heart taped to the public door,
+a rose in a plastic sleeve, a table for two on the floor.
+April: an egg in a basket, a rabbit in the window,
+a chocolate egg in the checkout — that's the part they print, though.
+October: a pumpkin on the porch, a mask on the face,
+one night you get to be someone else, then back in your place.
+But the real mask is upstairs, in the room with the chairs,
+where the same few sit and the same few share
+the contract, the calendar, the key.
+The tree is the curtain. The curtain comes down.
+The room upstairs doesn't make a sound.
+
+[Chorus]
+Upstairs, upstairs, the door with no name,
+one long table and the same few names,
+a toast you don't hear, an oath you don't sign,
+down here the parade, up there the line.
+Upstairs, upstairs, the blinds pulled tight,
+the real ceremony is held at night,
+you get the ribbon, the flag and the flame,
+they get the room and the room stays the same.
+
+[Verse 2 — Female]
+January: a wreath at the monument, a speech in the school,
+a day off for the man, and the lesson kept cool.
+February: a poster of the dream on the same street
+where the name on the building don't own the lease.
+July: they read the speech from the steps in the sun,
+cut the ribbon, shake hands, tell the crowd they have won.
+Then the back door opens and the meeting begins —
+no band, no banner, just the few and the pens.
+Juneteenth on the banner, the ledger in the drawer,
+the freedom on the poster, the fence around the door.
+They gave you the day, they kept the year;
+the parade is a circle around the building where they meet.
+You wave at the float and the float waves back,
+and the room upstairs never opens the glass.
+
+[Chorus]
+Upstairs, upstairs, the door with no name,
+one long table and the same few names,
+a toast you don't hear, an oath you don't sign,
+down here the parade, up there the line.
+Upstairs, upstairs, the blinds pulled tight,
+the real ceremony is held at night,
+you get the ribbon, the flag and the flame,
+they get the room and the room stays the same.
+
+[Verse 3 — Duet, traded lines]
+Male: Thanksgiving table, every chair has a name,
+Female: every name has a file and the file has a claim.
+Male: Memorial wreath, every petal is sold,
+Female: every name on the wall has a story they told.
+Male: Veterans' handshake, every hand has a form,
+Female: Labor Day mattress, every sale is a storm.
+Both: Every feast is a fence, every fence has a gate,
+Both: every gate has a guest list, and the list has a wait.
+Male: You get the day off.
+Female: They get the decade.
+Both: You get the picture. They keep the frame.
+
+[Bridge — spoken, piano and bass only]
+Look at the guest list, not the guest of honor.
+Look at the door, not the ribbon on the door.
+Look at the table, not the cake on the table.
+Look at the year, not the day.
+Male: The ceremony is the lock.
+Female: The holiday is the door.
+Both: And the door is always open — to the same few.
+
+[Final Chorus — doubled, piano out]
+Upstairs, upstairs, the door with no name,
+one long table and the same few names,
+a toast you don't hear, an oath you don't sign,
+down here the parade, up there the line.
+Upstairs, upstairs, the blinds pulled tight,
+the real ceremony is held at night,
+you get the ribbon, the flag and the flame,
+they get the room and the room stays the same.
+
+[Outro — spoken, piano alone]
+Enjoy the fireworks.
+Enjoy the sale.
+The candles are yours.
+The room is not.
+Good night.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 222 characters)
+------------------------------------------------------------------------
+happy holiday pop, sleigh bells, jingle bells, children's chorus, EDM, dubstep, trap hi-hat rolls, drill, Jersey club, metal, country, comedy parody, musical theater, strings, synth pads, any named artist or song imitation
+
+------------------------------------------------------------------------

@@ -1,0 +1,133 @@
+SUNO PROMPT — ORIGINAL LIVE CHOIR-VAMP SOUL-RAP "WORK THIS SHIT OUT"
+A live choir-and-band vamp about the everyday grind: the alarm, the paycheck gone by Monday, the body wearing out, the people who smile and take, the news, and the night loop of screen, plate and bottle.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 853 characters)
+------------------------------------------------------------------------
+Original live massed-choir vamp band at 122 BPM, B-flat minor verses lifting to D-flat major on the hook, cut live in one room with the reverb of a full hall. Real drums with a hard backbeat and a double-time ride-out, walking electric bass, bright clean rhythm guitar, tambourine, handclaps on two and four, and a Hammond B3 swelling under everything, with a three-horn section punching the turnarounds. Female lead belts the hook at the top of her range, gritty and unforced, and a thirty-voice choir answers every line in unison; the male lead takes the verses plain, raw and conversational, half-spoken, doubled in the margins, no auto-tune. One four-bar vamp holds the whole song — organ and bass never stop, claps never stop — then the last hook steps up a key and rides out double time with choir and horns going full. Loud, live, sweaty, joyful.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 339 characters)
+------------------------------------------------------------------------
+Original live massed-choir vamp band, 122 BPM, B-flat minor lifting to D-flat major. Real drums, walking bass, tambourine, handclaps, Hammond B3, three-horn section. Female lead belts the hook, thirty-voice choir answers every line; male lead plain on the verses, no auto-tune. Last hook up a key, double-time ride-out. Live, loud, joyful.
+
+------------------------------------------------------------------------
+LYRICS (Lyrics box - 3251 characters)
+------------------------------------------------------------------------
+[Intro — handclaps, band counts it in, spoken]
+One, two, three, four.
+Ain't no big story tonight.
+Just Tuesday. Just the same Tuesday.
+And I'm still here.
+
+[Chorus — female lead belting, choir answering]
+I got to work this shit out
+(Work it out)
+I got to work this shit out
+(Work it out)
+Every morning I wake up with the same old doubt
+(Work it out)
+But I got to work this shit out
+(Work it out)
+I got to work this shit out
+Yeah yeah yeah yeah
+
+[Verse 1 — male lead, plain]
+Alarm at five, snooze at five-fifteen.
+Coffee for breakfast, nothing in between.
+Clock in with a smile I don't own,
+boss talk to me crazy and I eat it whole.
+Paycheck hit Friday, gone by Monday,
+rent, light, gas, phone, and the rest is funny.
+Do the math twice, do it again,
+still coming up short and I'm still clocking in.
+
+[Verse 2]
+Body ache from the work I do.
+Knees sound like a door in an old house too.
+Eat what's cheap, sleep when I can,
+look in the mirror at a tired man.
+Doctor say this, doctor say that,
+doctor bill sitting on the table, unattached.
+I ain't dying, I'm just wearing out,
+and there ain't no day off from that.
+
+[Chorus — female lead belting, choir answering]
+I got to work this shit out
+(Work it out)
+I got to work this shit out
+(Work it out)
+Every morning I wake up with the same old doubt
+(Work it out)
+But I got to work this shit out
+(Work it out)
+I got to work this shit out
+Yeah yeah yeah yeah
+
+[Verse 3]
+Phone full of people who don't call,
+group chat hype and nobody at all.
+"We got to link up" — that's a lie we both tell.
+Smile in my face, take what they can. Oh well.
+I keep my business quiet, keep my door locked,
+keep my name out of mouths on the block.
+Learned that the hard way, learned it twice —
+trust cost me more than the bills this time.
+
+[Verse 4]
+News on the screen, another man gone,
+another camera video, another sad song.
+Gas too high, food too high, rent too high,
+and the ones on top telling me "just try."
+Try what? Try harder? Try who?
+I been trying since I could tie my shoes.
+They want me calm, they want me numb, they want me quiet.
+I want a month where nothing goes wrong.
+
+[Verse 5]
+Same loop at night: screen, plate, bottle.
+Swear tomorrow I'll fix it, then I do the same thing.
+Food past the hunger, then I hate the plate,
+hate the mirror, hate the wait.
+Sleep at three, up at five,
+running on fumes and a lie I tell myself.
+I know better. I know better.
+Knowing better ain't doing better.
+
+[Bridge — band drops to claps and organ]
+But I ain't dead. I ain't done. I ain't finished.
+And ain't nobody coming to save me either.
+So I get up. Bad attitude, tired eyes.
+Every day. Out loud. Until it takes.
+
+[Final Chorus — key change up, double time]
+I got to work this shit out
+(Work it out)
+I got to work this shit out
+(Work it out)
+Every morning I wake up with the same old doubt
+(Work it out)
+But I got to work this shit out
+(Work it out)
+I got to work this shit out
+Yeah yeah yeah yeah
+
+[Outro — double-time ride-out, choir and horns, spoken over it]
+For everybody doing the math on Friday — hold on.
+For everybody eating cereal for dinner — hold on.
+You ain't lazy. You ain't broken. You ain't behind.
+Now work it out.
+(Work it out)
+Work it out.
+(Work it out)
+Work it out.
+(Work it out)
+I got to work this shit out.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 200 characters)
+------------------------------------------------------------------------
+slow tempo, trap, drill, mumble rap, auto-tune, EDM, pop polish, country, rock guitar, metal, acoustic ballad, comedy, parody, children's choir, motivational speech, any named artist or song imitation
+
+------------------------------------------------------------------------

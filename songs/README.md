@@ -79,6 +79,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `I-Wish-I-Was-a-Kid-Again-Suno-Prompt.txt` | I Wish I Was a Kid Again — fast Miami bass/electro-funk club rap with a Hammond B3 and stacked-choir lift: a boy at four when his dad is killed and at twelve when his mom is, the social security check everybody wanted, hunger, TV-cord beatings, molestation, no counseling, and the school yard that called him ugly; the "I got to work this shit out" chant with the choir answering "work it out", a closing verse on the screen, the plate, the bottle, the smiling thieves and the blue lights, 128 BPM, A minor verses lifting to C major |
 | `Ugly-Suno-Prompt.txt` | Ugly — dreamy atmospheric trap: the mouths that grade everybody's body, walk, cane or chair, color, people, school, shoes, food, music and hair, the same mouth turned on itself behind a closed door, and the call to put the ruler down and love the whole thing; melodic half-sung male lead, whispered doubles, airy female answer, 118 BPM, D-flat major with the second verse in B-flat minor |
 | `Guns-Oil-Drugs-Suno-Prompt.txt` | Guns, Oil, Drugs — cinematic war-dub boom-bap running the whole tutorial: the triangular trade, the legal dope paradise of the 1800s with its five open doors, the 13th Amendment loophole and the prison numbers, the Contras and the crack pipeline, the poppy coming home from the war, and the chemistry built to bind the pigment; siren, radio static and bomb drops over a blown-out half-time drum, 81 BPM, C minor |
+| `Pulling-The-Tricks-Suno-Prompt.txt` | Pulling the Tricks — trap hip-hop with old-school Motown bones at 93 BPM: one woman takes apart the man who counts women, calls them witches and hoes, keeps a wife at home and a secret at night, then leaves him the quiet house; the chorus is his own line quoted back at him, solo female rap with no male voice and no singing, G minor verses lifting to B-flat major |
 | `Work-This-Shit-Out-Suno-Prompt.txt` | Work This Shit Out — live massed-choir vamp band: female lead belts the "work this shit out" hook over a thirty-voice choir, live drums, handclaps, Hammond B3 and horns, while a male lead tells the everyday grind plain — the alarm, the paycheck gone by Monday, the body wearing out, the people who smile and take, the news, and the night loop of screen, plate and bottle; 122 BPM, B-flat minor verses lifting to D-flat major |
 
 ## The register — read this before writing anything new
@@ -139,6 +140,7 @@ already spent.
 | Work This Shit Out | Live massed-choir vamp band: female lead belting a call-and-response chant hook over a thirty-voice choir, real drums, handclaps, tambourine, Hammond B3, walking bass and a horn section; male lead plain and conversational on the verses, last hook up a key and double-time ride-out | 122, B-flat minor verses lifting to D-flat major | saved |
 | Ugly | Dreamy atmospheric trap, melodic trap-soul: the grading of bodies, ability, color, culture, schooling, style and taste, then the same judgment turned inward behind a closed door; glassy bells, reversed pads, filtered keys, deep gliding 808, triplet hats, whispered doubles, airy female answer, second verse in the relative minor | 118, D-flat major with verse two in B-flat minor | saved |
 | Guns, Oil, Drugs | Cinematic war-dub boom-bap: blown-out kick, marching snare rolls, timpani, sub-bass drops, air-raid siren textures, shortwave static and tape hiss under a hard low half-spoken male lead; the four-lesson history as one record, hook kept as given with the walkie-talkie answer and the bomb | 81, C minor | saved |
+| Pulling the Tricks | Motown-soul trap: tambourine on two and four, foot stomps and handclaps, a walking Jamerson-style bass, upright piano, string stabs, horns and a wordless group hum under rolling 808s and trap hats, one woman rapping the whole song with no male voice and no sung vocal; the double standard, the counting, the ego trip, the soul ties and the down-low alibi | 93, G minor verses lifting to B-flat major | saved |
 | Living It Up (Putting It Down) | — | — | chat only |
 | Freedom LLC | — | 90 (beat exists in `artifacts/`), no key named | chat only |
 | U R Loved | — | — | chat only |
@@ -154,6 +156,8 @@ already spent.
 Note: Can't Look Away and Days Are Numbered share 74 BPM but not a key and not a
 groove (minor, hip-hop turn and full choir against a major-key 6/8 soul ballad).
 If a future song wants 74, take a different key and a different backbeat.
+
+Note: Pulling the Tricks and Unite share 93 BPM and nothing else — Motown-soul trap in G minor against a fast club chant in F-sharp major.
 
 ## Not in here yet
 

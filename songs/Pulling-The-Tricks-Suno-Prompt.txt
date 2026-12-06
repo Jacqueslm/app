@@ -1,0 +1,139 @@
+SUNO PROMPT — ORIGINAL MOTOWN-SOUL TRAP "PULLING THE TRICKS"
+A woman takes apart the man who counts women, names them witches and hoes, keeps a wife at home and a secret at night. Solo female rap, no male voice on the record.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (paste into the Style box - 807 characters)
+------------------------------------------------------------------------
+Trap hip-hop with old-school bones and Motown in the mix, 93 BPM, G minor verses lifting to B-flat major. Rolling 808s and tight trap hats sat under a Motown backbeat: tambourine on two and four, foot stomps and handclaps, a walking Jamerson-style bass, warm upright piano, string stabs, a horn section answering the vocal, a soft Hammond pad and heavy vinyl crackle. A wordless three-part group hum sits low under the chorus, mixed like an old record. One Black woman raps the whole song alone, low and conversational at the front of the mix, no lead singing, no melody, no autotune, no male voice anywhere, one hard double on the last word of each bar. Bass forward, drums wide, vocal dry and centered. Old record warmth, new low end, sharp tongue. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 315 characters)
+------------------------------------------------------------------------
+Trap hip-hop with old-school Motown bones, 93 BPM, G minor lifting to B-flat major. Tambourine, handclaps, walking bass, string stabs, horns, warm piano, rolling 808, trap hats, vinyl crackle. One woman raps the whole song alone, dry and conversational, no singing, no male vocals. Original lyrics and drum pattern.
+
+------------------------------------------------------------------------
+LYRICS (paste into the Lyrics box - 2553 characters)
+------------------------------------------------------------------------
+[Intro]
+(female, spoken low)
+Every woman got a name.
+You got a number.
+That's the difference.
+
+[Verse 1]
+You got a wife at home.
+You got a phone face down.
+You got a story for the wife
+and a lie for the phone.
+They say it's ok for a man.
+They say that's how men are.
+Who say it? Another man
+with a wife at home.
+You ain't spreading. You leaking.
+You ain't a player, you a hole
+in your own bucket,
+and you keep walking.
+You call it game.
+I call it a leak.
+You give it all away
+and call yourself a king.
+
+[Chorus]
+(female, mocking his voice)
+You say, "bitches ain't shit but hoes and tricks."
+You say it about women.
+But you're the one pulling the tricks.
+You say, "bitches ain't shit but hoes and tricks."
+You say it about women.
+But you're the one pulling the tricks.
+
+[Verse 2]
+You call her a witch.
+You call her a hoe.
+You call her crazy
+when she ask you to show.
+But you got a man in your phone
+you don't want her to see.
+You call that a secret.
+I call it a lie.
+You call her a hoe in the day
+and you sneak out at night.
+Nothing wrong with who you love.
+The wrong part is the lie.
+You made her the alibi.
+You the one out here
+doing the same thing
+you put her name on.
+So who the real one?
+You. You the real one.
+You the real hoe.
+You the real bitch.
+And you got the nerve
+to say it to her.
+
+[Chorus]
+(female, mocking his voice)
+You say, "bitches ain't shit but hoes and tricks."
+You say it about women.
+But you're the one pulling the tricks.
+You say, "bitches ain't shit but hoes and tricks."
+You say it about women.
+But you're the one pulling the tricks.
+
+[Verse 3]
+Now the house is quiet.
+Now the phone is dry.
+Now you asking everybody
+who you are.
+You had a good woman.
+You had a good thing.
+You traded it for a text
+at midnight, from a stranger.
+So don't call me bitter.
+Don't call me a hoe.
+I'm the one who stayed.
+You the one who left.
+Now you mad at me
+for saying it out loud.
+You can keep the number.
+It don't keep you warm.
+You bought a night.
+You paid with a home.
+You want to be a man?
+Start with one woman.
+And stay.
+
+[Bridge]
+(female, spoken)
+Look at you.
+You don't like what you see.
+That's not the mirror's fault.
+Put the phone down.
+Look again.
+That's still you.
+
+[Chorus]
+(female, mocking his voice)
+You say, "bitches ain't shit but hoes and tricks."
+You say it about women.
+But you're the one pulling the tricks.
+You say, "bitches ain't shit but hoes and tricks."
+You say it about women.
+But you're the one pulling the tricks.
+
+[Outro]
+(female, spoken)
+You can't be the man
+and the trick.
+Pick one.
+Pick one.
+You hear me?
+Pick one.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (paste into the Exclude styles box - 336 characters)
+------------------------------------------------------------------------
+no male vocals, no guest verse, no sung hook, no lead singing, no melodic hooks, no autotune, no vocal runs, no choir, no harmony stacks, no R&B polish, no glossy modern trap, no drill, no DJ scratches, no guitar solo, no sax solo, no Hammond swell, no EDM, no dancehall, no Afrobeats, no country, no spoken-word poetry, no whisper ASMR
+
+------------------------------------------------------------------------

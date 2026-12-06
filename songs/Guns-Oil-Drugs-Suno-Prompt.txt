@@ -1,0 +1,125 @@
+SUNO PROMPT — ORIGINAL CINEMATIC WAR-DUB BOOM-BAP "GUNS, OIL, DRUGS"
+The whole four-lesson argument of the tutorial as one war-rap record: the triangular trade,
+the legal dope paradise of the 1800s, the 13th Amendment loophole and the prison numbers,
+the Contras and the crack pipeline, the poppy coming home from the war, and the chemistry
+built to bind the pigment — under a siren, a radio and a falling bomb.
+Two separate prompts: Style box, then Lyrics box.
+
+------------------------------------------------------------------------
+STYLE OF MUSIC (Style box - 895 characters)
+------------------------------------------------------------------------
+Cinematic war-dub boom-bap at 81 BPM, C minor, slow and heavy, mixed like a field recording in a basement. A blown-out kick and a hard snare land on the two and the four, with clipped hats, a chain-shake shaker, a marching snare roll in every transition and low timpani under the turnarounds. Sub-bass drops at the top of each verse, air-raid siren textures rise and fall far back in the mix, radio static and shortwave chatter sit under the intro and outro, tape hiss and tape wobble throughout, a low brass swell and a two-note cello figure carry the hook. Male lead is hard, low and close, half-spoken and half-rapped, clipped and unhurried, doubled on the last word of every bar; a second voice answers flat and cold. Verses strip to kick, bass and voice; the bridge drops to hiss and one held bass note. Military, exhausted, defiant. Original lyrics, melody, vocal cadence and drum pattern.
+
+------------------------------------------------------------------------
+SHORT STYLE (Style box if the long one is rejected - 322 characters)
+------------------------------------------------------------------------
+Cinematic war-dub boom-bap, 81 BPM, C minor. Blown-out kick, hard snare, chain shaker, marching snare rolls, low timpani, sub-bass drops, air-raid siren textures, radio static, tape hiss, low brass, two-note cello. Hard low half-spoken half-rapped male lead, flat second voice. Military, exhausted, defiant. Original song.
+
+------------------------------------------------------------------------
+LYRICS (paste into the Lyrics box - 3960 characters)
+------------------------------------------------------------------------
+[Intro]
+[Sound effect: distant siren, static hiss, whistling bomb dropping followed by deep boom]
+[Radio static, distorted walkie-talkie voice: (they coming man they here man everybody run)]
+
+[Verse 1]
+Started at the bottom of a triangular trade
+Sugar, cane, and rum where the chains got laid
+Buying human lives with the liquid in the hold
+Turned a whole continent into profit and gold
+Then the 1800s hit like a legal paradise
+Opiates on the shelf, soothing syrup on the ice
+White folks getting tonics with no handcuffs on
+Different set of rules till the rules got drawn
+Five open doors, all of them legal —
+the doctor, the drugstore, the grocer, the mail,
+teething syrup for the baby, "soothing" on the label,
+and the two they never chased: the bottle and the leaf,
+the alcohol and tobacco, the quietest thief
+
+[Chorus]
+Guns, Oil, Drugs, they coming to get us
+[Radio static, distorted walkie-talkie voice: (they coming man they here man everybody run)]
+Now we trapped in the battle, they got us
+[Sound effect: bomb dropping, low sub-bass impact]
+
+[Verse 2]
+Read the 13th fine print, see the loophole clear
+"Except for a crime," yeah the trap stayed near
+Black codes, vagrancy, convict lease chains
+Digging up the coal while they bled our veins
+From the chain gang fields to the modern cell block
+Pennies on the hour while the prison clocks tick-tock
+Eighty-percent cuts, zero leverage inside
+Turned a punishment clause into a massive tide
+Twelve percent of the people, thirteen of the users,
+so how we make seventy-four of the sentences?
+More of us in the cage tonight than ever in the hold.
+
+[Chorus]
+Guns, Oil, Drugs, they coming to get us
+[Radio static, distorted walkie-talkie voice: (they coming man they here man everybody run)]
+Now we trapped in the battle, they got us
+[Sound effect: whistling bomb, booming explosion]
+
+[Verse 3]
+Eighties in the city, Contra money on the wire
+Pipeline pouring poison on a neighborhood fire
+Starving wolf licking blood off a blade in the snow
+Don't feel the cut till the red start to flow
+Hunter set the bait, left the streets in the dark
+Swat raids kicking doors in the middle of the park
+From the sugar and the rum to the cages on the hill
+It's the same old machine with a brand-new bill
+Webb wrote it down: fifty percent of the powder,
+flying in on a plane the agency let out
+the rock hit the corner, the corner hit the grave,
+and the money went south on a government wave
+
+[Chorus]
+Guns, Oil, Drugs, they coming to get us
+[Radio static, distorted walkie-talkie voice: (they coming man they here man everybody run)]
+Now we trapped in the battle, they got us
+[Sound effect: whistling bomb, booming explosion]
+
+[Verse 4]
+Then the war went abroad, the poppy came back,
+same white dust on a different map
+Bomb the field, count the yield,
+and the crop come home heavier than it was in the field
+When America sneeze, the block catch cold,
+and the young ones catch the fever, the fever get sold
+
+[Bridge — drums out, one held bass note]
+They don't gotta hate you to use you
+They don't gotta know your name
+The machine just need a body
+and a corner and a flame
+
+[Verse 5 — closing]
+They built the molecule to fit the key —
+designer drugs, structured, shaped like me
+The body get fooled, the balance go blind,
+and it lean on the melanin every time
+Heroin. Cocaine. Crack in the glass.
+Ecstasy. Marijuana. Watch how they pass.
+Dopamine drop, so the body start to build,
+tyrosine pulled from the melanin field
+Neuromelanin compromised, the signal get thin,
+and they call it a weakness when it's where they came in
+We get addicted faster, stay longer, hurt worse —
+that's the paper, that's the chemistry, that's the curse
+Paraquat, Agent Orange, bound for life in the tissue,
+and the urine test read us before we ever had the issue
+
+[Outro]
+[Sound effect: bombs dropping, heavy bass rumble fading out]
+[Radio static, distorted walkie-talkie voice: (they coming man they here man everybody run)]
+Guns, Oil, Drugs... they got us.
+
+------------------------------------------------------------------------
+EXCLUDE STYLES (Exclude styles box - 175 characters)
+------------------------------------------------------------------------
+trap, drill, EDM, dubstep, auto-tune, screamo, metal, country, rock guitar, big choir, organ, comedy, parody, shouting, motivational speech, any named artist or song imitation
+
+------------------------------------------------------------------------

@@ -159,3 +159,21 @@ on shape.
 Sheets are only committed when the user asks. Never stage `TurnSomeDayIntoOneday/photos/`,
 `artifacts/pdf/`, `artifacts/music-video/`, `artifacts/mv-*.jpg`,
 `artifacts/hazmat-phone.png`, the root PDFs, or `.audio-share/`.
+
+## 9. The sheet saves lyrics only
+
+The chat still gets both prompts, every song, exactly as always: the Style box
+block and the Lyrics box block, separately labeled, in the same message. That
+does not change, and rule 1 still governs how they are delivered.
+
+What changed is the file. The saved sheet in `songs/` holds the lyrics and
+nothing else — no style box, no short style, no exclude box. The user auditions
+their own audio and does not want it saved.
+
+- In the chat: Style box and Lyrics box, two blocks, as in rule 1.
+- In the sheet: title line, one line saying what the song is, then the lyrics
+  with the real character count in the heading.
+- The register row still records the lane, tempo and key, so no future song
+  takes the same one.
+- Older sheets keep every section they already have. Nothing is stripped unless
+  the user asks for that song by name.

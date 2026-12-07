@@ -7,8 +7,12 @@
 > inside the app or served from it.
 >
 > **RULE: the prompt format is locked — read `songs/PROMPT-RULES.md` first.**
-> Audio prompt and lyrics stay two separate prompts, in the same conversation,
-> in the same sheet shape, every time. Do not change it.
+> Audio prompt and lyrics stay two separate prompts in the same conversation,
+> every song, always. Do not change it.
+>
+> **RULE: the chat gets both prompts, the sheet saves lyrics only — rule 9.**
+> Style box and Lyrics box are still delivered together in the chat, every
+> song. The saved `.txt` holds the lyrics and nothing else.
 >
 > **RULE: every song gets a sheet here the same session it is written.**
 > Nothing stays chat-only. Before writing anything new, read the register below
@@ -82,6 +86,7 @@ Each file is a complete paste-in block for Suno, in the same shape:
 | `Pulling-The-Tricks-Suno-Prompt.txt` | Pulling the Tricks — trap hip-hop with old-school Motown bones at 93 BPM: one woman takes apart the man who counts women, calls them witches and hoes, keeps a wife at home and a secret at night, then leaves him the quiet house; the chorus is his own line quoted back at him, solo female rap with no male voice and no singing, G minor verses lifting to B-flat major |
 | `Eat-It-Suno-Prompt.txt` | Eat It — 1987 lush R&B-pop ballad at 105 BPM, A-flat minor: opens at the grave with his wife talking to him, rewinds once to the first bag he ate in the driveway so she would not see, then runs forward through the meals he kept buying, her begging him to stop, the warnings he waved off and the Thursday night his heart stopped, closing back at the headstone with the food he wanted set on the ground; low velvety male lead, stacked close harmonies crooning "eat it" sixteen times, spoken female frame, soft programmed drums and glassy synth bells |
 | `Work-This-Shit-Out-Suno-Prompt.txt` | Work This Shit Out — live massed-choir vamp band: female lead belts the "work this shit out" hook over a thirty-voice choir, live drums, handclaps, Hammond B3 and horns, while a male lead tells the everyday grind plain — the alarm, the paycheck gone by Monday, the body wearing out, the people who smile and take, the news, and the night loop of screen, plate and bottle; 122 BPM, B-flat minor verses lifting to D-flat major |
+| `The-Healing-Crisis-Suno-Prompt.txt` | The Healing Crisis — trap hip-hop taught as a lesson in four parts: the load and why the crisis comes, the direction healing moves, the cream and the prescription as suppression, the drain and the one-month-per-year rule, then the body as the only doctor worth trusting; five spoken-into-rap lessons around a call-and-response chorus kept as given and run five times, 132 BPM, B minor |
 
 ## The register — read this before writing anything new
 
@@ -139,6 +144,7 @@ already spent.
 | Nobody Owns the Block | Hardcore soul-funk hip-hop dedication: St. Louis Crips/Bloods color violence and the red lines behind it; 1970s wah-funk lead guitar, clavinet, Rhodes, horn stabs, string swell, live boom-bap break, raspy male rap verses, female soul lead on the hook and bridge, small vocal group answers | 91, D minor | saved |
 | I Wish I Was a Kid Again | Miami bass/electro-funk club rap with a bright organ-and-choir lift: fast chant hook, spoken intro, male rap lead with crowd answers, and a childhood account from four to twelve and after — grief, the social security check, hunger, beatings, abuse, bullying, and the turn to raise that boy right | 128, A minor verses lifting to C major on the hook | saved |
 | Work This Shit Out | Live massed-choir vamp band: female lead belting a call-and-response chant hook over a thirty-voice choir, real drums, handclaps, tambourine, Hammond B3, walking bass and a horn section; male lead plain and conversational on the verses, last hook up a key and double-time ride-out | 122, B-flat minor verses lifting to D-flat major | saved |
+| The Healing Crisis | Hip-hop trap in teaching form: five lessons over 808s — what a healing crisis is, the inside-out and top-down direction, suppression moving the fire deeper, drainage before herbs, one month of healing per year of damage, and the body as the only doctor worth trusting; a patient answers the teacher back in every hook, five times | 132, B minor | saved |
 | Ugly | Dreamy atmospheric trap, melodic trap-soul: the grading of bodies, ability, color, culture, schooling, style and taste, then the same judgment turned inward behind a closed door; glassy bells, reversed pads, filtered keys, deep gliding 808, triplet hats, whispered doubles, airy female answer, second verse in the relative minor | 118, D-flat major with verse two in B-flat minor | saved |
 | Guns, Oil, Drugs | Cinematic war-dub boom-bap: blown-out kick, marching snare rolls, timpani, sub-bass drops, air-raid siren textures, shortwave static and tape hiss under a hard low half-spoken male lead; the four-lesson history as one record, hook kept as given with the walkie-talkie answer and the bomb | 81, C minor | saved |
 | Pulling the Tricks | Motown-soul trap: tambourine on two and four, foot stomps and handclaps, a walking Jamerson-style bass, upright piano, string stabs, horns and a wordless group hum under rolling 808s and trap hats, one woman rapping the whole song with no male voice and no sung vocal; the double standard, the counting, the ego trip, the soul ties and the down-low alibi | 93, G minor verses lifting to B-flat major | saved |

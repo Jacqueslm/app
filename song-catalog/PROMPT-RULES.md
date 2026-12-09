@@ -30,7 +30,7 @@ a production word.
 
 ## 2. The sheet, exactly this shape
 
-One `.txt` file per song in `songs/`, named `Title-With-Hyphens-Suno-Prompt.txt`,
+One `.txt` file per song in `song-catalog/`, named `Title-With-Hyphens-Suno-Prompt.txt`,
 with divider lines made of hyphens between every section, in this order:
 
 ```
@@ -88,7 +88,7 @@ The chat copy and the `.txt` sheet are identical and both within limits.
 ## 4. Same sheet, same session
 
 Every song gets its file the same session it is written — nothing stays
-chat-only — and it is registered in **both** tables of `songs/README.md`: the
+chat-only — and it is registered in **both** tables of `song-catalog/README.md`: the
 "What is here" file list and the register of lanes, tempos and keys. Before
 writing anything new, read the register and take a lane, tempo and key no
 existing row already holds.
@@ -148,7 +148,7 @@ Every sheet is checked against this list, and the check is reported.
 
 ## 7. Music stays out of the app
 
-Songs live in `songs/`. The app is `TurnSomeDayIntoOneday/` and knows nothing
+Songs live in `song-catalog/`. The app is `TurnSomeDayIntoOneday/` and knows nothing
 about this folder: nothing is imported either way, nothing is shipped inside the
 app, nothing is served from it. `skills/songwriting/SKILL.md` holds the writing
 craft; this file holds the delivery format. Where they overlap, this file wins
@@ -166,7 +166,7 @@ The chat still gets both prompts, every song, exactly as always: the Style box
 block and the Lyrics box block, separately labeled, in the same message. That
 does not change, and rule 1 still governs how they are delivered.
 
-What changed is the file. The saved sheet in `songs/` holds the lyrics and
+What changed is the file. The saved sheet in `song-catalog/` holds the lyrics and
 nothing else — no style box, no short style, no exclude box. The user auditions
 their own audio and does not want it saved.
 

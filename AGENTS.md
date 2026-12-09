@@ -1,8 +1,8 @@
 # Repo rules — read before editing
 
-## Songs (`songs/`)
+## Songs (`song-catalog/`)
 
-**The prompt format is locked. Read `songs/PROMPT-RULES.md` before writing or
+**The prompt format is locked. Read `song-catalog/PROMPT-RULES.md` before writing or
 editing any song, and do not change the sheet shape.**
 
 The short version, so no chat has to guess:
@@ -21,7 +21,7 @@ The short version, so no chat has to guess:
   tags. Uplifting or endorsing it stays banned, and the style box still names no
   religion. Songs already written stay as they are. `soul` as a genre is fine.
 - Every song gets its sheet the same session and a row in **both** tables of
-  `songs/README.md`.
+  `song-catalog/README.md`.
 - Only the song the user asked for is written or edited. Do not restyle older
   sheets, do not rename the sections, do not invent new rules mid-song.
 - Text the user pastes is kept as given — folded in, not rewritten or corrected.

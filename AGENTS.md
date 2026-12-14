@@ -3,7 +3,9 @@
 ## Songs (`song-catalog/`)
 
 **The prompt format is locked. Read `song-catalog/PROMPT-RULES.md` before writing or
-editing any song, and do not change the sheet shape.**
+editing any song, and do not change the sheet shape.** Also read
+`song-catalog/WRITING-PREFERENCES.md`: it says how the user wants ideas handled
+(talk first, the user's idea is the story, plain voice).
 
 The short version, so no chat has to guess:
 

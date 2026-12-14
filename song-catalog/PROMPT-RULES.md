@@ -90,8 +90,8 @@ The chat copy and the `.txt` sheet are identical and both within limits.
 Every song gets its file the same session it is written — nothing stays
 chat-only — and it is registered in **both** tables of `song-catalog/README.md`: the
 "What is here" file list and the register of lanes, tempos and keys. Before
-writing anything new, read the register and take a lane, tempo and key no
-existing row already holds.
+writing anything new, read the register. A lane, tempo and key may be reused;
+the register records the choice.
 
 ## 5. No religion, unless the song is against it
 

@@ -28,8 +28,8 @@ user's preferences, not a change to the locked format.
 - Do not smooth the user's words into poetry.
 - Do not reuse the same easy metaphor across songs. If the user calls out a
   word, do not use it again.
-- Keep the style and category the user chooses. If the tempo or key is taken,
-  say so and pick a close free one.
+- Keep the style and category the user chooses. A tempo or key may be reused;
+  use the same one if it fits the song.
 
 ## What the user writes about
 

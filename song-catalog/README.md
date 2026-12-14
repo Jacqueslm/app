@@ -128,9 +128,9 @@ Each file is a complete paste-in block for Suno, in the same shape:
 
 ## The register — read this before writing anything new
 
-Every song that exists, with the lane it already occupies. A new song picks a
-lane, tempo and key that no row here already holds, and a hook idea that is not
-already spent.
+Every song that exists, with the lane it occupies. A new song may reuse a lane,
+tempo and key. The register records them; it does not lock them. The hook idea
+still needs to be new.
 
 | Song | Lane | Tempo / key | Sheet |
 |---|---|---|---|

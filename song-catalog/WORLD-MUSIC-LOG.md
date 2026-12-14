@@ -5,10 +5,10 @@ any sound, not only the lanes already in the register.
 
 - This log is a menu. It changes no rule. `PROMPT-RULES.md` still governs every
   song, and the register in `README.md` still owns every lane.
-- A category is not a lane. A lane is a category plus a tempo and a key, and a
-  tempo and key are taken only when a register row holds them.
-- Read the register first, then pick a category here and a tempo and key no row
-  holds.
+- A category is not a lane. A lane is a category plus a tempo and a key. A
+  lane may be used more than once; the register records each use.
+- Read the register first, then pick a category here and a tempo and key. You
+  may reuse one.
 - The style box is sound only. A category name is a starting point, not a style
   line, and the category is described by its sound.
 - Rule 5 still applies. A dagger (†) marks a tradition that carries religious
@@ -24,7 +24,7 @@ any sound, not only the lanes already in the register.
 ## How to use this log
 
 1. Pick a code. Example: `AF-27` amapiano.
-2. Read the register and find a tempo and key no row holds.
+2. Read the register and pick a tempo and key. You may reuse one.
 3. Write the style as sound: instruments, rhythm, vocal type, tempo, key, mix.
 4. Write the lyrics under the usual rules, and keep any pasted text as given.
 5. Save the lyrics-only sheet and add both README rows.
@@ -455,13 +455,14 @@ Pacific, or the throat singing of Central Asia. That is the room this log opens.
 
 ## First doors to open
 
-1. **Amapiano (AF-27).** Log drum and airy piano. The catalog has no log-drum
-   lane, and the slow tempo suits a chant.
+1. **Mugham (CA-11).** Tar, kamancha and a modal suite. A long-form lane the
+   catalog has never touched, built for a testimony that moves in chapters.
 2. **Gamelan (SE-01).** Bronze gongs and interlocking parts. Patient and
    ceremonial, good for a long testimony.
 3. **Fado (EU-02).** Portuguese guitar and a plain voice. Grief and confession,
    close to the tone of Bullet.
-4. **Dub (CB-05).** Delay and space. A spoken-word song can breathe in it.
+4. **Soukous (AF-11).** Fast sebene guitar and rumba bass. A bright, dancing
+   African guitar lane that is not Afrobeats.
 5. **Highlife (AF-01).** Brass and two-finger guitar. Warm and melodic, and no
    register row holds it.
 6. **Cumbia (LA-02).** Gaita flute and the offbeat. Danceable storytelling.

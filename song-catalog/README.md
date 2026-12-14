@@ -23,6 +23,9 @@ songs, and neither one reads the other: no page, no route and no test in the app
 opens anything in here, and nothing in here imports the app. Two separate
 things, kept in one repo.
 
+For the full menu of music categories from every region, read
+`WORLD-MUSIC-LOG.md`. It is a menu, not a rule change.
+
 Each file is a complete paste-in block for Suno, in the same shape:
 
 - **STYLE OF MUSIC** — the long style field, with a character count so it fits

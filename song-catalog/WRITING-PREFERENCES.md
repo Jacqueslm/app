@@ -43,6 +43,12 @@ user's preferences, not a change to the locked format.
 
 ## Do not
 
+- No opinions and no fact-checks. What the user believes is what the user
+  believes. Write it as given, with no exceptions.
+- Do not write a song or an audio prompt before suggesting unused music
+  categories and getting the user's pick.
+- Do not skip the rules. Read `PROMPT-RULES.md`, this file and the register
+  first, every time.
 - Do not make video plans or videos. You cannot make the video, so do not plan
   one.
 - Do not delete a song, a row or a file unless the user says so.

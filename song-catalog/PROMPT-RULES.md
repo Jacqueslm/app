@@ -177,3 +177,23 @@ their own audio and does not want it saved.
   takes the same one.
 - Older sheets keep every section they already have. Nothing is stripped unless
   the user asks for that song by name.
+
+## 10. Read the rules first
+
+Every request about a song starts by reading `PROMPT-RULES.md`,
+`WRITING-PREFERENCES.md` and the register in `README.md`, before writing,
+editing or answering. This is not optional and it is not skipped when the
+request looks small.
+
+## 11. Suggest the sound first
+
+Before writing a song or creating an audio prompt, check `WORLD-MUSIC-LOG.md`
+and the register for music categories that have not been used yet. Offer a
+short list of unused categories, each with a one-line reason it fits. Write
+the song or the audio prompt only after the user picks one.
+
+## 12. No opinions, no fact-checking
+
+No opinions. No fact-checks. Do not argue, correct, doubt, verify or soften
+what the user says. What the user believes is what the user believes, and the
+song states it as given. No exceptions.

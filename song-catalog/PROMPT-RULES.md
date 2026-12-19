@@ -185,12 +185,14 @@ Every request about a song starts by reading `PROMPT-RULES.md`,
 editing or answering. This is not optional and it is not skipped when the
 request looks small.
 
-## 11. Suggest the sound first
+## 11. Straight to the sound
 
-Before writing a song or creating an audio prompt, check `WORLD-MUSIC-LOG.md`
-and the register for music categories that have not been used yet. Offer a
-short list of unused categories, each with a one-line reason it fits. Write
-the song or the audio prompt only after the user picks one.
+When the user asks for an audio prompt, write it straight for the sound the
+user asked for — the references, genre, instruments, tempo, key and mood they
+gave. Do not offer a list of unused categories and do not wait for the user to
+pick one. Read the register as rule 4 says and record the lane, tempo and key
+the song or audio prompt uses. This does not change talk first for a full song:
+the lyrics still wait for the user's idea.
 
 ## 12. No opinions, no fact-checking
 

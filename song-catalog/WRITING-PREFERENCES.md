@@ -45,8 +45,9 @@ user's preferences, not a change to the locked format.
 
 - No opinions and no fact-checks. What the user believes is what the user
   believes. Write it as given, with no exceptions.
-- Do not write a song or an audio prompt before suggesting unused music
-  categories and getting the user's pick.
+- Do not hold back an audio prompt to suggest unused music categories. When
+  the user asks for a sound, write the audio prompt straight for the sound the
+  user asked for.
 - Do not skip the rules. Read `PROMPT-RULES.md`, this file and the register
   first, every time.
 - Do not make video plans or videos. You cannot make the video, so do not plan

@@ -31,6 +31,23 @@ user's preferences, not a change to the locked format.
 - Keep the style and category the user chooses. A tempo or key may be reused;
   use the same one if it fits the song.
 
+## Instruments first
+
+- Hip-hop is always the base of every audio prompt.
+- The first job of an audio prompt is new instruments, not a new style name.
+  Bring in instruments the user has never explored or heard, and let them
+  replace some of the usual hip-hop parts: kick, snare, hats, 808, bass,
+  keys, horns.
+- Take the sounds the user grew up with — hip-hop, R&B, rock and roll, pop,
+  country, soul, gospel, jazz and symphony orchestra — and combine them with
+  instruments from other styles and regions.
+- The aim is a different beat every time. The user is a creator and gets bored
+  when songs sound alike. Style is the frame; instruments are the priority.
+- Name the instruments plainly in the Style box and say which usual hip-hop
+  parts they replace.
+- Gospel is a rule 5 word, so the Style box describes that sound without the
+  word: big choir swells, Hammond organ, tambourine, handclaps.
+
 ## What the user writes about
 
 - Personal testimony and real life.

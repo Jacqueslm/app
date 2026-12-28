@@ -177,3 +177,25 @@ their own audio and does not want it saved.
   takes the same one.
 - Older sheets keep every section they already have. Nothing is stripped unless
   the user asks for that song by name.
+
+## 10. Read the rules first
+
+Every request about a song starts by reading `PROMPT-RULES.md`,
+`WRITING-PREFERENCES.md` and the register in `README.md`, before writing,
+editing or answering. This is not optional and it is not skipped when the
+request looks small.
+
+## 11. Straight to the sound
+
+When the user asks for an audio prompt, write it straight for the sound the
+user asked for — the references, genre, instruments, tempo, key and mood they
+gave. Do not offer a list of unused categories and do not wait for the user to
+pick one. Read the register as rule 4 says and record the lane, tempo and key
+the song or audio prompt uses. This does not change talk first for a full song:
+the lyrics still wait for the user's idea.
+
+## 12. No opinions, no fact-checking
+
+No opinions. No fact-checks. Do not argue, correct, doubt, verify or soften
+what the user says. What the user believes is what the user believes, and the
+song states it as given. No exceptions.
